@@ -1,0 +1,60 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  border: none;
+  margin: var(--spacing-none);
+  font-family: var(--font-family-text);
+  font-weight: var(--font-weight-semibold);
+  cursor: pointer;
+  background: none;
+}
+.button__icon { width: var(--icon-size-sm); height: var(--icon-size-sm); }
+.button:disabled { cursor: not-allowed; }
+
+/* Size */
+.button--md { font-size: var(--font-size-text-base); line-height: var(--line-height-text-base); }
+.button--lg { font-size: var(--font-size-text-md); line-height: var(--line-height-text-md); }
+
+/* Hierarchy: Primary */
+.button--primary {
+  min-height: var(--component-height-lg);
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-radius: var(--border-radius-full);
+  background: var(--button-color-background-primary-default);
+  color: var(--button-color-text-primary-default);
+}
+.button--primary:hover,
+.button--primary[data-state='hover'] { background: var(--button-color-background-primary-hover); }
+.button--primary:active,
+.button--primary[data-state='pressed'] { background: var(--background-brand-solid-pressed); }
+.button--primary:focus-visible,
+.button--primary[data-state='focus'] {
+  outline: none;
+  background: var(--background-brand-solid-focus);
+  box-shadow:
+    0 0 0 var(--spacing-2xs) var(--background-primary-default),
+    0 0 0 var(--spacing-xs) var(--effects-ring-brand-default);
+}
+.button--primary:disabled {
+  background: var(--button-color-background-primary-disabled);
+  color: var(--button-color-text-primary-disabled);
+}
+
+/* Hierarchy: Link Color */
+.button--link {
+  padding: var(--spacing-none);
+  border-radius: var(--border-radius-xs);
+  color: var(--text-brand-on-canvas-default);
+}
+.button--link:hover,
+.button--link[data-state='hover'] { color: var(--text-brand-hover); }
+.button--link:active,
+.button--link[data-state='pressed'] { color: var(--text-brand-pressed); }
+.button--link:focus-visible,
+.button--link[data-state='focus'] {
+  outline: var(--border-width-md) solid var(--border-brand-focus);
+  color: var(--text-brand-focus);
+}
+.button--link:disabled { color: var(--text-primary-disabled); }
