@@ -1,0 +1,28 @@
+{
+  "font-family": {
+    "headline": { "$value": "{font-family.readex-pro}", "$type": "fontFamily", "$description": "Font family Readex Pro for headlines." },
+    "text": { "$value": "{font-family.readex-pro}", "$type": "fontFamily", "$description": "Font family Readex Pro for all other text." }
+  },
+  "font-size": {
+    "text-xs": { "$value": "{font-size.11}", "$type": "dimension", "$description": "Font size of 11 px for the smallest text, for example tab labels." },
+    "text-sm": { "$value": "{font-size.12}", "$type": "dimension", "$description": "Font size of 12 px for captions and small labels." },
+    "text-base": { "$value": "{font-size.14}", "$type": "dimension", "$description": "Font size of 14 px for compact text, for example button labels." },
+    "text-md": { "$value": "{scale.16}", "$type": "dimension", "$description": "Font size of 16 px for body text and list titles." },
+    "text-lg": { "$value": "{scale.20}", "$type": "dimension", "$description": "Font size of 20 px for section titles." },
+    "headline-xs": { "$value": "{scale.28}", "$type": "dimension", "$description": "Font size of 28 px for headlines." }
+  },
+  "font-weight": {
+    "regular": { "$value": "{font-weight.400}", "$type": "fontWeight", "$description": "Font weight Regular for body text." },
+    "medium": { "$value": "{font-weight.500}", "$type": "fontWeight", "$description": "Font weight Medium for labels and emphasis." },
+    "semibold": { "$value": "{font-weight.600}", "$type": "fontWeight", "$description": "Font weight Semi Bold for titles and buttons." },
+    "bold": { "$value": "{font-weight.700}", "$type": "fontWeight", "$description": "Font weight Bold for headings and selected tab labels." }
+  },
+  "line-height": {
+    "text-xs": { "$value": "{scale.16}", "$type": "dimension", "$description": "Line height of 16 px. Pair it with font-size/text-xs." },
+    "text-sm": { "$value": "{scale.20}", "$type": "dimension", "$description": "Line height of 20 px. Pair it with font-size/text-sm." },
+    "text-base": { "$value": "{scale.20}", "$type": "dimension", "$description": "Line height of 20 px. Pair it with font-size/text-base." },
+    "text-md": { "$value": "{scale.24}", "$type": "dimension", "$description": "Line height of 24 px. Pair it with font-size/text-md." },
+    "text-lg": { "$value": "{scale.28}", "$type": "dimension", "$description": "Line height of 28 px. Pair it with font-size/text-lg." },
+    "headline-xs": { "$value": "{scale.36}", "$type": "dimension", "$description": "Line height of 36 px. Pair it with font-size/headline-xs." }
+  }
+}

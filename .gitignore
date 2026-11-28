@@ -1,0 +1,8 @@
+# Installed tools: npm install makes them again
+node_modules/
+
+# Vite's production build (npm run build)
+dist/
+
+# Mac system files
+.DS_Store

@@ -1,0 +1,80 @@
+{
+  "color": {
+    "brand": {
+      "50": { "$value": "#eef5f4", "$type": "color", "$description": "Brand 50 (#eef5f4). Palette value: reach it through a semantic token, never bind it to a component." },
+      "100": { "$value": "#dbebe9", "$type": "color", "$description": "Brand 100 (#dbebe9). Palette value: reach it through a semantic token, never bind it to a component." },
+      "200": { "$value": "#b4d6d2", "$type": "color", "$description": "Brand 200 (#b4d6d2). Palette value: reach it through a semantic token, never bind it to a component." },
+      "300": { "$value": "#7abab4", "$type": "color", "$description": "Brand 300 (#7abab4). Palette value: reach it through a semantic token, never bind it to a component." },
+      "400": { "$value": "#09968f", "$type": "color", "$description": "Brand 400 (#09968f). Palette value: reach it through a semantic token, never bind it to a component." },
+      "500": { "$value": "#036762", "$type": "color", "$description": "Brand 500 (#036762). Palette value: reach it through a semantic token, never bind it to a component." },
+      "600": { "$value": "#02544f", "$type": "color", "$description": "Brand 600 (#02544f). Palette value: reach it through a semantic token, never bind it to a component." },
+      "700": { "$value": "#00403d", "$type": "color", "$description": "Brand 700 (#00403d). Palette value: reach it through a semantic token, never bind it to a component." },
+      "800": { "$value": "#012d2b", "$type": "color", "$description": "Brand 800 (#012d2b). Palette value: reach it through a semantic token, never bind it to a component." }
+    },
+    "neutral": {
+      "0": { "$value": "#fff9f3", "$type": "color", "$description": "Neutral 0 (#fff9f3). Palette value: reach it through a semantic token, never bind it to a component." },
+      "50": { "$value": "#fff9f3", "$type": "color", "$description": "Neutral 50 (#fff9f3). Palette value: reach it through a semantic token, never bind it to a component." },
+      "75": { "$value": "#fcf8f1", "$type": "color", "$description": "Neutral 75 (#fcf8f1). Palette value: reach it through a semantic token, never bind it to a component." },
+      "100": { "$value": "#f7f5ee", "$type": "color", "$description": "Neutral 100 (#f7f5ee). Palette value: reach it through a semantic token, never bind it to a component." },
+      "200": { "$value": "#ebeae4", "$type": "color", "$description": "Neutral 200 (#ebeae4). Palette value: reach it through a semantic token, never bind it to a component." },
+      "300": { "$value": "#d7d7d1", "$type": "color", "$description": "Neutral 300 (#d7d7d1). Palette value: reach it through a semantic token, never bind it to a component." },
+      "350": { "$value": "#c7c9c2", "$type": "color", "$description": "Neutral 350 (#c7c9c2). Palette value: reach it through a semantic token, never bind it to a component." },
+      "400": { "$value": "#a4a8a1", "$type": "color", "$description": "Neutral 400 (#a4a8a1). Palette value: reach it through a semantic token, never bind it to a component." },
+      "450": { "$value": "#8a8f89", "$type": "color", "$description": "Neutral 450 (#8a8f89). Palette value: reach it through a semantic token, never bind it to a component." },
+      "500": { "$value": "#6a726b", "$type": "color", "$description": "Neutral 500 (#6a726b). Palette value: reach it through a semantic token, never bind it to a component." },
+      "600": { "$value": "#505a55", "$type": "color", "$description": "Neutral 600 (#505a55). Palette value: reach it through a semantic token, never bind it to a component." },
+      "700": { "$value": "#3c4944", "$type": "color", "$description": "Neutral 700 (#3c4944). Palette value: reach it through a semantic token, never bind it to a component." },
+      "800": { "$value": "#1e2e2b", "$type": "color", "$description": "Neutral 800 (#1e2e2b). Palette value: reach it through a semantic token, never bind it to a component." },
+      "900": { "$value": "#0c201f", "$type": "color", "$description": "Neutral 900 (#0c201f). Palette value: reach it through a semantic token, never bind it to a component." }
+    },
+    "green": {
+      "100": { "$value": "#dcfce7", "$type": "color", "$description": "Green 100 (#dcfce7). Palette value: reach it through a semantic token, never bind it to a component." },
+      "700": { "$value": "#15803d", "$type": "color", "$description": "Green 700 (#15803d). Palette value: reach it through a semantic token, never bind it to a component." }
+    },
+    "red": {
+      "100": { "$value": "#fee2e2", "$type": "color", "$description": "Red 100 (#fee2e2). Palette value: reach it through a semantic token, never bind it to a component." },
+      "500": { "$value": "#db2426", "$type": "color", "$description": "Red 500 (#db2426). Palette value: reach it through a semantic token, never bind it to a component." },
+      "600": { "$value": "#b31f20", "$type": "color", "$description": "Red 600 (#b31f20). Palette value: reach it through a semantic token, never bind it to a component." },
+      "700": { "$value": "#901b1a", "$type": "color", "$description": "Red 700 (#901b1a). Palette value: reach it through a semantic token, never bind it to a component." }
+    },
+    "amber": {
+      "100": { "$value": "#fef3c7", "$type": "color", "$description": "Amber 100 (#fef3c7). Palette value: reach it through a semantic token, never bind it to a component." },
+      "700": { "$value": "#b45309", "$type": "color", "$description": "Amber 700 (#b45309). Palette value: reach it through a semantic token, never bind it to a component." }
+    },
+    "brand-alpha": {
+      "10": { "$value": "#09968f1a", "$type": "color", "$description": "Transparent brand at 10% (#09968f1a), for overlays and Dark mode tints. Reach it through a semantic token." },
+      "14": { "$value": "#09968f24", "$type": "color", "$description": "Transparent brand at 14% (#09968f24), for overlays and Dark mode tints. Reach it through a semantic token." },
+      "18": { "$value": "#09968f2e", "$type": "color", "$description": "Transparent brand at 18% (#09968f2e), for overlays and Dark mode tints. Reach it through a semantic token." }
+    },
+    "ink": {
+      "750": { "$value": "#202929", "$type": "color", "$description": "Ink 750 (#202929). Palette value: reach it through a semantic token, never bind it to a component." },
+      "800": { "$value": "#1b2121", "$type": "color", "$description": "Ink 800 (#1b2121). Palette value: reach it through a semantic token, never bind it to a component." },
+      "850": { "$value": "#161c1c", "$type": "color", "$description": "Ink 850 (#161c1c). Palette value: reach it through a semantic token, never bind it to a component." },
+      "900": { "$value": "#101819", "$type": "color", "$description": "Ink 900 (#101819). Palette value: reach it through a semantic token, never bind it to a component." },
+      "950": { "$value": "#061314", "$type": "color", "$description": "Ink 950 (#061314). Palette value: reach it through a semantic token, never bind it to a component." }
+    },
+    "base": {
+      "white": { "$value": "#ffffff", "$type": "color", "$description": "Base colour white (#ffffff). Reach it through a semantic token, never bind it to a component." },
+      "black": { "$value": "#000000", "$type": "color", "$description": "Base colour black (#000000). Reach it through a semantic token, never bind it to a component." }
+    },
+    "white-alpha": {
+      "0": { "$value": "#ffffff00", "$type": "color", "$description": "Transparent white at 0% (#ffffff00), for overlays and Dark mode tints. Reach it through a semantic token." },
+      "4": { "$value": "#ffffff0a", "$type": "color", "$description": "Transparent white at 4% (#ffffff0a), for overlays and Dark mode tints. Reach it through a semantic token." },
+      "6": { "$value": "#ffffff0f", "$type": "color", "$description": "Transparent white at 6% (#ffffff0f), for overlays and Dark mode tints. Reach it through a semantic token." },
+      "8": { "$value": "#ffffff14", "$type": "color", "$description": "Transparent white at 8% (#ffffff14), for overlays and Dark mode tints. Reach it through a semantic token." },
+      "10": { "$value": "#ffffff1a", "$type": "color", "$description": "Transparent white at 10% (#ffffff1a), for overlays and Dark mode tints. Reach it through a semantic token." },
+      "14": { "$value": "#ffffff24", "$type": "color", "$description": "Transparent white at 14% (#ffffff24), for overlays and Dark mode tints. Reach it through a semantic token." }
+    },
+    "orange": {
+      "300": { "$value": "#f6b773", "$type": "color", "$description": "Orange 300 (#f6b773). Palette value: reach it through a semantic token, never bind it to a component." },
+      "800": { "$value": "#8b3f05", "$type": "color", "$description": "Orange 800 (#8b3f05). Palette value: reach it through a semantic token, never bind it to a component." }
+    },
+    "sand": {
+      "50": { "$value": "#f4f2ed", "$type": "color", "$description": "Sand 50 (#f4f2ed). Palette value: reach it through a map/* token." },
+      "100": { "$value": "#eae6de", "$type": "color", "$description": "Sand 100 (#eae6de). Palette value: reach it through a map/* token." }
+    },
+    "slate": {
+      "700": { "$value": "#343b4b", "$type": "color", "$description": "Slate 700 (#343b4b). Palette value: reach it through a map/* token." }
+    }
+  }
+}

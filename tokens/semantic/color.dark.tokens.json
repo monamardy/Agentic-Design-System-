@@ -1,0 +1,237 @@
+{
+  "background": {
+    "brand": {
+      "on-solid": {
+        "default": { "$value": "{color.base.white}", "$type": "color", "$description": "Fill for a layer on top of a solid brand fill." },
+        "pressed": { "$value": "#ffffff47", "$type": "color", "$description": "Fill for a layer on top of a solid brand fill. Pressed state." },
+        "subtle": {
+          "default": { "$value": "#ffffff29", "$type": "color", "$description": "Fill for a faint layer on top of a solid brand fill." }
+        }
+      },
+      "solid": {
+        "default": { "$value": "{color.brand.500}", "$type": "color", "$description": "Fill for a solid brand fill, for example the Primary Button. Default state." },
+        "hover": { "$value": "{color.brand.600}", "$type": "color", "$description": "Fill for a solid brand fill, for example the Primary Button. Hover state." },
+        "pressed": { "$value": "{color.brand.700}", "$type": "color", "$description": "Fill for a solid brand fill, for example the Primary Button. Pressed state." },
+        "focus": { "$value": "{color.brand.500}", "$type": "color", "$description": "Fill for a solid brand fill, for example the Primary Button. Focus state." },
+        "disabled": { "$value": "{color.ink.800}", "$type": "color", "$description": "Fill for a disabled solid brand control, such as a disabled Primary Button." }
+      },
+      "subtle": {
+        "hover": { "$value": "{color.brand-alpha.14}", "$type": "color", "$description": "Fill for a soft brand tint, for example a selected tab. Hover state." },
+        "pressed": { "$value": "{color.brand-alpha.18}", "$type": "color", "$description": "Fill for a soft brand tint, for example a selected tab. Pressed state." },
+        "focus": { "$value": "{color.brand-alpha.10}", "$type": "color", "$description": "Fill for a soft brand tint, for example a selected tab. Focus state." }
+      }
+    },
+    "canvas": {
+      "default": { "$value": "{color.ink.950}", "$type": "color", "$description": "Fill for the app canvas behind surfaces. Default state." }
+    },
+    "error": {
+      "solid": {
+        "default": { "$value": "{color.red.500}", "$type": "color", "$description": "Solid red fill for destructive actions, such as a Delete button. Default state." },
+        "hover": { "$value": "{color.red.600}", "$type": "color", "$description": "Solid red fill for destructive actions, such as a Delete button. Hover state." },
+        "pressed": { "$value": "{color.red.700}", "$type": "color", "$description": "Solid red fill for destructive actions, such as a Delete button. Pressed state." },
+        "focus": { "$value": "{color.red.500}", "$type": "color", "$description": "Solid red fill for destructive actions, such as a Delete button. Focus state." }
+      },
+      "subtle": {
+        "default": { "$value": "{color.red.700}", "$type": "color", "$description": "Fill for an error message. Default state." }
+      }
+    },
+    "on-media": {
+      "default": { "$value": "{color.base.white}", "$type": "color", "$description": "Fill for a control placed on a photo, such as a save button on a stay photo. Default state." }
+    },
+    "primary": {
+      "default": { "$value": "{color.ink.900}", "$type": "color", "$description": "Fill for the main page and card surface. Default state." },
+      "pressed": { "$value": "{color.white-alpha.8}", "$type": "color", "$description": "Fill for the main page and card surface. Pressed state." },
+      "inverse": {
+        "default": { "$value": "{color.neutral.75}", "$type": "color", "$description": "Fill for a surface that contrasts with the main one. Light: dark. Dark: light." }
+      },
+      "solid": {
+        "default": { "$value": "{color.ink.750}", "$type": "color", "$description": "Fill for a solid dark fill." }
+      }
+    },
+    "secondary": {
+      "default": { "$value": "{color.ink.850}", "$type": "color", "$description": "Fill for a raised or secondary surface. Default state." },
+      "hover": { "$value": "{color.ink.800}", "$type": "color", "$description": "Fill for a raised or secondary surface. Hover state." },
+      "pressed": { "$value": "{color.ink.750}", "$type": "color", "$description": "Fill for a raised or secondary surface. Pressed state." },
+      "focus": { "$value": "{color.ink.800}", "$type": "color", "$description": "Fill for a raised or secondary surface. Focus state." }
+    },
+    "success": {
+      "subtle": {
+        "default": { "$value": "{color.green.700}", "$type": "color", "$description": "Fill for a success message. Default state." }
+      }
+    },
+    "system": {
+      "island": {
+        "default": { "$value": "{color.base.black}", "$type": "color", "$description": "Fill for the iPhone Dynamic Island." }
+      }
+    },
+    "tertiary": {
+      "default": { "$value": "{color.ink.800}", "$type": "color", "$description": "Fill for a sunken or quiet surface, for example the Tab Bar. Default state." }
+    },
+    "warning": {
+      "subtle": {
+        "default": { "$value": "{color.amber.700}", "$type": "color", "$description": "Fill for a warning message. Default state." }
+      }
+    }
+  },
+  "border": {
+    "brand": {
+      "default": { "$value": "{color.brand.400}", "$type": "color", "$description": "Outline for brand-coloured controls, such as a selected chip or a focused field. Default state." },
+      "pressed": { "$value": "{color.brand.300}", "$type": "color", "$description": "Outline for brand-coloured controls, such as a selected chip or a focused field. Pressed state." },
+      "focus": { "$value": "{color.brand.400}", "$type": "color", "$description": "Outline for brand-coloured controls, such as a selected chip or a focused field. Focus state." },
+      "on-solid": {
+        "subtle": {
+          "default": { "$value": "#ffffff47", "$type": "color", "$description": "Border colour for a faint border on a solid brand fill." }
+        }
+      }
+    },
+    "error": {
+      "default": { "$value": "{color.red.100}", "$type": "color", "$description": "Outline for a field or card in an error state. Default state." }
+    },
+    "primary": {
+      "default": { "$value": "{color.white-alpha.10}", "$type": "color", "$description": "Border colour for standard borders and dividers. Default state." },
+      "strong": {
+        "default": { "$value": "{color.white-alpha.14}", "$type": "color", "$description": "Border colour for borders that need more contrast." }
+      }
+    },
+    "secondary": {
+      "default": { "$value": "{color.white-alpha.6}", "$type": "color", "$description": "Border colour for soft borders, for example around Icon Button. Default state." }
+    }
+  },
+  "effects": {
+    "bevel-brand-highlight": {
+      "default": { "$value": "#ffffff57", "$type": "color", "$description": "Colour used inside the bevel brand highlight effect. Do not use as a plain fill." }
+    },
+    "bevel-brand-shade": {
+      "default": { "$value": "#4314413d", "$type": "color", "$description": "Colour used inside the bevel brand shade effect. Do not use as a plain fill." }
+    },
+    "bevel-neutral-highlight": {
+      "default": { "$value": "#ffffff1a", "$type": "color", "$description": "Colour used inside the bevel neutral highlight effect. Do not use as a plain fill." }
+    },
+    "bevel-neutral-shade": {
+      "default": { "$value": "#0000003d", "$type": "color", "$description": "Colour used inside the bevel neutral shade effect. Do not use as a plain fill." }
+    },
+    "glass-border": {
+      "default": { "$value": "#ffffff1f", "$type": "color", "$description": "Colour used inside the glass border effect. Do not use as a plain fill." }
+    },
+    "glass-fill": {
+      "default": { "$value": "#1b2029cc", "$type": "color", "$description": "Colour used inside the glass fill effect. Do not use as a plain fill." }
+    },
+    "gloss-brand": {
+      "default": { "$value": "#ffffff29", "$type": "color", "$description": "Colour used inside the gloss brand effect. Do not use as a plain fill. Default state." },
+      "hover": { "$value": "#ffffff47", "$type": "color", "$description": "Colour used inside the gloss brand effect. Do not use as a plain fill. Hover state." },
+      "pressed": { "$value": "#ffffff14", "$type": "color", "$description": "Colour used inside the gloss brand effect. Do not use as a plain fill. Pressed state." }
+    },
+    "gloss-brand-mid": {
+      "default": { "$value": "#ffffff0a", "$type": "color", "$description": "Colour used inside the gloss brand mid effect. Do not use as a plain fill. Default state." },
+      "hover": { "$value": "#ffffff1a", "$type": "color", "$description": "Colour used inside the gloss brand mid effect. Do not use as a plain fill. Hover state." },
+      "pressed": { "$value": "#ffffff0a", "$type": "color", "$description": "Colour used inside the gloss brand mid effect. Do not use as a plain fill. Pressed state." }
+    },
+    "gloss-neutral-bottom": {
+      "default": { "$value": "#ffffff00", "$type": "color", "$description": "Colour used inside the gloss neutral bottom effect. Do not use as a plain fill." }
+    },
+    "gloss-neutral-top": {
+      "default": { "$value": "#ffffff0f", "$type": "color", "$description": "Colour used inside the gloss neutral top effect. Do not use as a plain fill." }
+    },
+    "inset-brand": {
+      "pressed": { "$value": "#43144152", "$type": "color", "$description": "Colour used inside the inset brand effect. Do not use as a plain fill. Pressed state." }
+    },
+    "inset-neutral": {
+      "pressed": { "$value": "#0000004d", "$type": "color", "$description": "Colour used inside the inset neutral effect. Do not use as a plain fill. Pressed state." }
+    },
+    "ring-brand": {
+      "default": { "$value": "{color.brand.400}", "$type": "color", "$description": "Colour used inside the ring brand effect. Do not use as a plain fill." }
+    },
+    "shadow-popover": {
+      "default": { "$value": "#0000008f", "$type": "color", "$description": "Colour used inside the shadow popover effect. Do not use as a plain fill." }
+    },
+    "shadow-xs": {
+      "default": { "$value": "#0000004d", "$type": "color", "$description": "Colour used inside the shadow xs effect. Do not use as a plain fill." }
+    },
+    "surface-highlight": {
+      "default": { "$value": "{color.white-alpha.4}", "$type": "color", "$description": "Colour used inside the surface highlight effect. Do not use as a plain fill." }
+    }
+  },
+  "icon": {
+    "brand": {
+      "default": { "$value": "{color.brand.300}", "$type": "color", "$description": "Brand-coloured icons, for example in the selected Tab Item. Default state." },
+      "pressed": { "$value": "{color.brand.100}", "$type": "color", "$description": "Brand-coloured icons, for example in the selected Tab Item. Pressed state." },
+      "on-solid": {
+        "default": { "$value": "{color.base.white}", "$type": "color", "$description": "Icons on a solid brand fill, such as inside a Primary Button. Default state." }
+      }
+    },
+    "error": {
+      "on-solid": {
+        "default": { "$value": "{color.base.white}", "$type": "color", "$description": "Icons on a solid error fill, such as inside a destructive button. Default state." }
+      }
+    },
+    "primary": {
+      "default": { "$value": "{color.neutral.75}", "$type": "color", "$description": "Main icon colour, for icons next to main text and in Icon Button. Default state." },
+      "pressed": { "$value": "{color.neutral.75}", "$type": "color", "$description": "Main icon colour, for icons next to main text and in Icon Button. Pressed state." },
+      "disabled": { "$value": "{color.neutral.600}", "$type": "color", "$description": "Main icon colour when the control is disabled." },
+      "inverse": {
+        "default": { "$value": "{color.neutral.900}", "$type": "color", "$description": "Colour of icons on a contrasting fill. Light: white. Dark: dark ink. For icons that stay white on a brand fill use icon/brand/on-solid/default." }
+      }
+    },
+    "secondary": {
+      "default": { "$value": "{color.neutral.350}", "$type": "color", "$description": "Icons next to supporting text, such as metadata rows. Default state." }
+    },
+    "tertiary": {
+      "default": { "$value": "{color.neutral.450}", "$type": "color", "$description": "Quiet icons that should recede, such as placeholder icons in a field. Default state." }
+    },
+    "warning": {
+      "default": { "$value": "{color.orange.300}", "$type": "color", "$description": "Icons in warning messages. Default state." }
+    }
+  },
+  "map": {
+    "building": {
+      "default": { "$value": "{color.ink.800}", "$type": "color", "$description": "Map colour for buildings. Default state." }
+    },
+    "land": {
+      "default": { "$value": "{color.ink.850}", "$type": "color", "$description": "Map colour for land. Default state." }
+    },
+    "road-major": {
+      "default": { "$value": "{color.slate.700}", "$type": "color", "$description": "Map colour for major roads. Default state." }
+    }
+  },
+  "text": {
+    "brand": {
+      "default": { "$value": "{color.brand.300}", "$type": "color", "$description": "Colour of text for brand-coloured text and links. Default state." },
+      "hover": { "$value": "{color.brand.200}", "$type": "color", "$description": "Colour of text for brand-coloured text and links. Hover state." },
+      "pressed": { "$value": "{color.brand.100}", "$type": "color", "$description": "Colour of text for brand-coloured text and links. Pressed state." },
+      "focus": { "$value": "{color.brand.300}", "$type": "color", "$description": "Colour of text for brand-coloured text and links. Focus state." },
+      "on-canvas": {
+        "default": { "$value": "{color.brand.300}", "$type": "color", "$description": "Colour of text for brand-coloured text on the app canvas." }
+      },
+      "on-solid": {
+        "default": { "$value": "{color.base.white}", "$type": "color", "$description": "Text on a solid brand fill, such as the Primary Button label. Default state." }
+      }
+    },
+    "error": {
+      "on-solid": {
+        "default": { "$value": "{color.base.white}", "$type": "color", "$description": "Text on a solid error fill, such as a destructive button label. Default state." }
+      }
+    },
+    "on-media": {
+      "default": { "$value": "{color.base.white}", "$type": "color", "$description": "Colour of text for text placed on photos. Default state." }
+    },
+    "primary": {
+      "default": { "$value": "{color.neutral.75}", "$type": "color", "$description": "Main text colour: titles, body text and labels. Default state." },
+      "hover": { "$value": "{color.base.white}", "$type": "color", "$description": "Main text colour: titles, body text and labels. Hover state." },
+      "pressed": { "$value": "{color.neutral.75}", "$type": "color", "$description": "Main text colour: titles, body text and labels. Pressed state." },
+      "focus": { "$value": "{color.neutral.75}", "$type": "color", "$description": "Main text colour: titles, body text and labels. Focus state." },
+      "disabled": { "$value": "{color.neutral.500}", "$type": "color", "$description": "Main text colour when the control is disabled." },
+      "inverse": {
+        "default": { "$value": "{color.neutral.900}", "$type": "color", "$description": "Colour of text on a contrasting fill. Light: white, for dark or solid fills. Dark: dark ink, for light fills. For text that stays white on a brand fill use text/brand/on-solid/default." }
+      },
+      "on-subtle": {
+        "default": { "$value": "{color.neutral.0}", "$type": "color", "$description": "Colour of text for text on a subtle feedback surface." }
+      }
+    },
+    "secondary": {
+      "default": { "$value": "{color.neutral.350}", "$type": "color", "$description": "Colour of text for supporting text. Default state." }
+    },
+    "tertiary": {
+      "default": { "$value": "{color.neutral.450}", "$type": "color", "$description": "Colour of text for quiet text such as captions and metadata. Default state." }
+    }
+  }
+}

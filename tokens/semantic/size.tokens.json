@@ -1,0 +1,39 @@
+{
+  "spacing": {
+    "none": { "$value": "{scale.0}", "$type": "dimension", "$description": "Space of 0 px, for gaps between elements and padding inside them." },
+    "2xs": { "$value": "{scale.2}", "$type": "dimension", "$description": "Space of 2 px, for gaps between elements and padding inside them." },
+    "xs": { "$value": "{scale.4}", "$type": "dimension", "$description": "Space of 4 px, for gaps between elements and padding inside them." },
+    "sm": { "$value": "{scale.8}", "$type": "dimension", "$description": "Space of 8 px, for gaps between elements and padding inside them." },
+    "md": { "$value": "{scale.12}", "$type": "dimension", "$description": "Space of 12 px, for gaps between elements and padding inside them." },
+    "lg": { "$value": "{scale.16}", "$type": "dimension", "$description": "Space of 16 px, for gaps between elements and padding inside them." },
+    "xl": { "$value": "{scale.20}", "$type": "dimension", "$description": "Space of 20 px, for gaps between elements and padding inside them." },
+    "2xl": { "$value": "{scale.24}", "$type": "dimension", "$description": "Space of 24 px, for gaps between elements and padding inside them." },
+    "3xl": { "$value": "{scale.32}", "$type": "dimension", "$description": "Space of 32 px, for gaps between elements and padding inside them." }
+  },
+  "border-radius": {
+    "none": { "$value": "{border-radius.0}", "$type": "dimension", "$description": "Square corners (0 px). For full-bleed photos and edges that touch the screen." },
+    "xs": { "$value": "{border-radius.4}", "$type": "dimension", "$description": "Small corners (4 px). For thin bars and tiny shapes, such as the Home Indicator." },
+    "md": { "$value": "{border-radius.12}", "$type": "dimension", "$description": "Medium corners (12 px). For small cards, inputs and list photos." },
+    "lg": { "$value": "{border-radius.20}", "$type": "dimension", "$description": "Large corners (20 px). For cards, such as Nuzul / Stay Row." },
+    "xl": { "$value": "{border-radius.24}", "$type": "dimension", "$description": "Extra large corners (24 px). For large photos, such as Nuzul / Destination." },
+    "full": { "$value": "{border-radius.999}", "$type": "dimension", "$description": "Fully round (999 px). For pills and circles: Button, Filter Chip, Badge, Icon Button, Map Price Pin." }
+  },
+  "border-width": {
+    "sm": { "$value": "{scale.1}", "$type": "dimension", "$description": "Default stroke (1 px). For borders and outlines, such as Filter Chip, Icon Button and Map Price Pin." },
+    "md": { "$value": "{scale.2}", "$type": "dimension", "$description": "Heavy stroke (2 px). For icon strokes and selected or focused outlines." }
+  },
+  "component-height": {
+    "xs": { "$value": "{scale.28}", "$type": "dimension", "$description": "Height of a control, 28 px (size xs)." },
+    "sm": { "$value": "{scale.36}", "$type": "dimension", "$description": "Height of a control, 36 px (size sm)." },
+    "md": { "$value": "{scale.44}", "$type": "dimension", "$description": "Height of a control, 44 px (size md)." },
+    "lg": { "$value": "{scale.48}", "$type": "dimension", "$description": "Height of a control, 48 px (size lg)." },
+    "2xl": { "$value": "{scale.56}", "$type": "dimension", "$description": "Height of a control, 56 px (size 2xl)." }
+  },
+  "icon-size": {
+    "xs": { "$value": "{scale.12}", "$type": "dimension", "$description": "Icon size 12 px. For tiny icons inside small text." },
+    "sm": { "$value": "{scale.16}", "$type": "dimension", "$description": "Icon size 16 px. For icons next to small text, such as the rating star." },
+    "md": { "$value": "{scale.20}", "$type": "dimension", "$description": "Icon size 20 px. For icons inside controls, such as Filter Chip and the search field." },
+    "lg": { "$value": "{scale.24}", "$type": "dimension", "$description": "Icon size 24 px. The default for standalone icons, such as Icon Button and Tab Item." },
+    "xl": { "$value": "{scale.32}", "$type": "dimension", "$description": "Icon size 32 px. For large icons in empty states and highlights." }
+  }
+}

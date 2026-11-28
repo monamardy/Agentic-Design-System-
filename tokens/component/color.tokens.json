@@ -1,0 +1,43 @@
+{
+  "button": {
+    "color": {
+      "background": {
+        "primary": {
+          "default": { "$value": "{background.brand.solid.default}", "$type": "color", "$description": "Button background colour for the primary hierarchy. Aliases a semantic token." },
+          "hover": { "$value": "{background.brand.solid.hover}", "$type": "color", "$description": "Button background colour for the primary hierarchy, hover state. Aliases a semantic token." },
+          "disabled": { "$value": "{background.brand.solid.disabled}", "$type": "color", "$description": "Button background colour for the primary hierarchy, disabled state. Aliases a semantic token." }
+        },
+        "secondary": {
+          "default": { "$value": "{background.primary.default}", "$type": "color", "$description": "Button background colour for the secondary hierarchy. Aliases a semantic token." },
+          "hover": { "$value": "{background.secondary.default}", "$type": "color", "$description": "Button background colour for the secondary hierarchy, hover state. Aliases a semantic token." }
+        }
+      },
+      "border": {
+        "secondary": {
+          "default": { "$value": "{border.primary.default}", "$type": "color", "$description": "Button border colour for the secondary hierarchy. Aliases a semantic token." }
+        }
+      },
+      "text": {
+        "primary": {
+          "default": { "$value": "{text.brand.on-solid.default}", "$type": "color", "$description": "Button text colour for the primary hierarchy. Aliases text/brand/on-solid/default, so it stays white on the brand fill in Light and Dark." },
+          "disabled": { "$value": "{text.primary.disabled}", "$type": "color", "$description": "Button text colour for the primary hierarchy, disabled state. Aliases a semantic token." }
+        },
+        "secondary": {
+          "default": { "$value": "{text.primary.default}", "$type": "color", "$description": "Button text colour for the secondary hierarchy. Aliases a semantic token." }
+        }
+      }
+    }
+  },
+  "input": {
+    "color": {
+      "background": {
+        "default": { "$value": "{background.primary.default}", "$type": "color", "$description": "Input background colour in the default state. Aliases a semantic token." }
+      },
+      "border": {
+        "default": { "$value": "{border.primary.default}", "$type": "color", "$description": "Input border colour in the default state. Aliases a semantic token." },
+        "focused": { "$value": "{background.brand.solid.default}", "$type": "color", "$description": "Input border colour in the focus state. Aliases a semantic token." },
+        "error": { "$value": "{border.error.default}", "$type": "color", "$description": "Input border colour in the error state. Aliases a semantic token." }
+      }
+    }
+  }
+}

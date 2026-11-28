@@ -1,0 +1,235 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --color-brand-50: #eef5f4; /** Brand 50 (#eef5f4). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-brand-100: #dbebe9; /** Brand 100 (#dbebe9). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-brand-200: #b4d6d2; /** Brand 200 (#b4d6d2). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-brand-300: #7abab4; /** Brand 300 (#7abab4). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-brand-400: #09968f; /** Brand 400 (#09968f). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-brand-500: #036762; /** Brand 500 (#036762). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-brand-600: #02544f; /** Brand 600 (#02544f). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-brand-700: #00403d; /** Brand 700 (#00403d). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-brand-800: #012d2b; /** Brand 800 (#012d2b). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-neutral-0: #fff9f3; /** Neutral 0 (#fff9f3). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-neutral-50: #fff9f3; /** Neutral 50 (#fff9f3). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-neutral-75: #fcf8f1; /** Neutral 75 (#fcf8f1). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-neutral-100: #f7f5ee; /** Neutral 100 (#f7f5ee). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-neutral-200: #ebeae4; /** Neutral 200 (#ebeae4). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-neutral-300: #d7d7d1; /** Neutral 300 (#d7d7d1). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-neutral-350: #c7c9c2; /** Neutral 350 (#c7c9c2). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-neutral-400: #a4a8a1; /** Neutral 400 (#a4a8a1). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-neutral-450: #8a8f89; /** Neutral 450 (#8a8f89). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-neutral-500: #6a726b; /** Neutral 500 (#6a726b). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-neutral-600: #505a55; /** Neutral 600 (#505a55). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-neutral-700: #3c4944; /** Neutral 700 (#3c4944). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-neutral-800: #1e2e2b; /** Neutral 800 (#1e2e2b). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-neutral-900: #0c201f; /** Neutral 900 (#0c201f). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-green-100: #dcfce7; /** Green 100 (#dcfce7). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-green-700: #15803d; /** Green 700 (#15803d). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-red-100: #fee2e2; /** Red 100 (#fee2e2). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-red-500: #db2426; /** Red 500 (#db2426). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-red-600: #b31f20; /** Red 600 (#b31f20). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-red-700: #901b1a; /** Red 700 (#901b1a). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-amber-100: #fef3c7; /** Amber 100 (#fef3c7). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-amber-700: #b45309; /** Amber 700 (#b45309). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-brand-alpha-10: rgba(9, 150, 143, 0.1); /** Transparent brand at 10% (#09968f1a), for overlays and Dark mode tints. Reach it through a semantic token. */
+  --color-brand-alpha-14: rgba(9, 150, 143, 0.14); /** Transparent brand at 14% (#09968f24), for overlays and Dark mode tints. Reach it through a semantic token. */
+  --color-brand-alpha-18: rgba(9, 150, 143, 0.18); /** Transparent brand at 18% (#09968f2e), for overlays and Dark mode tints. Reach it through a semantic token. */
+  --color-ink-750: #202929; /** Ink 750 (#202929). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-ink-800: #1b2121; /** Ink 800 (#1b2121). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-ink-850: #161c1c; /** Ink 850 (#161c1c). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-ink-900: #101819; /** Ink 900 (#101819). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-ink-950: #061314; /** Ink 950 (#061314). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-base-white: #ffffff; /** Base colour white (#ffffff). Reach it through a semantic token, never bind it to a component. */
+  --color-base-black: #000000; /** Base colour black (#000000). Reach it through a semantic token, never bind it to a component. */
+  --color-white-alpha-0: rgba(255, 255, 255, 0); /** Transparent white at 0% (#ffffff00), for overlays and Dark mode tints. Reach it through a semantic token. */
+  --color-white-alpha-4: rgba(255, 255, 255, 0.04); /** Transparent white at 4% (#ffffff0a), for overlays and Dark mode tints. Reach it through a semantic token. */
+  --color-white-alpha-6: rgba(255, 255, 255, 0.06); /** Transparent white at 6% (#ffffff0f), for overlays and Dark mode tints. Reach it through a semantic token. */
+  --color-white-alpha-8: rgba(255, 255, 255, 0.08); /** Transparent white at 8% (#ffffff14), for overlays and Dark mode tints. Reach it through a semantic token. */
+  --color-white-alpha-10: rgba(255, 255, 255, 0.1); /** Transparent white at 10% (#ffffff1a), for overlays and Dark mode tints. Reach it through a semantic token. */
+  --color-white-alpha-14: rgba(255, 255, 255, 0.14); /** Transparent white at 14% (#ffffff24), for overlays and Dark mode tints. Reach it through a semantic token. */
+  --color-orange-300: #f6b773; /** Orange 300 (#f6b773). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-orange-800: #8b3f05; /** Orange 800 (#8b3f05). Palette value: reach it through a semantic token, never bind it to a component. */
+  --color-sand-50: #f4f2ed; /** Sand 50 (#f4f2ed). Palette value: reach it through a map/* token. */
+  --color-sand-100: #eae6de; /** Sand 100 (#eae6de). Palette value: reach it through a map/* token. */
+  --color-slate-700: #343b4b; /** Slate 700 (#343b4b). Palette value: reach it through a map/* token. */
+  --border-radius-0: 0px; /** Corner radius step of 0 px. Reached through border-radius/*. */
+  --border-radius-4: 4px; /** Corner radius step of 4 px. Reached through border-radius/*. */
+  --border-radius-8: 8px; /** Corner radius step of 8 px. Reached through border-radius/*. */
+  --border-radius-12: 12px; /** Corner radius step of 12 px. Reached through border-radius/*. */
+  --border-radius-20: 20px; /** Corner radius step of 20 px. Reached through border-radius/*. */
+  --border-radius-24: 24px; /** Corner radius step of 24 px. Reached through border-radius/*. */
+  --border-radius-999: 999px; /** Corner radius step of 999 px. Reached through border-radius/*. */
+  --scale-0: 0px; /** Size step of 0 px. Reached through Semantic: Size and Typography, not bound to components. */
+  --scale-1: 1px; /** Size step of 1 px. Reached through border-width/*, not bound to components. */
+  --scale-2: 2px; /** Size step of 2 px. Reached through Semantic: Size and Typography, not bound to components. */
+  --scale-4: 4px; /** Size step of 4 px. Reached through Semantic: Size and Typography, not bound to components. */
+  --scale-8: 8px; /** Size step of 8 px. Reached through Semantic: Size and Typography, not bound to components. */
+  --scale-12: 12px; /** Size step of 12 px. Reached through Semantic: Size and Typography, not bound to components. */
+  --scale-16: 16px; /** Size step of 16 px. Reached through Semantic: Size and Typography, not bound to components. */
+  --scale-20: 20px; /** Size step of 20 px. Reached through Semantic: Size and Typography, not bound to components. */
+  --scale-24: 24px; /** Size step of 24 px. Reached through Semantic: Size and Typography, not bound to components. */
+  --scale-28: 28px; /** Size step of 28 px. Reached through Semantic: Size and Typography, not bound to components. */
+  --scale-32: 32px; /** Size step of 32 px. Reached through Semantic: Size and Typography, not bound to components. */
+  --scale-36: 36px; /** Size step of 36 px. Reached through Semantic: Size and Typography, not bound to components. */
+  --scale-44: 44px; /** Size step of 44 px. Reached through Semantic: Size and Typography, not bound to components. */
+  --scale-48: 48px; /** Size step of 48 px. Reached through Semantic: Size and Typography, not bound to components. */
+  --scale-56: 56px; /** Size step of 56 px. Reached through Semantic: Size and Typography, not bound to components. */
+  --font-size-11: 11px; /** Font size step of 11 px. Reached through font-size/text-*. */
+  --font-size-12: 12px; /** Font size step of 12 px. Reached through font-size/text-*. */
+  --font-size-14: 14px; /** Font size step of 14 px. Reached through font-size/text-*. */
+  --font-family-readex-pro: 'Readex Pro'; /** Font family Readex Pro. Reached through font-family/*. */
+  --font-weight-400: 400; /** Font weight Regular. Reached through font-weight/*. */
+  --font-weight-500: 500; /** Font weight Medium. Reached through font-weight/*. */
+  --font-weight-600: 600; /** Font weight Semi Bold. Reached through font-weight/*. */
+  --font-weight-700: 700; /** Font weight Bold. Reached through font-weight/*. */
+  --background-brand-on-solid-pressed: rgba(255, 255, 255, 0.28); /** Fill for a layer on top of a solid brand fill. Pressed state. */
+  --background-brand-on-solid-subtle-default: rgba(255, 255, 255, 0.16); /** Fill for a faint layer on top of a solid brand fill. */
+  --border-brand-on-solid-subtle-default: rgba(255, 255, 255, 0.28); /** Border colour for a faint border on a solid brand fill. */
+  --effects-bevel-brand-highlight-default: rgba(255, 255, 255, 0.34); /** Colour used inside the bevel brand highlight effect. Do not use as a plain fill. */
+  --effects-bevel-brand-shade-default: rgba(67, 20, 65, 0.24); /** Colour used inside the bevel brand shade effect. Do not use as a plain fill. */
+  --effects-bevel-neutral-highlight-default: #ffffff; /** Colour used inside the bevel neutral highlight effect. Do not use as a plain fill. */
+  --effects-bevel-neutral-shade-default: rgba(211, 215, 224, 0.6); /** Colour used inside the bevel neutral shade effect. Do not use as a plain fill. */
+  --effects-glass-border-default: rgba(255, 255, 255, 0.8); /** Colour used inside the glass border effect. Do not use as a plain fill. */
+  --effects-glass-fill-default: rgba(255, 255, 255, 0.74); /** Colour used inside the glass fill effect. Do not use as a plain fill. */
+  --effects-gloss-brand-default: rgba(255, 255, 255, 0.16); /** Colour used inside the gloss brand effect. Do not use as a plain fill. Default state. */
+  --effects-gloss-brand-hover: rgba(255, 255, 255, 0.28); /** Colour used inside the gloss brand effect. Do not use as a plain fill. Hover state. */
+  --effects-gloss-brand-pressed: rgba(255, 255, 255, 0.08); /** Colour used inside the gloss brand effect. Do not use as a plain fill. Pressed state. */
+  --effects-gloss-brand-mid-default: rgba(255, 255, 255, 0.04); /** Colour used inside the gloss brand mid effect. Do not use as a plain fill. Default state. */
+  --effects-gloss-brand-mid-hover: rgba(255, 255, 255, 0.1); /** Colour used inside the gloss brand mid effect. Do not use as a plain fill. Hover state. */
+  --effects-gloss-brand-mid-pressed: rgba(255, 255, 255, 0.04); /** Colour used inside the gloss brand mid effect. Do not use as a plain fill. Pressed state. */
+  --effects-gloss-neutral-bottom-default: #f3f5f9; /** Colour used inside the gloss neutral bottom effect. Do not use as a plain fill. */
+  --effects-gloss-neutral-top-default: rgba(255, 255, 255, 0); /** Colour used inside the gloss neutral top effect. Do not use as a plain fill. */
+  --effects-inset-brand-pressed: rgba(67, 20, 65, 0.32); /** Colour used inside the inset brand effect. Do not use as a plain fill. Pressed state. */
+  --effects-inset-neutral-pressed: rgba(12, 27, 60, 0.12); /** Colour used inside the inset neutral effect. Do not use as a plain fill. Pressed state. */
+  --effects-shadow-popover-default: rgba(12, 27, 60, 0.12); /** Colour used inside the shadow popover effect. Do not use as a plain fill. */
+  --effects-shadow-xs-default: rgba(12, 27, 60, 0.04); /** Colour used inside the shadow xs effect. Do not use as a plain fill. */
+  --border-radius-none: var(--border-radius-0); /** Square corners (0 px). For full-bleed photos and edges that touch the screen. */
+  --border-radius-xs: var(--border-radius-4); /** Small corners (4 px). For thin bars and tiny shapes, such as the Home Indicator. */
+  --border-radius-md: var(--border-radius-12); /** Medium corners (12 px). For small cards, inputs and list photos. */
+  --border-radius-lg: var(--border-radius-20); /** Large corners (20 px). For cards, such as Nuzul / Stay Row. */
+  --border-radius-xl: var(--border-radius-24); /** Extra large corners (24 px). For large photos, such as Nuzul / Destination. */
+  --border-radius-full: var(--border-radius-999); /** Fully round (999 px). For pills and circles: Button, Filter Chip, Badge, Icon Button, Map Price Pin. */
+  --font-size-text-xs: var(--font-size-11); /** Font size of 11 px for the smallest text, for example tab labels. */
+  --font-size-text-sm: var(--font-size-12); /** Font size of 12 px for captions and small labels. */
+  --font-size-text-base: var(--font-size-14); /** Font size of 14 px for compact text, for example button labels. */
+  --font-size-text-md: var(--scale-16); /** Font size of 16 px for body text and list titles. */
+  --font-size-text-lg: var(--scale-20); /** Font size of 20 px for section titles. */
+  --font-size-headline-xs: var(--scale-28); /** Font size of 28 px for headlines. */
+  --font-family-headline: var(--font-family-readex-pro); /** Font family Readex Pro for headlines. */
+  --font-family-text: var(--font-family-readex-pro); /** Font family Readex Pro for all other text. */
+  --font-weight-regular: var(--font-weight-400); /** Font weight Regular for body text. */
+  --font-weight-medium: var(--font-weight-500); /** Font weight Medium for labels and emphasis. */
+  --font-weight-semibold: var(--font-weight-600); /** Font weight Semi Bold for titles and buttons. */
+  --font-weight-bold: var(--font-weight-700); /** Font weight Bold for headings and selected tab labels. */
+  --spacing-none: var(--scale-0); /** Space of 0 px, for gaps between elements and padding inside them. */
+  --spacing-2xs: var(--scale-2); /** Space of 2 px, for gaps between elements and padding inside them. */
+  --spacing-xs: var(--scale-4); /** Space of 4 px, for gaps between elements and padding inside them. */
+  --spacing-sm: var(--scale-8); /** Space of 8 px, for gaps between elements and padding inside them. */
+  --spacing-md: var(--scale-12); /** Space of 12 px, for gaps between elements and padding inside them. */
+  --spacing-lg: var(--scale-16); /** Space of 16 px, for gaps between elements and padding inside them. */
+  --spacing-xl: var(--scale-20); /** Space of 20 px, for gaps between elements and padding inside them. */
+  --spacing-2xl: var(--scale-24); /** Space of 24 px, for gaps between elements and padding inside them. */
+  --spacing-3xl: var(--scale-32); /** Space of 32 px, for gaps between elements and padding inside them. */
+  --border-width-sm: var(--scale-1); /** Default stroke (1 px). For borders and outlines, such as Filter Chip, Icon Button and Map Price Pin. */
+  --border-width-md: var(--scale-2); /** Heavy stroke (2 px). For icon strokes and selected or focused outlines. */
+  --component-height-xs: var(--scale-28); /** Height of a control, 28 px (size xs). */
+  --component-height-sm: var(--scale-36); /** Height of a control, 36 px (size sm). */
+  --component-height-md: var(--scale-44); /** Height of a control, 44 px (size md). */
+  --component-height-lg: var(--scale-48); /** Height of a control, 48 px (size lg). */
+  --component-height-2xl: var(--scale-56); /** Height of a control, 56 px (size 2xl). */
+  --icon-size-xs: var(--scale-12); /** Icon size 12 px. For tiny icons inside small text. */
+  --icon-size-sm: var(--scale-16); /** Icon size 16 px. For icons next to small text, such as the rating star. */
+  --icon-size-md: var(--scale-20); /** Icon size 20 px. For icons inside controls, such as Filter Chip and the search field. */
+  --icon-size-lg: var(--scale-24); /** Icon size 24 px. The default for standalone icons, such as Icon Button and Tab Item. */
+  --icon-size-xl: var(--scale-32); /** Icon size 32 px. For large icons in empty states and highlights. */
+  --line-height-text-xs: var(--scale-16); /** Line height of 16 px. Pair it with font-size/text-xs. */
+  --line-height-text-sm: var(--scale-20); /** Line height of 20 px. Pair it with font-size/text-sm. */
+  --line-height-text-base: var(--scale-20); /** Line height of 20 px. Pair it with font-size/text-base. */
+  --line-height-text-md: var(--scale-24); /** Line height of 24 px. Pair it with font-size/text-md. */
+  --line-height-text-lg: var(--scale-28); /** Line height of 28 px. Pair it with font-size/text-lg. */
+  --line-height-headline-xs: var(--scale-36); /** Line height of 36 px. Pair it with font-size/headline-xs. */
+  --background-brand-on-solid-default: var(--color-base-white); /** Fill for a layer on top of a solid brand fill. */
+  --background-brand-solid-default: var(--color-brand-500); /** Fill for a solid brand fill, for example the Primary Button. Default state. */
+  --background-brand-solid-hover: var(--color-brand-600); /** Fill for a solid brand fill, for example the Primary Button. Hover state. */
+  --background-brand-solid-pressed: var(--color-brand-700); /** Fill for a solid brand fill, for example the Primary Button. Pressed state. */
+  --background-brand-solid-focus: var(--color-brand-500); /** Fill for a solid brand fill, for example the Primary Button. Focus state. */
+  --background-brand-solid-disabled: var(--color-neutral-200); /** Fill for a disabled solid brand control, such as a disabled Primary Button. */
+  --background-brand-subtle-hover: var(--color-brand-100); /** Fill for a soft brand tint, for example a selected tab. Hover state. */
+  --background-brand-subtle-pressed: var(--color-brand-200); /** Fill for a soft brand tint, for example a selected tab. Pressed state. */
+  --background-brand-subtle-focus: var(--color-brand-50); /** Fill for a soft brand tint, for example a selected tab. Focus state. */
+  --background-canvas-default: var(--color-neutral-100); /** Fill for the app canvas behind surfaces. Default state. */
+  --background-error-solid-default: var(--color-red-500); /** Solid red fill for destructive actions, such as a Delete button. Default state. */
+  --background-error-solid-hover: var(--color-red-600); /** Solid red fill for destructive actions, such as a Delete button. Hover state. */
+  --background-error-solid-pressed: var(--color-red-700); /** Solid red fill for destructive actions, such as a Delete button. Pressed state. */
+  --background-error-solid-focus: var(--color-red-500); /** Solid red fill for destructive actions, such as a Delete button. Focus state. */
+  --background-error-subtle-default: var(--color-red-100); /** Fill for an error message. Default state. */
+  --background-on-media-default: var(--color-base-white); /** Fill for a control placed on a photo, such as a save button on a stay photo. Default state. */
+  --background-primary-default: var(--color-base-white); /** Fill for the main page and card surface. Default state. */
+  --background-primary-pressed: var(--color-neutral-200); /** Fill for the main page and card surface. Pressed state. */
+  --background-primary-inverse-default: var(--color-neutral-900); /** Fill for a surface that contrasts with the main one. Light: dark. Dark: light. */
+  --background-primary-solid-default: var(--color-neutral-900); /** Fill for a solid dark fill. */
+  --background-secondary-default: var(--color-neutral-200); /** Fill for a raised or secondary surface. Default state. */
+  --background-secondary-hover: var(--color-neutral-100); /** Fill for a raised or secondary surface. Hover state. */
+  --background-secondary-pressed: var(--color-neutral-200); /** Fill for a raised or secondary surface. Pressed state. */
+  --background-secondary-focus: var(--color-neutral-100); /** Fill for a raised or secondary surface. Focus state. */
+  --background-success-subtle-default: var(--color-green-100); /** Fill for a success message. Default state. */
+  --background-system-island-default: var(--color-base-black); /** Fill for the iPhone Dynamic Island. */
+  --background-tertiary-default: var(--color-neutral-100); /** Fill for a sunken or quiet surface, for example the Tab Bar. Default state. */
+  --background-warning-subtle-default: var(--color-amber-100); /** Fill for a warning message. Default state. */
+  --border-brand-default: var(--color-brand-500); /** Outline for brand-coloured controls, such as a selected chip or a focused field. Default state. */
+  --border-brand-pressed: var(--color-brand-700); /** Outline for brand-coloured controls, such as a selected chip or a focused field. Pressed state. */
+  --border-brand-focus: var(--color-brand-500); /** Outline for brand-coloured controls, such as a selected chip or a focused field. Focus state. */
+  --border-error-default: var(--color-red-700); /** Outline for a field or card in an error state. Default state. */
+  --border-primary-default: var(--color-neutral-300); /** Border colour for standard borders and dividers. Default state. */
+  --border-primary-strong-default: var(--color-neutral-500); /** Border colour for borders that need more contrast. */
+  --border-secondary-default: var(--color-neutral-200); /** Border colour for soft borders, for example around Icon Button. Default state. */
+  --effects-ring-brand-default: var(--color-brand-500); /** Colour used inside the ring brand effect. Do not use as a plain fill. */
+  --effects-surface-highlight-default: var(--color-white-alpha-0); /** Colour used inside the surface highlight effect. Do not use as a plain fill. */
+  --icon-brand-default: var(--color-brand-600); /** Brand-coloured icons, for example in the selected Tab Item. Default state. */
+  --icon-brand-pressed: var(--color-brand-800); /** Brand-coloured icons, for example in the selected Tab Item. Pressed state. */
+  --icon-brand-on-solid-default: var(--color-base-white); /** Icons on a solid brand fill, such as inside a Primary Button. Default state. */
+  --icon-error-on-solid-default: var(--color-base-white); /** Icons on a solid error fill, such as inside a destructive button. Default state. */
+  --icon-primary-default: var(--color-neutral-900); /** Main icon colour, for icons next to main text and in Icon Button. Default state. */
+  --icon-primary-pressed: var(--color-neutral-900); /** Main icon colour, for icons next to main text and in Icon Button. Pressed state. */
+  --icon-primary-disabled: var(--color-neutral-400); /** Main icon colour when the control is disabled. */
+  --icon-primary-inverse-default: var(--color-base-white); /** Colour of icons on a contrasting fill. Light: white. Dark: dark ink. For icons that stay white on a brand fill use icon/brand/on-solid/default. */
+  --icon-secondary-default: var(--color-neutral-700); /** Icons next to supporting text, such as metadata rows. Default state. */
+  --icon-tertiary-default: var(--color-neutral-600); /** Quiet icons that should recede, such as placeholder icons in a field. Default state. */
+  --icon-warning-default: var(--color-orange-800); /** Icons in warning messages. Default state. */
+  --map-building-default: var(--color-sand-100); /** Map colour for buildings. Default state. */
+  --map-land-default: var(--color-sand-50); /** Map colour for land. Default state. */
+  --map-road-major-default: var(--color-base-white); /** Map colour for major roads. Default state. */
+  --text-brand-default: var(--color-brand-600); /** Colour of text for brand-coloured text and links. Default state. */
+  --text-brand-hover: var(--color-brand-700); /** Colour of text for brand-coloured text and links. Hover state. */
+  --text-brand-pressed: var(--color-brand-800); /** Colour of text for brand-coloured text and links. Pressed state. */
+  --text-brand-focus: var(--color-brand-600); /** Colour of text for brand-coloured text and links. Focus state. */
+  --text-brand-on-canvas-default: var(--color-brand-600); /** Colour of text for brand-coloured text on the app canvas. */
+  --text-brand-on-solid-default: var(--color-base-white); /** Text on a solid brand fill, such as the Primary Button label. Default state. */
+  --text-error-on-solid-default: var(--color-base-white); /** Text on a solid error fill, such as a destructive button label. Default state. */
+  --text-on-media-default: var(--color-base-white); /** Colour of text for text placed on photos. Default state. */
+  --text-primary-default: var(--color-neutral-900); /** Main text colour: titles, body text and labels. Default state. */
+  --text-primary-hover: var(--color-neutral-800); /** Main text colour: titles, body text and labels. Hover state. */
+  --text-primary-pressed: var(--color-neutral-900); /** Main text colour: titles, body text and labels. Pressed state. */
+  --text-primary-focus: var(--color-neutral-900); /** Main text colour: titles, body text and labels. Focus state. */
+  --text-primary-disabled: var(--color-neutral-400); /** Main text colour when the control is disabled. */
+  --text-primary-inverse-default: var(--color-base-white); /** Colour of text on a contrasting fill. Light: white, for dark or solid fills. Dark: dark ink, for light fills. For text that stays white on a brand fill use text/brand/on-solid/default. */
+  --text-primary-on-subtle-default: var(--color-neutral-900); /** Colour of text for text on a subtle feedback surface. */
+  --text-secondary-default: var(--color-neutral-700); /** Colour of text for supporting text. Default state. */
+  --text-tertiary-default: var(--color-neutral-600); /** Colour of text for quiet text such as captions and metadata. Default state. */
+  --button-color-background-primary-default: var(--background-brand-solid-default); /** Button background colour for the primary hierarchy. Aliases a semantic token. */
+  --button-color-background-primary-hover: var(--background-brand-solid-hover); /** Button background colour for the primary hierarchy, hover state. Aliases a semantic token. */
+  --button-color-background-primary-disabled: var(--background-brand-solid-disabled); /** Button background colour for the primary hierarchy, disabled state. Aliases a semantic token. */
+  --button-color-background-secondary-default: var(--background-primary-default); /** Button background colour for the secondary hierarchy. Aliases a semantic token. */
+  --button-color-background-secondary-hover: var(--background-secondary-default); /** Button background colour for the secondary hierarchy, hover state. Aliases a semantic token. */
+  --button-color-border-secondary-default: var(--border-primary-default); /** Button border colour for the secondary hierarchy. Aliases a semantic token. */
+  --button-color-text-primary-default: var(--text-brand-on-solid-default); /** Button text colour for the primary hierarchy. Aliases text/brand/on-solid/default, so it stays white on the brand fill in Light and Dark. */
+  --button-color-text-primary-disabled: var(--text-primary-disabled); /** Button text colour for the primary hierarchy, disabled state. Aliases a semantic token. */
+  --button-color-text-secondary-default: var(--text-primary-default); /** Button text colour for the secondary hierarchy. Aliases a semantic token. */
+  --input-color-background-default: var(--background-primary-default); /** Input background colour in the default state. Aliases a semantic token. */
+  --input-color-border-default: var(--border-primary-default); /** Input border colour in the default state. Aliases a semantic token. */
+  --input-color-border-focused: var(--background-brand-solid-default); /** Input border colour in the focus state. Aliases a semantic token. */
+  --input-color-border-error: var(--border-error-default); /** Input border colour in the error state. Aliases a semantic token. */
+}

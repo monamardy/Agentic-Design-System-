@@ -1,0 +1,108 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+[data-theme="dark"] {
+  --background-brand-on-solid-pressed: rgba(255, 255, 255, 0.28); /** Fill for a layer on top of a solid brand fill. Pressed state. */
+  --background-brand-on-solid-subtle-default: rgba(255, 255, 255, 0.16); /** Fill for a faint layer on top of a solid brand fill. */
+  --border-brand-on-solid-subtle-default: rgba(255, 255, 255, 0.28); /** Border colour for a faint border on a solid brand fill. */
+  --effects-bevel-brand-highlight-default: rgba(255, 255, 255, 0.34); /** Colour used inside the bevel brand highlight effect. Do not use as a plain fill. */
+  --effects-bevel-brand-shade-default: rgba(67, 20, 65, 0.24); /** Colour used inside the bevel brand shade effect. Do not use as a plain fill. */
+  --effects-bevel-neutral-highlight-default: rgba(255, 255, 255, 0.1); /** Colour used inside the bevel neutral highlight effect. Do not use as a plain fill. */
+  --effects-bevel-neutral-shade-default: rgba(0, 0, 0, 0.24); /** Colour used inside the bevel neutral shade effect. Do not use as a plain fill. */
+  --effects-glass-border-default: rgba(255, 255, 255, 0.12); /** Colour used inside the glass border effect. Do not use as a plain fill. */
+  --effects-glass-fill-default: rgba(27, 32, 41, 0.8); /** Colour used inside the glass fill effect. Do not use as a plain fill. */
+  --effects-gloss-brand-default: rgba(255, 255, 255, 0.16); /** Colour used inside the gloss brand effect. Do not use as a plain fill. Default state. */
+  --effects-gloss-brand-hover: rgba(255, 255, 255, 0.28); /** Colour used inside the gloss brand effect. Do not use as a plain fill. Hover state. */
+  --effects-gloss-brand-pressed: rgba(255, 255, 255, 0.08); /** Colour used inside the gloss brand effect. Do not use as a plain fill. Pressed state. */
+  --effects-gloss-brand-mid-default: rgba(255, 255, 255, 0.04); /** Colour used inside the gloss brand mid effect. Do not use as a plain fill. Default state. */
+  --effects-gloss-brand-mid-hover: rgba(255, 255, 255, 0.1); /** Colour used inside the gloss brand mid effect. Do not use as a plain fill. Hover state. */
+  --effects-gloss-brand-mid-pressed: rgba(255, 255, 255, 0.04); /** Colour used inside the gloss brand mid effect. Do not use as a plain fill. Pressed state. */
+  --effects-gloss-neutral-bottom-default: rgba(255, 255, 255, 0); /** Colour used inside the gloss neutral bottom effect. Do not use as a plain fill. */
+  --effects-gloss-neutral-top-default: rgba(255, 255, 255, 0.06); /** Colour used inside the gloss neutral top effect. Do not use as a plain fill. */
+  --effects-inset-brand-pressed: rgba(67, 20, 65, 0.32); /** Colour used inside the inset brand effect. Do not use as a plain fill. Pressed state. */
+  --effects-inset-neutral-pressed: rgba(0, 0, 0, 0.3); /** Colour used inside the inset neutral effect. Do not use as a plain fill. Pressed state. */
+  --effects-shadow-popover-default: rgba(0, 0, 0, 0.56); /** Colour used inside the shadow popover effect. Do not use as a plain fill. */
+  --effects-shadow-xs-default: rgba(0, 0, 0, 0.3); /** Colour used inside the shadow xs effect. Do not use as a plain fill. */
+  --background-brand-on-solid-default: var(--color-base-white); /** Fill for a layer on top of a solid brand fill. */
+  --background-brand-solid-default: var(--color-brand-500); /** Fill for a solid brand fill, for example the Primary Button. Default state. */
+  --background-brand-solid-hover: var(--color-brand-600); /** Fill for a solid brand fill, for example the Primary Button. Hover state. */
+  --background-brand-solid-pressed: var(--color-brand-700); /** Fill for a solid brand fill, for example the Primary Button. Pressed state. */
+  --background-brand-solid-focus: var(--color-brand-500); /** Fill for a solid brand fill, for example the Primary Button. Focus state. */
+  --background-brand-solid-disabled: var(--color-ink-800); /** Fill for a disabled solid brand control, such as a disabled Primary Button. */
+  --background-brand-subtle-hover: var(--color-brand-alpha-14); /** Fill for a soft brand tint, for example a selected tab. Hover state. */
+  --background-brand-subtle-pressed: var(--color-brand-alpha-18); /** Fill for a soft brand tint, for example a selected tab. Pressed state. */
+  --background-brand-subtle-focus: var(--color-brand-alpha-10); /** Fill for a soft brand tint, for example a selected tab. Focus state. */
+  --background-canvas-default: var(--color-ink-950); /** Fill for the app canvas behind surfaces. Default state. */
+  --background-error-solid-default: var(--color-red-500); /** Solid red fill for destructive actions, such as a Delete button. Default state. */
+  --background-error-solid-hover: var(--color-red-600); /** Solid red fill for destructive actions, such as a Delete button. Hover state. */
+  --background-error-solid-pressed: var(--color-red-700); /** Solid red fill for destructive actions, such as a Delete button. Pressed state. */
+  --background-error-solid-focus: var(--color-red-500); /** Solid red fill for destructive actions, such as a Delete button. Focus state. */
+  --background-error-subtle-default: var(--color-red-700); /** Fill for an error message. Default state. */
+  --background-on-media-default: var(--color-base-white); /** Fill for a control placed on a photo, such as a save button on a stay photo. Default state. */
+  --background-primary-default: var(--color-ink-900); /** Fill for the main page and card surface. Default state. */
+  --background-primary-pressed: var(--color-white-alpha-8); /** Fill for the main page and card surface. Pressed state. */
+  --background-primary-inverse-default: var(--color-neutral-75); /** Fill for a surface that contrasts with the main one. Light: dark. Dark: light. */
+  --background-primary-solid-default: var(--color-ink-750); /** Fill for a solid dark fill. */
+  --background-secondary-default: var(--color-ink-850); /** Fill for a raised or secondary surface. Default state. */
+  --background-secondary-hover: var(--color-ink-800); /** Fill for a raised or secondary surface. Hover state. */
+  --background-secondary-pressed: var(--color-ink-750); /** Fill for a raised or secondary surface. Pressed state. */
+  --background-secondary-focus: var(--color-ink-800); /** Fill for a raised or secondary surface. Focus state. */
+  --background-success-subtle-default: var(--color-green-700); /** Fill for a success message. Default state. */
+  --background-system-island-default: var(--color-base-black); /** Fill for the iPhone Dynamic Island. */
+  --background-tertiary-default: var(--color-ink-800); /** Fill for a sunken or quiet surface, for example the Tab Bar. Default state. */
+  --background-warning-subtle-default: var(--color-amber-700); /** Fill for a warning message. Default state. */
+  --border-brand-default: var(--color-brand-400); /** Outline for brand-coloured controls, such as a selected chip or a focused field. Default state. */
+  --border-brand-pressed: var(--color-brand-300); /** Outline for brand-coloured controls, such as a selected chip or a focused field. Pressed state. */
+  --border-brand-focus: var(--color-brand-400); /** Outline for brand-coloured controls, such as a selected chip or a focused field. Focus state. */
+  --border-error-default: var(--color-red-100); /** Outline for a field or card in an error state. Default state. */
+  --border-primary-default: var(--color-white-alpha-10); /** Border colour for standard borders and dividers. Default state. */
+  --border-primary-strong-default: var(--color-white-alpha-14); /** Border colour for borders that need more contrast. */
+  --border-secondary-default: var(--color-white-alpha-6); /** Border colour for soft borders, for example around Icon Button. Default state. */
+  --effects-ring-brand-default: var(--color-brand-400); /** Colour used inside the ring brand effect. Do not use as a plain fill. */
+  --effects-surface-highlight-default: var(--color-white-alpha-4); /** Colour used inside the surface highlight effect. Do not use as a plain fill. */
+  --icon-brand-default: var(--color-brand-300); /** Brand-coloured icons, for example in the selected Tab Item. Default state. */
+  --icon-brand-pressed: var(--color-brand-100); /** Brand-coloured icons, for example in the selected Tab Item. Pressed state. */
+  --icon-brand-on-solid-default: var(--color-base-white); /** Icons on a solid brand fill, such as inside a Primary Button. Default state. */
+  --icon-error-on-solid-default: var(--color-base-white); /** Icons on a solid error fill, such as inside a destructive button. Default state. */
+  --icon-primary-default: var(--color-neutral-75); /** Main icon colour, for icons next to main text and in Icon Button. Default state. */
+  --icon-primary-pressed: var(--color-neutral-75); /** Main icon colour, for icons next to main text and in Icon Button. Pressed state. */
+  --icon-primary-disabled: var(--color-neutral-600); /** Main icon colour when the control is disabled. */
+  --icon-primary-inverse-default: var(--color-neutral-900); /** Colour of icons on a contrasting fill. Light: white. Dark: dark ink. For icons that stay white on a brand fill use icon/brand/on-solid/default. */
+  --icon-secondary-default: var(--color-neutral-350); /** Icons next to supporting text, such as metadata rows. Default state. */
+  --icon-tertiary-default: var(--color-neutral-450); /** Quiet icons that should recede, such as placeholder icons in a field. Default state. */
+  --icon-warning-default: var(--color-orange-300); /** Icons in warning messages. Default state. */
+  --map-building-default: var(--color-ink-800); /** Map colour for buildings. Default state. */
+  --map-land-default: var(--color-ink-850); /** Map colour for land. Default state. */
+  --map-road-major-default: var(--color-slate-700); /** Map colour for major roads. Default state. */
+  --text-brand-default: var(--color-brand-300); /** Colour of text for brand-coloured text and links. Default state. */
+  --text-brand-hover: var(--color-brand-200); /** Colour of text for brand-coloured text and links. Hover state. */
+  --text-brand-pressed: var(--color-brand-100); /** Colour of text for brand-coloured text and links. Pressed state. */
+  --text-brand-focus: var(--color-brand-300); /** Colour of text for brand-coloured text and links. Focus state. */
+  --text-brand-on-canvas-default: var(--color-brand-300); /** Colour of text for brand-coloured text on the app canvas. */
+  --text-brand-on-solid-default: var(--color-base-white); /** Text on a solid brand fill, such as the Primary Button label. Default state. */
+  --text-error-on-solid-default: var(--color-base-white); /** Text on a solid error fill, such as a destructive button label. Default state. */
+  --text-on-media-default: var(--color-base-white); /** Colour of text for text placed on photos. Default state. */
+  --text-primary-default: var(--color-neutral-75); /** Main text colour: titles, body text and labels. Default state. */
+  --text-primary-hover: var(--color-base-white); /** Main text colour: titles, body text and labels. Hover state. */
+  --text-primary-pressed: var(--color-neutral-75); /** Main text colour: titles, body text and labels. Pressed state. */
+  --text-primary-focus: var(--color-neutral-75); /** Main text colour: titles, body text and labels. Focus state. */
+  --text-primary-disabled: var(--color-neutral-500); /** Main text colour when the control is disabled. */
+  --text-primary-inverse-default: var(--color-neutral-900); /** Colour of text on a contrasting fill. Light: white, for dark or solid fills. Dark: dark ink, for light fills. For text that stays white on a brand fill use text/brand/on-solid/default. */
+  --text-primary-on-subtle-default: var(--color-neutral-0); /** Colour of text for text on a subtle feedback surface. */
+  --text-secondary-default: var(--color-neutral-350); /** Colour of text for supporting text. Default state. */
+  --text-tertiary-default: var(--color-neutral-450); /** Colour of text for quiet text such as captions and metadata. Default state. */
+  --button-color-background-primary-default: var(--background-brand-solid-default); /** Button background colour for the primary hierarchy. Aliases a semantic token. */
+  --button-color-background-primary-hover: var(--background-brand-solid-hover); /** Button background colour for the primary hierarchy, hover state. Aliases a semantic token. */
+  --button-color-background-primary-disabled: var(--background-brand-solid-disabled); /** Button background colour for the primary hierarchy, disabled state. Aliases a semantic token. */
+  --button-color-background-secondary-default: var(--background-primary-default); /** Button background colour for the secondary hierarchy. Aliases a semantic token. */
+  --button-color-background-secondary-hover: var(--background-secondary-default); /** Button background colour for the secondary hierarchy, hover state. Aliases a semantic token. */
+  --button-color-border-secondary-default: var(--border-primary-default); /** Button border colour for the secondary hierarchy. Aliases a semantic token. */
+  --button-color-text-primary-default: var(--text-brand-on-solid-default); /** Button text colour for the primary hierarchy. Aliases text/brand/on-solid/default, so it stays white on the brand fill in Light and Dark. */
+  --button-color-text-primary-disabled: var(--text-primary-disabled); /** Button text colour for the primary hierarchy, disabled state. Aliases a semantic token. */
+  --button-color-text-secondary-default: var(--text-primary-default); /** Button text colour for the secondary hierarchy. Aliases a semantic token. */
+  --input-color-background-default: var(--background-primary-default); /** Input background colour in the default state. Aliases a semantic token. */
+  --input-color-border-default: var(--border-primary-default); /** Input border colour in the default state. Aliases a semantic token. */
+  --input-color-border-focused: var(--background-brand-solid-default); /** Input border colour in the focus state. Aliases a semantic token. */
+  --input-color-border-error: var(--border-error-default); /** Input border colour in the error state. Aliases a semantic token. */
+}
