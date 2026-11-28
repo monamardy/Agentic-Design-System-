@@ -1,4 +1,4 @@
-import { Badge, Button, IconButton, NuzulStayCard, iconNames } from '../components';
+import { Badge, Button, IconButton, NuzulStayCard, TabBar, iconNames } from '../components';
 import { ThemeSwitch } from './ThemeSwitch';
 
 const states = [
@@ -79,6 +79,14 @@ export function Components() {
             <NuzulStayCard showBadge={false} name="Cove house" place="Beach house in Dibba" price="AED 1,240" />
             <span className="showcase__caption">Show Badge False</span>
           </div>
+        </div>
+      </section>
+
+      <section className="showcase">
+        <h2 className="showcase__title">Tab Bar</h2>
+        <div className="showcase__cards">
+          <div className="showcase__cell"><TabBar selectedIndex={0} /><span className="showcase__caption">Explore selected</span></div>
+          <div className="showcase__cell"><TabBar selectedIndex={2} /><span className="showcase__caption">Trips selected</span></div>
         </div>
       </section>
     </main>
