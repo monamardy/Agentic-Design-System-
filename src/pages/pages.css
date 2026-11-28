@@ -88,7 +88,7 @@ body { margin: var(--spacing-none); background: var(--background-canvas-default)
   line-height: var(--line-height-text-sm);
   color: var(--text-tertiary-default);
 }
-.missing:last-of-type { margin-bottom: var(--spacing-md); }
+.missing--before-stays { margin-bottom: var(--spacing-md); }
 .explore__stays { display: flex; flex-direction: column; gap: var(--spacing-xl); }
 .explore__tab-bar { position: absolute; left: 0; right: 0; bottom: 0; }
 

@@ -19,6 +19,6 @@ Not part of the pattern: the iPhone status bar and the Home Indicator, which com
 
 ## Rules for every screen
 - Use our components first. A part with no component gets a note naming it, never a drawing.
-- Pages import only from `src/components`.
+- Pages import design-system parts only from `src/components`. Page-only tools that aren't part of the product, such as the Light/Dark `ThemeSwitch`, live in `src/pages`.
 - Gaps between sections use spacing tokens. If Figma's value has no token, use the nearest one and write it down here.
 - The page has one main heading (`h1`), and each section is a landmark or a heading.

@@ -7,8 +7,9 @@ export type TabItem = { label: string; icon: IconName };
 export type TabBarProps = {
   /** The four tabs. Figma's Tab Bar always has four. */
   items?: TabItem[];
-  /** Not in Figma yet: which tab is Selected (Tab Item Selected=True). */
+  /** Which tab is Selected: Tab Item Selected=True in Figma. */
   selectedIndex?: number;
+  /** Not in Figma yet: what happens when a tab is chosen. */
   onSelect?: (index: number) => void;
 } & Omit<HTMLAttributes<HTMLElement>, 'onSelect'>;
 
