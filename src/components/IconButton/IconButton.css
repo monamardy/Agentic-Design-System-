@@ -24,7 +24,10 @@
 .icon-button:focus-visible,
 .icon-button[data-state='focus'] {
   outline: none;
+  /* the ring is added on top of the bevel, so the bevel stays */
   box-shadow:
+    inset 0 var(--border-width-sm) var(--border-width-sm) var(--effects-bevel-neutral-highlight-default),
+    inset 0 calc(-1 * var(--border-width-md)) 0 var(--effects-bevel-neutral-shade-default),
     0 0 0 var(--spacing-2xs) var(--background-primary-default),
     0 0 0 var(--spacing-xs) var(--effects-ring-brand-default);
 }

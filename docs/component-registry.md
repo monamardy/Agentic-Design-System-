@@ -33,7 +33,7 @@ Icons come from the Figma icon set as `<Icon name="…" />`, drawn with `current
 - **Primary text:** `button/color/text/primary/default`, `…/disabled`.
 - **Link Color text:** `text/brand/on-canvas/default`, `text/brand/hover`, `text/brand/pressed`, `text/primary/disabled`.
 - **Shape and spacing:** `border-radius/full`, `component-height/lg`, padding `spacing/md` and `spacing/lg`, gap `spacing/sm`.
-- **Focus:** a 2 px `background/primary/default` gap and a 4 px `effects/ring-brand/default` ring (Primary), or a `border/brand/focus` outline (Link Color).
+- **Focus:** the same ring as Figma, two shadows spreading out to 2 px (`background/primary/default`, the gap) and to 4 px (`effects/ring-brand/default`). So 2 px of brand ring shows. The Primary fill becomes `background/brand/solid/focus`. Link Color gets a `border/brand/focus` outline in `text/brand/focus`.
 
 **Not in Figma yet:**
 - The label is the button's `children`, because the Figma Button has no Text property.
@@ -58,7 +58,8 @@ Icons come from the Figma icon set as `<Icon name="…" />`, drawn with `current
 
 **Not in Figma yet:**
 - `label` (required): the accessible name for screen readers, such as "Notifications". An icon-only button has no visible text.
-- `pressed`: true or false, for a toggle like Save. The Stay Card uses it.
+- `pressed`: true or false, for a toggle like Save. The Stay Card uses it. It's named after the HTML `aria-pressed` it sets, and it's the card's `Selected`, one level down. It can be renamed `selected` if Icon Button gets a Selected variant in Figma.
+- Page Indicator has no React component yet. The Stay Card draws its dots inside the card until it gets one.
 - Hover, Pressed and Disabled aren't designed in Figma. The code only adds the Focus ring, because the keyboard needs it.
 
 **Use it when:** you need a round icon-only action, such as notifications, filters or save. **Not when:** it's the main action (use Button).
