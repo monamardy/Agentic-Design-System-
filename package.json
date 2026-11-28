@@ -10,12 +10,16 @@
     "dev": "vite",
     "check:tokens": "node scripts/check-tokens.mjs",
     "build": "node scripts/check-tokens.mjs && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "storybook": "storybook dev -p 6006 --no-open"
   },
   "devDependencies": {
+    "@storybook/addon-a11y": "^10.6.9",
+    "@storybook/react-vite": "^10.6.9",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
+    "storybook": "^10.6.9",
     "style-dictionary": "^4.0.0",
     "typescript": "^7.0.2",
     "vite": "^8.4.0"
