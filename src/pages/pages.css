@@ -1,0 +1,57 @@
+/* Page layout. Only token names. */
+body { margin: var(--spacing-none); background: var(--background-canvas-default); }
+
+.page {
+  min-height: 100vh; /* raw-ok: full screen height, a layout value with no token */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3xl);
+  padding: var(--spacing-2xl);
+  background: var(--background-canvas-default);
+  color: var(--text-primary-default);
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-text-md);
+  line-height: var(--line-height-text-md);
+}
+.page__header { display: flex; align-items: center; justify-content: space-between; gap: var(--spacing-lg); flex-wrap: wrap; }
+.page__title {
+  margin: var(--spacing-none);
+  font-family: var(--font-family-headline);
+  font-size: var(--font-size-headline-xs);
+  line-height: var(--line-height-headline-xs);
+  font-weight: var(--font-weight-bold);
+}
+.page__nav { display: flex; align-items: center; gap: var(--spacing-lg); }
+.page__nav a { color: var(--text-brand-on-canvas-default); font-weight: var(--font-weight-semibold); }
+
+.showcase { display: flex; flex-direction: column; gap: var(--spacing-lg); }
+.showcase__title {
+  margin: var(--spacing-none);
+  font-size: var(--font-size-text-lg);
+  line-height: var(--line-height-text-lg);
+  font-weight: var(--font-weight-bold);
+}
+.showcase__grid { display: flex; flex-wrap: wrap; gap: var(--spacing-2xl); align-items: flex-start; }
+.showcase__cards { display: flex; flex-wrap: wrap; gap: var(--spacing-2xl); }
+.showcase__cards .showcase__cell { width: 362px; /* raw-ok: the Stay Card's default width in Figma */ }
+.showcase__cell { display: flex; flex-direction: column; align-items: flex-start; gap: var(--spacing-sm); }
+.showcase__caption { font-size: var(--font-size-text-sm); line-height: var(--line-height-text-sm); color: var(--text-tertiary-default); }
+
+.theme-switch {
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-text-base);
+  line-height: var(--line-height-text-base);
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border-radius: var(--border-radius-full);
+  border: var(--border-width-sm) solid var(--border-primary-default);
+  background: var(--background-secondary-default);
+  color: var(--text-primary-default);
+  cursor: pointer;
+}
+.theme-switch:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 var(--spacing-2xs) var(--background-primary-default),
+    0 0 0 var(--spacing-xs) var(--effects-ring-brand-default);
+}

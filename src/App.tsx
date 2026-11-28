@@ -1,31 +1,14 @@
 import { useEffect, useState } from 'react';
-import './App.css';
+import { Components } from './pages/Components';
+import './pages/pages.css';
 
-type Theme = 'light' | 'dark';
-
+// Two pages: the Components page (default) and Explore (#explore, Topic 8).
 export default function App() {
-  const [theme, setTheme] = useState<Theme>('light');
-
-  // tokens.dark.css applies when <html data-theme="dark">.
+  const [hash, setHash] = useState(window.location.hash);
   useEffect(() => {
-    if (theme === 'dark') document.documentElement.dataset.theme = 'dark';
-    else delete document.documentElement.dataset.theme;
-  }, [theme]);
-
-  return (
-    <main className="page">
-      <button
-        type="button"
-        className="theme-switch"
-        aria-pressed={theme === 'dark'}
-        onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
-      >
-        {theme === 'dark' ? 'Switch to Light' : 'Switch to Dark'}
-      </button>
-
-      <button type="button" className="button">
-        Book now
-      </button>
-    </main>
-  );
+    const onHash = () => setHash(window.location.hash);
+    window.addEventListener('hashchange', onHash);
+    return () => window.removeEventListener('hashchange', onHash);
+  }, []);
+  return hash === '#explore' ? <p className="page">Explore is coming in Topic 8.</p> : <Components />;
 }
