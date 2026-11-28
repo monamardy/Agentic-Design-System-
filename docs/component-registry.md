@@ -110,3 +110,26 @@ Icons come from the Figma icon set as `<Icon name="…" />`, drawn with `current
 - The unit "night" stays fixed text, as in Figma.
 
 **Use it when:** you're browsing feeds where the photo sells the stay, such as Explore. **Not when:** you need a compact list of results (use Nuzul / Stay Row) or a price on the map (use Map Price Pin).
+
+---
+
+## Tab Bar → `TabBar` (added in Topic 8)
+
+Figma's Tab Bar is a glass pill with four Tab Items. Tab Item has `Selected=False/True` and a `Label` text. In code the four items are one component.
+
+| Figma property | Type | Values (default) | React prop |
+|---|---|---|---|
+| Tab Item › Selected | Variant (on/off) | False, True | `selectedIndex: number` (which item is Selected) |
+| Tab Item › Label | Text | any | `items[].label` |
+| Tab Item › Icon | Instance swap | an icon | `items[].icon` |
+
+**Tokens:**
+- **Glass:** `effects/glass-fill/default` with `effects/glass-border/default` at `border-width/sm`, `border-radius/full`, padding `spacing/xs`.
+- **Bar padding:** `spacing/sm`, `spacing/lg`, `spacing/3xl`.
+- **Tab Item:** padding `spacing/xs` and `spacing/sm`, gap `spacing/2xs`, icon at `icon-size/lg`.
+- **Unselected:** `icon/secondary/default`, with labels in `text/secondary/default`, `font-size/text-xs` and `font-weight/medium`.
+- **Selected:** `background/tertiary/default`, `icon/brand/default`, `text/brand/default` and `font-weight/bold`.
+
+**Not in Figma yet:** `onSelect`. The default items are Explore, Saved, Trips and Profile.
+
+**Use it when:** you need the app's bottom navigation, once per screen. **Not when:** you're filtering a list (use Filter Chip).
