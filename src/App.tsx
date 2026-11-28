@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import { Components } from './pages/Components';
-import { Explore } from './pages/Explore';
 import './pages/pages.css';
 
 // Two pages: the Components page (default) and Explore (#explore, Topic 8).
@@ -11,5 +10,5 @@ export default function App() {
     window.addEventListener('hashchange', onHash);
     return () => window.removeEventListener('hashchange', onHash);
   }, []);
-  return hash === '#explore' ? <Explore /> : <Components />;
+  return hash === '#explore' ? <p className="page">Explore is coming in Topic 8.</p> : <Components />;
 }
