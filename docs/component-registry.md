@@ -12,7 +12,7 @@ It was read from Figma once (file `STxEt8TZ29Xf9VaWpVf28f`, 2026-11-28). Build f
 - Prop names are the Figma names in camelCase.
 - Hover, Pressed and Focus are **not** props. They are CSS states from the state tokens: `:hover`, `:active` and `:focus-visible`.
 
-Icons come from the Figma icon set as `<Icon name="…" />`, drawn with `currentColor`. The 8 icons used so far are `heart`, `bell-01`, `sliders-01`, `star-01`, `compass-01`, `luggage-01`, `user-01` and `search-md`.
+Icons come from the Figma icon set as `<Icon name="…" />`, drawn with `currentColor`. The 10 icons used so far are `heart`, `bell-01`, `sliders-01`, `star-01`, `compass-01`, `luggage-01`, `user-01`, `search-md`, `chevron-left` and `chevron-down`.
 
 ---
 
@@ -133,3 +133,131 @@ Figma's Tab Bar is a glass pill with four Tab Items. Tab Item has `Selected=Fals
 **Not in Figma yet:** `onSelect`. The default items are Explore, Saved, Trips and Profile.
 
 **Use it when:** you need the app's bottom navigation, once per screen. **Not when:** you're filtering a list (use Filter Chip).
+
+---
+
+## Search Field → `SearchField`
+
+Not a Figma component yet: it is drawn in the Explore frame (`121:5713`). Built in code from an Icon and an Icon Button.
+
+| Part | React prop |
+|---|---|
+| Where ("Anywhere") | `query: string` |
+| When and who ("Any week, 2 guests") | `details: string` |
+| Filters | an Icon Button (`sliders-01`), `onFilters` |
+
+**Tokens:**
+- **Field:** `component-height/2xl` (56), `background/primary/default`, `border-width/sm` in `border/primary/default`, `border-radius/full`, padding `spacing/xl` and `spacing/sm`, gap `spacing/md`.
+- **Shadow:** `effects/shadow-popover/default`. Figma's shadow (0 6 20, 8%) is unlinked; the nearest is used.
+- **Text:** where in `text-md` medium, when in `text-sm` `text/tertiary/default`. Search icon at `icon-size/md`.
+- **Filters override:** 44 px (`component-height/md`), `background/brand/solid/default` with the brand gloss, icon in `icon/brand/on-solid/default`.
+
+**Not in Figma yet:** the component itself, `onSearch` and `onFilters`.
+
+**Use it when:** a screen starts a new search, such as Explore. **Not when:** a search is already made (use Search Bar).
+
+---
+
+## Destination → `Destination`
+
+| Figma property | Type | Values (default) | React prop |
+|---|---|---|---|
+| Label | Text | any (Liwa) | `label: string` |
+
+**Tokens:** photo 80 × 80 (no size token) at `border-radius/xl` on `background/tertiary/default`; gap `spacing/sm`; label `text-sm` medium in `text/primary/default`. Focus puts the brand ring on the photo.
+
+**Not in Figma yet:** `imageSrc` (an image fill in Figma). It is a button, so the place can be opened.
+
+**Use it when:** you browse places in a row, as on Explore. **Not when:** it's a stay (use Stay Card or Stay Row).
+
+---
+
+## Section Header → `SectionHeader`
+
+Made of a title and a Button (md, Link Color).
+
+| Figma property | Type | Values (default) | React prop |
+|---|---|---|---|
+| Title | Text | any (Stays for you) | `title: string` |
+| Button › label | Text | any (See all) | `actionLabel: string` |
+
+**Tokens:** title `text-lg` bold in `text/primary/default`; padding `spacing/md` top, `spacing/xs` bottom.
+
+**Not in Figma yet:** `showAction` (hide the action) and `onAction`. The title is an `h2`.
+
+**Use it when:** a section of a screen needs a title and a "See all". **Not when:** it's the screen title (use the page `h1`).
+
+---
+
+## Search Bar → `SearchBar`
+
+Not a Figma component yet: it is drawn in Search results (`121:5642`). Built in code from an Icon and an Icon Button.
+
+| Part | React prop |
+|---|---|
+| Back (`chevron-left`) | `onBack` |
+| Summary: where | `query: string` |
+| Summary: when and who | `details: string` |
+| Filters (Icon Button, `sliders-01`) | `onFilters` |
+
+**Tokens:** padding `spacing/md` and `spacing/xl`; Back 44 px (`component-height/md`) with the icon at `icon-size/lg`; summary 52 px high (no token, between `lg` and `2xl`), `background/primary/default`, `border/primary/default`, `border-radius/full`, padding `spacing/xl`; gap `spacing/sm`.
+
+**Not in Figma yet:** the component itself, `onBack`, `onEdit` and `onFilters`.
+
+**Use it when:** a search has been made and the results show below. **Not when:** starting a search (use Search Field).
+
+---
+
+## Filter Chip → `FilterChip`
+
+| Figma property | Type | Values (default) | React prop |
+|---|---|---|---|
+| Selected | Variant (on/off) | False, True (False) | `selected: boolean` |
+| Show Dropdown | Boolean | True, False (False) | `showDropdown: boolean` |
+| Label | Text | any | `label: string` |
+
+**Tokens:**
+- **Default:** `component-height/md` (44), `background/primary/default`, `border/primary/default`, `border-radius/full`, the neutral bevel; label `text-md` medium in `text/primary/default`.
+- **Selected:** `background/brand/solid/default`, `text/brand/on-solid/default`, the brand bevel.
+- **Dropdown:** `chevron-down` at `icon-size/sm`, gap `spacing/xs`.
+
+**Not in Figma yet:** Hover, Pressed and Disabled. A toggle chip sets `aria-pressed`; a dropdown chip sets `aria-haspopup`.
+
+**Use it when:** you filter a list, as on Search results. **Not when:** it's an action (use Button) or navigation (use Tab Bar).
+
+---
+
+## Stay Row → `StayRow`
+
+`Nuzul / Stay Row` in Figma.
+
+| Figma property | Type | Values (default) | React prop |
+|---|---|---|---|
+| Title | Text | any (Bayt Al Bahr) | `name: string` |
+| Description | Text | any (Villa, 3 bedrooms) | `description: string` |
+| Rating | Text | any (4.92) | `rating: string` |
+| Reviews | Text | any (86) | `reviews: string` |
+| Price | Text | any (AED 1,850) | `price: string` |
+| Total | Text | any (AED 6,090 total) | `total: string` |
+
+**Tokens:** photo 120 × 120 (no size token) at `border-radius/lg`; gap `spacing/lg`; name and price `text-md` semibold; description, reviews, "night" and total `text-sm` in `text/tertiary/default`; star at `icon-size/sm` in `icon/warning/default`.
+
+**Not in Figma yet:** `imageSrc`. Figma draws the star at 14 px and the total in Inter; code uses `icon-size/sm` (16) and the text font.
+
+**Use it when:** you show many stays as a compact list. **Not when:** the photo should sell the stay (use Stay Card).
+
+---
+
+## Sign In Button → `SignInButton`
+
+Not a Figma component yet: the Welcome frame uses Button instances with overrides. Built in code with the marks `Mark / Apple logo, white` (`142:876`) and `Mark / Google G, four colour` (`142:880`), which are used as they are.
+
+| Part | React prop |
+|---|---|
+| Provider | `provider: 'Apple' \| 'Google' \| 'Email'` |
+
+**Tokens:** `component-height/lg`, padding `spacing/md` and `spacing/lg`, gap `spacing/sm`, `border-radius/full`, label `text-md` semibold. Apple: `background/system/island/default` with white text (`text/on-media/default`, because `text/primary/inverse` turns dark in Dark mode). Google: `border/primary/strong/default`. Email: `border/primary/default`.
+
+**Not in Figma yet:** the component, the marks inside the buttons, and a token for text on the island fill.
+
+**Use it when:** a person signs in or signs up. **Not when:** any other action (use Button).
