@@ -1,0 +1,26 @@
+.destination {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-none);
+  border: none;
+  background: none;
+  font-family: var(--font-family-text);
+  color: var(--text-primary-default);
+  cursor: pointer;
+}
+.destination__photo {
+  display: block;
+  width: 80px; /* raw-ok: photo size from Figma, no size token for 80 */
+  height: 80px; /* raw-ok: photo size from Figma, no size token for 80 */
+  overflow: hidden;
+  border-radius: var(--border-radius-xl);
+  background: var(--background-tertiary-default);
+}
+.destination__image { width: 100%; height: 100%; object-fit: cover; display: block; }
+.destination__label { font-size: var(--font-size-text-sm); line-height: var(--line-height-text-sm); font-weight: var(--font-weight-medium); }
+.destination:focus-visible { outline: none; }
+.destination:focus-visible .destination__photo {
+  box-shadow: 0 0 0 var(--spacing-2xs) var(--background-primary-default), 0 0 0 var(--spacing-xs) var(--effects-ring-brand-default);
+}
