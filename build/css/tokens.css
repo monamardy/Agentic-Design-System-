@@ -76,6 +76,7 @@
   --scale-36: 36px; /** Size step of 36 px. Reached through Semantic: Size and Typography, not bound to components. */
   --scale-44: 44px; /** Size step of 44 px. Reached through Semantic: Size and Typography, not bound to components. */
   --scale-48: 48px; /** Size step of 48 px. Reached through Semantic: Size and Typography, not bound to components. */
+  --scale-52: 52px; /** Size step of 52 px. Reached through Semantic: Size and Typography, not bound to components. */
   --scale-56: 56px; /** Size step of 56 px. Reached through Semantic: Size and Typography, not bound to components. */
   --font-size-11: 11px; /** Font size step of 11 px. Reached through font-size/text-*. */
   --font-size-12: 12px; /** Font size step of 12 px. Reached through font-size/text-*. */
@@ -139,6 +140,7 @@
   --component-height-sm: var(--scale-36); /** Height of a control, 36 px (size sm). */
   --component-height-md: var(--scale-44); /** Height of a control, 44 px (size md). */
   --component-height-lg: var(--scale-48); /** Height of a control, 48 px (size lg). */
+  --component-height-xl: var(--scale-52); /** Height of a control, 52 px (size xl). Use it for the search summary in Search Bar. */
   --component-height-2xl: var(--scale-56); /** Height of a control, 56 px (size 2xl). */
   --icon-size-xs: var(--scale-12); /** Icon size 12 px. For tiny icons inside small text. */
   --icon-size-sm: var(--scale-16); /** Icon size 16 px. For icons next to small text, such as the rating star. */
@@ -232,4 +234,6 @@
   --input-color-border-default: var(--border-primary-default); /** Input border colour in the default state. Aliases a semantic token. */
   --input-color-border-focused: var(--background-brand-solid-default); /** Input border colour in the focus state. Aliases a semantic token. */
   --input-color-border-error: var(--border-error-default); /** Input border colour in the error state. Aliases a semantic token. */
+  --sign-in-button-color-background-apple-default: var(--background-system-island-default); /** Fill of the Continue with Apple button, black in Light and Dark as Apple requires. Default state. Aliases a semantic token. */
+  --sign-in-button-color-text-apple-default: var(--text-on-media-default); /** Label of the Continue with Apple button, white in Light and Dark on the black fill. Default state. Aliases a semantic token. */
 }

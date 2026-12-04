@@ -19,21 +19,25 @@
   cursor: pointer;
 }
 .sign-in-button__mark { width: var(--icon-size-md); height: var(--icon-size-md); }
-/* Apple's rule: a black button with white text and mark, in Light and Dark.
-   Figma uses text/primary/inverse, which turns dark in Dark mode. text/on-media stays white
-   in both, so it is used until a token for text on the island fill exists. */
-.sign-in-button--apple {
-  border-color: transparent;
-  background: var(--background-system-island-default);
-  color: var(--text-on-media-default);
-}
 .sign-in-button--google { border-color: var(--border-primary-strong-default); }
 .sign-in-button--google:hover,
 .sign-in-button--email:hover { background: var(--background-secondary-hover); }
 .sign-in-button--google:active,
 .sign-in-button--email:active { background: var(--background-primary-pressed); }
-/* Apple's button is not designed for Hover or Pressed; it keeps its black fill (Apple's guidelines) */
+/* Apple: black with white text in Light and Dark, and the same on Hover and Pressed (Apple's guidelines) */
+.sign-in-button--apple {
+  border-color: var(--sign-in-button-color-background-apple-default);
+  background: var(--sign-in-button-color-background-apple-default);
+  color: var(--sign-in-button-color-text-apple-default);
+}
 .sign-in-button:focus-visible {
   outline: none;
   box-shadow: 0 0 0 var(--spacing-2xs) var(--background-canvas-default), 0 0 0 var(--spacing-xs) var(--effects-ring-brand-default);
+}
+.sign-in-button:disabled,
+.sign-in-button:disabled:hover {
+  cursor: not-allowed;
+  border-color: var(--border-primary-default);
+  background: var(--background-secondary-default);
+  color: var(--text-primary-disabled);
 }

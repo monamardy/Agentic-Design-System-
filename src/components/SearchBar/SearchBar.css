@@ -13,7 +13,7 @@
   align-items: flex-start;
   justify-content: center;
   box-sizing: border-box;
-  height: var(--component-height-lg);
+  height: var(--component-height-xl);
   padding: var(--spacing-none) var(--spacing-xl);
   border: var(--border-width-sm) solid var(--border-primary-default);
   border-radius: var(--border-radius-full);

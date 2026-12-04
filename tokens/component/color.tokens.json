@@ -39,5 +39,19 @@
         "error": { "$value": "{border.error.default}", "$type": "color", "$description": "Input border colour in the error state. Aliases a semantic token." }
       }
     }
+  },
+  "sign-in-button": {
+    "color": {
+      "background": {
+        "apple": {
+          "default": { "$value": "{background.system.island.default}", "$type": "color", "$description": "Fill of the Continue with Apple button, black in Light and Dark as Apple requires. Default state. Aliases a semantic token." }
+        }
+      },
+      "text": {
+        "apple": {
+          "default": { "$value": "{text.on-media.default}", "$type": "color", "$description": "Label of the Continue with Apple button, white in Light and Dark on the black fill. Default state. Aliases a semantic token." }
+        }
+      }
+    }
   }
 }

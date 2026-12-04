@@ -26,7 +26,7 @@ Back was a bare icon in the drawn frame. It is an Icon Button by decision, so it
 | Bar padding left / right | 12 / 20 | `spacing/md` / `spacing/xl` |
 | Bar padding top / bottom | 0 | `spacing/none` |
 | Bar gap | 8 | `spacing/sm` |
-| Summary height | 48 | `component-height/lg` (the drawn frame was 52, no token) |
+| Summary height | 52 | `component-height/xl` (new token, aliases `scale/52`) |
 | Summary padding | 20 / 0 | `spacing/xl` / `spacing/none` |
 | Summary gap | 0 | `spacing/none` |
 | Summary corners | full | `border-radius/full` |
@@ -42,11 +42,11 @@ Back was a bare icon in the drawn frame. It is an Icon Button by decision, so it
 
 ## Values without a variable
 - **Icon vector geometry:** exempt (rule 4).
-- **Focus ring offset and blur (0):** no zero token for effects, as on Search Field. Ring widths reuse spacing tokens, as in every focus ring in the system.
+- **Focus ring offset and blur (0):** zero, agreed with no token. Ring widths reuse spacing tokens, as in every focus ring in the system.
 - **Icon Buttons in Disabled:** Icon Button has no Disabled state in Figma, so Back and Filters keep their default look.
 
 ## Checks run
 - **Scan:** a read-only scan of all five variants found no unlinked fill, stroke, padding, gap or text value and no remote variable.
 - **Light and Dark:** every variant was placed in a Light and a Dark frame. All are readable; the Focus ring shows in both.
 - **Search results:** the drawn frame `121:5642` is replaced by an instance.
-- **Code:** `SearchBar` now uses Icon Button for Back, a 48 summary, `showBack`, `showFilters` and `disabled`.
+- **Code:** `SearchBar` now uses Icon Button for Back, a 52 summary (`component-height/xl`), `showBack`, `showFilters` and `disabled`.

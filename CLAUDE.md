@@ -57,16 +57,15 @@ Nuzul is a mobile stays app (iPhone, 402pt wide). The Figma file key is `STxEt8T
 **Tokens** (Figma variables), in three layers:
 - **Primitives**: raw colours (brand, neutral, ink, alpha, status, map), a `scale/*` spacing ramp, radii, font sizes, and the Readex Pro font family.
 - **Semantic**: `Semantic: Color` (Light and Dark modes), `Semantic: Size` (spacing, radius, border width, component height, icon size) and `Semantic: Typography` (one Mobile mode).
-- **Component**: button and input colours (Light and Dark).
+- **Component**: button, input and sign-in button colours (Light and Dark).
 
 There are no text styles. There is one effect style, `shadow/popover`.
 
-**Components**: Button, Icon Button, Filter Chip, Tab Bar, Tab Item, Section Header, Search Field, Search Bar, Page Indicator, Home Indicator, Badge, Map Price Pin, Icon, product pieces (`Nuzul / Destination`, `Nuzul / Stay Row`), 20 icons and third-party sign-in marks. Button has all five interaction states. **Stay Card** (`Selected`, `Show Badge`, `Name`, `Place`, `Price`) is on the **Cards** page.
+**Components**: Button, Icon Button, Filter Chip, Tab Bar, Tab Item, Section Header, Search Field, Search Bar, Sign In Button, Page Indicator, Home Indicator, Badge, Map Price Pin, Icon, product pieces (`Nuzul / Destination`, `Nuzul / Stay Row`), 20 icons and third-party sign-in marks. Button has all five interaction states. **Stay Card** (`Selected`, `Show Badge`, `Name`, `Place`, `Price`) is on the **Cards** page.
 
 **Screens**: 01 Welcome, 02 Explore, 03 Search results, 04 Map.
 
 **Known gaps** to keep in mind:
 - The swatch labels on the Foundations page (e.g. `color/surface/background/page`) don't match the real variable names (e.g. `background/primary/default`).
 - There are input tokens but no Input component.
-- Screens use some pieces that aren't components yet: the Welcome sign-in buttons. Search Field and Search Bar are now components.
 - The Stay Card component is on the **Cards** page, but the Explore screen still uses the old plain frames.

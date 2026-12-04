@@ -11,5 +11,6 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {};
+export const Disabled: Story = { args: { disabled: true } };
 export const Google: Story = { args: { provider: 'Google' } };
 export const Email: Story = { args: { provider: 'Email' } };

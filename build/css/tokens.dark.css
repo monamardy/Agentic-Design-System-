@@ -105,4 +105,6 @@
   --input-color-border-default: var(--border-primary-default); /** Input border colour in the default state. Aliases a semantic token. */
   --input-color-border-focused: var(--background-brand-solid-default); /** Input border colour in the focus state. Aliases a semantic token. */
   --input-color-border-error: var(--border-error-default); /** Input border colour in the error state. Aliases a semantic token. */
+  --sign-in-button-color-background-apple-default: var(--background-system-island-default); /** Fill of the Continue with Apple button, black in Light and Dark as Apple requires. Default state. Aliases a semantic token. */
+  --sign-in-button-color-text-apple-default: var(--text-on-media-default); /** Label of the Continue with Apple button, white in Light and Dark on the black fill. Default state. Aliases a semantic token. */
 }

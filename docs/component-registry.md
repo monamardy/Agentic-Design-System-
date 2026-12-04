@@ -206,7 +206,7 @@ Figma component set `Search Bar` (`2048:164`) on the Components page. Made of tw
 
 **Tokens:**
 - **Bar:** padding `spacing/md` left and `spacing/xl` right, gap `spacing/sm`.
-- **Summary:** `component-height/lg` (48; Figma's drawn frame was 52, which has no token), `background/primary/default`, `border-width/sm` in `border/primary/default`, `border-radius/full`, padding `spacing/xl`. Query `text-md` medium, Details `text-sm` in `text/tertiary/default`.
+- **Summary:** `component-height/xl` (52), `background/primary/default`, `border-width/sm` in `border/primary/default`, `border-radius/full`, padding `spacing/xl`. Query `text-md` medium, Details `text-sm` in `text/tertiary/default`.
 - **Hover:** stroke `border/primary/strong/default`. **Pressed:** also fill `background/primary/pressed`. **Focus:** the brand ring on the summary. **Disabled:** text `text/primary/disabled`.
 
 **Not in Figma yet:** `onBack`, `onEdit` and `onFilters`.
@@ -257,14 +257,19 @@ Figma component set `Search Bar` (`2048:164`) on the Components page. Made of tw
 
 ## Sign In Button → `SignInButton`
 
-Not a Figma component yet: the Welcome frame uses Button instances with overrides. Built in code with the marks `Mark / Apple logo, white` (`142:876`) and `Mark / Google G, four colour` (`142:880`), which are used as they are.
+Figma component set `Sign In Button` (`2050:205`) on the Components page. It uses the marks `Mark / Apple logo, white` (`142:876`) and `Mark / Google G, four colour` (`142:880`) as instances, never redrawn.
 
-| Part | React prop |
-|---|---|
-| Provider | `provider: 'Apple' \| 'Google' \| 'Email'` |
+| Figma property | Type | Values (default) | React prop |
+|---|---|---|---|
+| Provider | Variant | Apple, Google, Email (Apple) | `provider: 'Apple' \| 'Google' \| 'Email'` |
+| State | Variant | Default, Hover, Pressed, Focus, Disabled | not a prop: CSS states. Disabled is the native `disabled` |
 
-**Tokens:** `component-height/lg`, padding `spacing/md` and `spacing/lg`, gap `spacing/sm`, `border-radius/full`, label `text-md` semibold. Apple: `background/system/island/default` with white text (`text/on-media/default`, because `text/primary/inverse` turns dark in Dark mode). Google: `border/primary/strong/default`. Email: `border/primary/default`.
+**Tokens:**
+- **Shape:** `component-height/lg`, padding `spacing/md` and `spacing/lg`, gap `spacing/sm`, `border-radius/full`, `border-width/sm`. Label `text-md` semibold. Mark at `icon-size/md`.
+- **Apple:** `sign-in-button/color/background/apple/default` (aliases `background/system/island/default`) and `sign-in-button/color/text/apple/default` (aliases `text/on-media/default`). Black and white in Light and Dark; Hover and Pressed keep the same look, as Apple asks.
+- **Google:** `background/primary/default`, border `border/primary/strong/default`. **Email:** border `border/primary/default`. Both: Hover `background/secondary/hover`, Pressed `background/primary/pressed`.
+- **Focus:** the brand ring with a `background/canvas/default` gap. **Disabled:** `background/secondary/default`, `border/primary/default`, `text/primary/disabled`.
 
-**Not in Figma yet:** the component, the marks inside the buttons, and a token for text on the island fill. Google and email take Hover and Pressed from the state tokens; Apple keeps its black fill.
+**Not in Figma yet:** what each button does. The label is fixed per Provider.
 
-**Use it when:** a person signs in or signs up. **Not when:** any other action (use Button).
+**Use it when:** a person signs in or signs up, as on Welcome. **Not when:** any other action (use Button).
