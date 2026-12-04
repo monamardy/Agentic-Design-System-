@@ -6,6 +6,8 @@ The design system behind **Nuzul**, a mobile app for booking stays. Design decis
 
 A change starts in Figma. The tokens are exported to `tokens/`, Style Dictionary builds the CSS, and every component reads only that CSS, so a colour or spacing change in Figma reaches every screen without touching component code.
 
+<img width="1672" height="941" alt="Agentic Design System Workflow" src="https://github.com/user-attachments/assets/daca8d97-fa2f-48dd-9411-da5d27f32fc2" />
+
 ## What's inside
 
 | Layer | Where | What |
