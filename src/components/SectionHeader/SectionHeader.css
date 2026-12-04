@@ -1,0 +1,16 @@
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-lg);
+  padding: var(--spacing-md) var(--spacing-none) var(--spacing-xs);
+}
+.section-header__title {
+  flex: 1;
+  margin: var(--spacing-none);
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-text-lg);
+  line-height: var(--line-height-text-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--text-primary-default);
+}

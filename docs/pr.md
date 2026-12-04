@@ -1,40 +1,42 @@
-# Build the Explore screen from our components
+# Finish Explore and build Search results and Welcome
 
 ## What changed
-- **Explore page** (`src/pages/Explore.tsx`, at `localhost:5173/#explore`): built from the Figma Explore frame, using only our components and tokens. It has the header (greeting and Notifications Icon Button), two Stay Cards and the Tab Bar fixed at the bottom.
-- **Tab Bar**, the fifth React component (`src/components/TabBar/`): four Tab Items (Explore, Saved, Trips, Profile), with Selected from Figma. It's added to the registry, the Components page and Storybook.
-- **`docs/patterns.md`**: how a screen is made, in words. It lists the parts of Explore in order, the component for each, the spacing between them, and what scrolls and what stays.
-- **Three parts are missing on purpose.** The Search field, Destination and Section Header have no React component yet, so the page shows a visible note for each. They aren't drawn.
+- **Explore** (`#explore`) is complete. The three placeholder notes are gone, replaced by the new **Search Field**, **Destination** and **Section Header** components, and the cards and destinations show the real photos from Figma (`public/photos/`).
+- **Search results** (`#search`, Figma `121:5641`) is built from the new **Search Bar**, **Filter Chip** (`selected`, `showDropdown`) and **Stay Row** components. Below them are a count line, five results and a floating "Show map" Button (lg, Primary) over a fade into the canvas.
+- **Welcome** (`#welcome`, Figma `121:5623`) has a hero photo with a scrim, the wordmark and tagline, three **Sign In Buttons** (Apple, Google, email) with the marks from Figma (`142:876`, `142:880`), "Explore first" and the terms line.
+- **Seven new React components**, each with a story and a section on the Components page. Two icons are added: `chevron-left` and `chevron-down`.
+- **Docs:** each component is in `docs/component-registry.md`, and `docs/patterns.md` now describes the Search results and Welcome screens.
+- **Page frame:** the screens share one `DeviceFrame` (a page tool, not a product component), with links between the screens and the Light/Dark switch. Storybook now serves `public/`, so stories show the photos.
 
 ## Why
-The agent should build screens only from the system. A drawn part would be a copy nobody owns, so missing parts are named instead and become components first.
+Every screen should be made only from system parts. Explore had three parts with no component, and Search results and Welcome had none of their own parts built. Each part is now a component with its tokens and usage written down, so a screen is just an arrangement of components.
 
 ## How it was checked
-- **Build and token check:** `npm run build` passes. The check refuses typed colours and sizes, and was shown to fail on a test `#ff0000`.
-- **Looks:** Explore was compared with the Figma frame in the browser. The Tab Bar is fixed at the bottom of the 402 × 874 screen, and choosing a tab moves the selection.
-- **System:** `@reviewer` checked the branch against `CLAUDE.md`, `docs/component-registry.md` and `docs/patterns.md`.
-- **Access:** there's one `h1`, a `main` landmark, a named `nav` for the Tab Bar, real buttons with `aria-current`, and a visible focus ring.
+- **Build and token check:** `npm run build` passes. Every raw value left has a `raw-ok:` reason, and the ones with no token are listed in `docs/patterns.md`.
+- **Looks:** all three screens were compared with their Figma frames in the browser, in Light and Dark. The console shows no errors.
+- **System:** `@reviewer` checked the components, screens and docs against `CLAUDE.md`.
 
 ## Reviewer report
-**Verdict: Pass with notes.** All five checks passed:
-1. Only our components.
-2. Only tokens.
-3. Tab Bar matches the registry.
-4. Keyboard, focus and landmarks.
-5. Light and Dark.
-
-These notes are fixed in this branch:
-- The Tab Bar didn't respond to clicks.
-- A comment wrongly said `selectedIndex` wasn't in Figma.
-- A fragile CSS selector.
-- patterns.md now says where page-only tools like the Light/Dark switch live.
+**Verdict: Fail on the first pass.** These findings are fixed in this branch:
+- The Apple button lost its black fill on hover, so its white text became unreadable.
+- Filter Chip and Sign In Button had no Hover or Pressed state. Both now take them from the state tokens.
+- The selected Filter Chip border used a `background/*` token. It now uses `border/brand/default`.
+- Filter Chip set `aria-haspopup` for a list that doesn't exist.
+- An `aria-label` was ignored on a `span` in Stay Row.
+- The docs gave the wrong greeting colour, didn't list the 120 and 50 layout values, and used old course wording.
 
 These notes are left open:
-- **Blur radius:** the Tab Bar glass blur reuses the spacing token `spacing/2xl` (24), because there is no blur token.
-- **Two Tab Bars:** the Components page shows two Tab Bars, so it has two `nav` landmarks with the same name.
-- **Focus ring widths:** the focus ring uses spacing tokens for its widths in every component. It's the house pattern, and still to be decided.
+- **Code-only components:** Search Field, Search Bar and Sign In Button are drawn in the Figma screens but aren't Figma components yet. Each is marked so in the registry.
+- **Missing tokens:** there is no scrim token (the Welcome scrim is an unlinked fill in Figma) and no token for text on the black island fill. The Apple button uses `text/on-media/default`, because `text/primary/inverse` turns dark in Dark mode.
+- **Nearest token used:** the wordmark is 36 / 44 in Figma and uses `headline-xs`. The Search Field shadow uses `effects/shadow-popover/default`, with spacing tokens for its offset and blur.
+- **Name mismatch:** Stay Row's Figma `Title` is `name` in code, to match Stay Card.
+- **States not designed:** Hover, Pressed and Disabled for the new components aren't designed in Figma yet. Search Field, Search Bar and Destination have only the Focus ring.
 
 ## What was not checked
-- **Photos:** the Stay Card photos aren't exported from Figma yet, so cards show the photo fill colour.
-- **Dark mode on Explore:** Explore was only checked in Light. The tokens exist for Dark, but nobody looked at the page in Dark.
+- **Map:** the Map screen and what "Show map" opens aren't built.
+- **Filter menus:** the dropdown chips (Top rated, Price) don't open a list yet.
 - **Real devices:** nothing was tested on a phone or in Windows high-contrast mode.
+
+---
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)

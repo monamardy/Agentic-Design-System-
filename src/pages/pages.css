@@ -38,8 +38,8 @@ body { margin: var(--spacing-none); background: var(--background-canvas-default)
 .showcase__cell { display: flex; flex-direction: column; align-items: flex-start; gap: var(--spacing-sm); }
 .showcase__caption { font-size: var(--font-size-text-sm); line-height: var(--line-height-text-sm); color: var(--text-tertiary-default); }
 
-/* Explore: docs/patterns.md */
-.explore {
+/* Screens: docs/patterns.md. Each screen sits in a 402 x 874 device frame. */
+.device {
   min-height: 100vh; /* raw-ok: full screen height, a layout value with no token */
   display: flex;
   flex-direction: column;
@@ -50,9 +50,10 @@ body { margin: var(--spacing-none); background: var(--background-canvas-default)
   background: var(--background-secondary-default);
   font-family: var(--font-family-text);
 }
-.explore__tools { display: flex; align-items: center; gap: var(--spacing-lg); }
-.explore__tools a { color: var(--text-brand-on-canvas-default); font-weight: var(--font-weight-semibold); }
-.explore__screen {
+.device__tools { display: flex; align-items: center; flex-wrap: wrap; justify-content: center; gap: var(--spacing-lg); }
+.device__tools a { color: var(--text-brand-on-canvas-default); font-weight: var(--font-weight-semibold); }
+.device__tools a[aria-current='page'] { color: var(--text-primary-default); text-decoration: none; }
+.device__screen {
   position: relative;
   width: 402px; /* raw-ok: iPhone screen width from Figma */
   height: 874px; /* raw-ok: iPhone screen height from Figma */
@@ -61,17 +62,14 @@ body { margin: var(--spacing-none); background: var(--background-canvas-default)
   background: var(--background-canvas-default);
   color: var(--text-primary-default);
 }
-.explore__content {
-  height: 100%;
-  overflow-y: auto;
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  padding: var(--spacing-3xl) var(--spacing-xl) 120px; /* raw-ok: bottom space so the last card clears the fixed Tab Bar (104) */
-}
+.screen__scroll { height: 100%; overflow-y: auto; box-sizing: border-box; display: flex; flex-direction: column; }
+.screen__scroll > * { flex-shrink: 0; }
+
+/* 02 Explore */
+.explore__content { padding: var(--spacing-3xl) var(--spacing-xl) 120px; /* raw-ok: bottom space so the last card clears the fixed Tab Bar (104) */ }
 .explore__header { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--spacing-lg); }
 .explore__greeting { display: flex; flex-direction: column; gap: var(--spacing-2xs); }
-.explore__hello { margin: var(--spacing-none); font-size: var(--font-size-text-sm); line-height: var(--line-height-text-sm); color: var(--text-secondary-default); }
+.explore__hello { margin: var(--spacing-none); font-size: var(--font-size-text-sm); line-height: var(--line-height-text-sm); color: var(--text-tertiary-default); }
 .explore__title {
   margin: var(--spacing-none);
   font-family: var(--font-family-headline);
@@ -79,18 +77,65 @@ body { margin: var(--spacing-none); background: var(--background-canvas-default)
   line-height: var(--line-height-headline-xs);
   font-weight: var(--font-weight-bold);
 }
-.missing {
-  margin-bottom: var(--spacing-2xl);
-  padding: var(--spacing-md) var(--spacing-lg);
-  border: var(--border-width-sm) dashed var(--border-primary-strong-default);
-  border-radius: var(--border-radius-md);
-  font-size: var(--font-size-text-sm);
-  line-height: var(--line-height-text-sm);
-  color: var(--text-tertiary-default);
-}
-.missing--before-stays { margin-bottom: var(--spacing-md); }
+.explore__search { margin-bottom: var(--spacing-2xl); }
+.explore__destinations { display: flex; justify-content: space-between; margin-bottom: var(--spacing-2xl); }
+.explore__section-header { margin-bottom: var(--spacing-md); }
 .explore__stays { display: flex; flex-direction: column; gap: var(--spacing-xl); }
 .explore__tab-bar { position: absolute; left: 0; right: 0; bottom: 0; }
+
+/* 03 Search results */
+.results__content { padding: var(--spacing-3xl) var(--spacing-none) 120px; /* raw-ok: bottom space so the last row clears the Show map button */ gap: var(--spacing-lg); }
+.results__filters { display: flex; gap: var(--spacing-sm); overflow-x: auto; padding: var(--spacing-2xs) var(--spacing-xl); scrollbar-width: none; }
+.results__count { display: flex; align-items: center; justify-content: space-between; padding: var(--spacing-none) var(--spacing-xl); }
+.results__count h1 { margin: var(--spacing-none); font-size: var(--font-size-text-md); line-height: var(--line-height-text-md); font-weight: var(--font-weight-semibold); }
+.results__count p { margin: var(--spacing-none); font-size: var(--font-size-text-sm); line-height: var(--line-height-text-sm); color: var(--text-tertiary-default); }
+.results__list { display: flex; flex-direction: column; gap: var(--spacing-xl); padding: var(--spacing-none) var(--spacing-xl); }
+.results__map {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  padding: var(--spacing-3xl) var(--spacing-none) 50px; /* raw-ok: Figma places the button 50 above the screen edge, clear of the Home Indicator */
+  background: linear-gradient(transparent, var(--background-canvas-default) 42%);
+  pointer-events: none;
+}
+.results__map > * { pointer-events: auto; }
+
+/* 01 Welcome */
+.welcome__hero { position: absolute; inset: 0 0 auto; height: 560px; /* raw-ok: hero height from Figma */ }
+.welcome__photo { width: 100%; height: 100%; object-fit: cover; display: block; }
+.welcome__scrim {
+  position: absolute;
+  inset: auto 0 0;
+  height: 320px; /* raw-ok: scrim height from Figma */
+  background: linear-gradient(var(--effects-scrim-top-default), var(--effects-scrim-bottom-default) 75%);
+}
+.welcome__brand { position: absolute; left: var(--spacing-xl); bottom: var(--spacing-3xl); display: flex; flex-direction: column; gap: var(--spacing-xs); color: var(--text-on-media-default); }
+.welcome__wordmark {
+  margin: var(--spacing-none);
+  font-family: var(--font-family-headline);
+  font-size: var(--font-size-headline-xs); /* Figma: 36 / 44, which has no token. Nearest: headline-xs */
+  line-height: var(--line-height-headline-xs);
+  font-weight: var(--font-weight-semibold);
+}
+.welcome__tagline { margin: var(--spacing-none); font-size: var(--font-size-text-lg); line-height: var(--line-height-text-lg); font-weight: var(--font-weight-medium); }
+.welcome__sheet {
+  position: absolute;
+  inset: auto 0 0;
+  height: 342px; /* raw-ok: sheet height from Figma */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-2xl) var(--spacing-xl) var(--spacing-none);
+  border-radius: var(--border-radius-xl) var(--border-radius-xl) var(--border-radius-none) var(--border-radius-none);
+  background: var(--background-canvas-default);
+}
+.welcome__options { display: flex; flex-direction: column; gap: var(--spacing-md); width: 100%; }
+.welcome__terms { margin: var(--spacing-none); text-align: center; font-size: var(--font-size-text-sm); line-height: var(--line-height-text-sm); color: var(--text-tertiary-default); }
 
 .theme-switch {
   font-family: var(--font-family-text);

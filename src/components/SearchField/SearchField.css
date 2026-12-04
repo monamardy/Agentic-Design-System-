@@ -1,0 +1,56 @@
+.search-field {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  box-sizing: border-box;
+  height: var(--component-height-2xl);
+  padding: var(--spacing-none) var(--spacing-sm) var(--spacing-none) var(--spacing-xl);
+  border: var(--border-width-sm) solid var(--border-primary-default);
+  border-radius: var(--border-radius-full);
+  background: var(--background-primary-default);
+  box-shadow: 0 var(--spacing-xs) var(--spacing-xl) var(--effects-shadow-popover-default);
+}
+.search-field__query {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-none);
+  border: none;
+  background: none;
+  font-family: var(--font-family-text);
+  text-align: start;
+  color: var(--text-primary-default);
+  cursor: pointer;
+}
+.search-field__icon { width: var(--icon-size-md); height: var(--icon-size-md); flex-shrink: 0; color: var(--icon-primary-default); }
+.search-field__text { display: flex; flex-direction: column; min-width: 0; }
+.search-field__where { font-size: var(--font-size-text-md); line-height: var(--line-height-text-md); font-weight: var(--font-weight-medium); }
+.search-field__when { font-size: var(--font-size-text-sm); line-height: var(--line-height-text-sm); color: var(--text-tertiary-default); }
+.search-field__query:focus-visible {
+  outline: none;
+  border-radius: var(--border-radius-full);
+  box-shadow: 0 0 0 var(--spacing-2xs) var(--background-primary-default), 0 0 0 var(--spacing-xs) var(--effects-ring-brand-default);
+}
+/* Figma overrides the nested Icon Button: 44 px, brand fill, white icon */
+.search-field .search-field__filters {
+  width: var(--component-height-md);
+  height: var(--component-height-md);
+  background:
+    linear-gradient(var(--effects-gloss-brand-default), var(--effects-gloss-brand-mid-default)),
+    var(--background-brand-solid-default);
+  color: var(--icon-brand-on-solid-default);
+}
+
+/* Hover, Pressed and Disabled: Figma Search Field states */
+.search-field:has(.search-field__query:hover:not(:disabled)) { border-color: var(--border-primary-strong-default); }
+.search-field:has(.search-field__query:active:not(:disabled)) { border-color: var(--border-primary-strong-default); background: var(--background-primary-pressed); }
+.search-field--disabled { box-shadow: none; }
+.search-field--disabled .search-field__query { cursor: not-allowed; color: var(--text-primary-disabled); }
+.search-field--disabled .search-field__when { color: var(--text-primary-disabled); }
+.search-field--disabled .search-field__icon { color: var(--icon-primary-disabled); }
+.search-field.search-field--disabled .search-field__filters { background: var(--background-brand-solid-disabled); cursor: not-allowed; }
+/* the nested Icon Button keeps its brand fill on Hover and Pressed */
+.search-field .search-field__filters:hover,
+.search-field .search-field__filters:active { background: var(--background-brand-solid-hover); }

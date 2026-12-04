@@ -1,0 +1,37 @@
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-none) var(--spacing-xl) var(--spacing-none) var(--spacing-md);
+  font-family: var(--font-family-text);
+}
+.search-bar__summary {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  box-sizing: border-box;
+  height: var(--component-height-xl);
+  padding: var(--spacing-none) var(--spacing-xl);
+  border: var(--border-width-sm) solid var(--border-primary-default);
+  border-radius: var(--border-radius-full);
+  background: var(--background-primary-default);
+  font-family: inherit;
+  text-align: start;
+  color: var(--text-primary-default);
+  cursor: pointer;
+}
+.search-bar__where { font-size: var(--font-size-text-md); line-height: var(--line-height-text-md); font-weight: var(--font-weight-medium); }
+.search-bar__when { font-size: var(--font-size-text-sm); line-height: var(--line-height-text-sm); color: var(--text-tertiary-default); }
+/* States from Figma: Hover, Pressed, Focus, Disabled on the summary */
+.search-bar__summary:hover { border-color: var(--border-primary-strong-default); }
+.search-bar__summary:active { border-color: var(--border-primary-strong-default); background: var(--background-primary-pressed); }
+.search-bar__summary:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 var(--spacing-2xs) var(--background-primary-default), 0 0 0 var(--spacing-xs) var(--effects-ring-brand-default);
+}
+.search-bar__summary:disabled { cursor: not-allowed; border-color: var(--border-primary-default); background: var(--background-primary-default); }
+.search-bar__summary:disabled,
+.search-bar__summary:disabled .search-bar__when { color: var(--text-primary-disabled); }

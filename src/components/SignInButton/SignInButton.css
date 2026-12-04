@@ -1,0 +1,43 @@
+.sign-in-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  width: 100%;
+  box-sizing: border-box;
+  min-height: var(--component-height-lg);
+  margin: var(--spacing-none);
+  padding: var(--spacing-md) var(--spacing-lg);
+  border: var(--border-width-sm) solid var(--border-primary-default);
+  border-radius: var(--border-radius-full);
+  background: var(--background-primary-default);
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-text-md);
+  line-height: var(--line-height-text-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-primary-default);
+  cursor: pointer;
+}
+.sign-in-button__mark { width: var(--icon-size-md); height: var(--icon-size-md); }
+.sign-in-button--google { border-color: var(--border-primary-strong-default); }
+.sign-in-button--google:hover,
+.sign-in-button--email:hover { background: var(--background-secondary-hover); }
+.sign-in-button--google:active,
+.sign-in-button--email:active { background: var(--background-primary-pressed); }
+/* Apple: black with white text in Light and Dark, and the same on Hover and Pressed (Apple's guidelines) */
+.sign-in-button--apple {
+  border-color: var(--sign-in-button-color-background-apple-default);
+  background: var(--sign-in-button-color-background-apple-default);
+  color: var(--sign-in-button-color-text-apple-default);
+}
+.sign-in-button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 var(--spacing-2xs) var(--background-canvas-default), 0 0 0 var(--spacing-xs) var(--effects-ring-brand-default);
+}
+.sign-in-button:disabled,
+.sign-in-button:disabled:hover {
+  cursor: not-allowed;
+  border-color: var(--border-primary-default);
+  background: var(--background-secondary-default);
+  color: var(--text-primary-disabled);
+}
