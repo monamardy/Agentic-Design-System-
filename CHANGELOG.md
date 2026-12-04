@@ -2,6 +2,20 @@
 
 What changed in the Nuzul design system, and when. Newest first.
 
+## 2026-12-04: Explore finished, Search results and Welcome
+
+**Added**
+- **Explore is complete,** with Search Field, Destination, Section Header and the real photos.
+- **The Search results screen:** Search Bar, a row of Filter Chips, Stay Rows and a "Show map" Button.
+- **The Welcome screen:** a hero photo, the wordmark and Sign In Buttons for Apple, Google and email.
+- **Seven React components:** Search Field, Destination, Section Header, Search Bar, Filter Chip, Stay Row and Sign In Button. Each has a story, a section on the Components page and an entry in the registry.
+- **Two icons:** `chevron-left` and `chevron-down`.
+
+**Not yet**
+- **Three components exist only in code:** Search Field, Search Bar and Sign In Button aren't Figma components yet.
+- **Two tokens are missing:** one for the photo scrim and one for text on the black island fill.
+- **The Map screen** isn't built.
+
 ## 2026-11-29: Explore screen
 
 **Added**
