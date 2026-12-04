@@ -14,8 +14,8 @@ A change starts in Figma. The tokens are exported to `tokens/`, Style Dictionary
 |---|---|---|
 | Tokens | `tokens/` | 229 tokens in three tiers. **Primitives**: palette, scale, radii, type. **Semantic**: colour in Light and Dark, size, typography. **Component**: button and input colours. Written in the W3C DTCG format |
 | CSS | `build/css/` | `tokens.css` (Light, `:root`) and `tokens.dark.css` (Dark, `[data-theme="dark"]`), generated with references kept (`var(--…)` chains) |
-| Components | `src/components/` | Button, Icon Button, Badge, Stay Card and Tab Bar. Each has the same name and properties as in Figma, and every interaction state |
-| Screens | `src/pages/` | A Components page with every variant and state in Light and Dark, and the Explore screen |
+| Components | `src/components/` | Button, Icon Button, Badge, Stay Card, Tab Bar, Search Field, Destination, Section Header, Search Bar, Filter Chip, Stay Row and Sign In Button. Each has the same name and properties as in Figma, and every interaction state |
+| Screens | `src/pages/` | A Components page with every variant and state in Light and Dark, and the Explore, Search results and Welcome screens |
 | Docs | `docs/` | The library audit, the Figma-to-React component registry and the screen patterns |
 
 ## Getting started
@@ -54,9 +54,9 @@ The app runs at http://localhost:5173. Explore is at http://localhost:5173/#expl
 
 | Screen | Status |
 |---|---|
-| Explore | Built. The search field, destinations and section header are still to come |
-| Search results | Planned |
-| Welcome | Planned |
+| Explore | Built |
+| Search results | Built |
+| Welcome | Built |
 | Map | Planned |
 
 The design rules and workflow are in `CLAUDE.md`. Changes are listed in `CHANGELOG.md`.
