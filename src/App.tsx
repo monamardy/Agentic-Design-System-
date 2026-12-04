@@ -1,9 +1,11 @@
 import { useEffect, useState } from 'react';
 import { Components } from './pages/Components';
 import { Explore } from './pages/Explore';
+import { SearchResults } from './pages/SearchResults';
+import { Welcome } from './pages/Welcome';
 import './pages/pages.css';
 
-// Two pages: the Components page (default) and Explore (#explore, Topic 8).
+// The Components page (default) and three screens: #welcome, #explore and #search.
 export default function App() {
   const [hash, setHash] = useState(window.location.hash);
   useEffect(() => {
@@ -11,5 +13,8 @@ export default function App() {
     window.addEventListener('hashchange', onHash);
     return () => window.removeEventListener('hashchange', onHash);
   }, []);
-  return hash === '#explore' ? <Explore /> : <Components />;
+  if (hash === '#welcome') return <Welcome />;
+  if (hash === '#explore') return <Explore />;
+  if (hash === '#search') return <SearchResults />;
+  return <Components />;
 }

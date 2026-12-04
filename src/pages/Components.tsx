@@ -1,4 +1,7 @@
-import { Badge, Button, IconButton, NuzulStayCard, TabBar, iconNames } from '../components';
+import {
+  Badge, Button, Destination, FilterChip, IconButton, NuzulStayCard, SearchBar, SearchField,
+  SectionHeader, SignInButton, StayRow, TabBar, iconNames,
+} from '../components';
 import { ThemeSwitch } from './ThemeSwitch';
 
 const states = [
@@ -15,7 +18,9 @@ export function Components() {
       <header className="page__header">
         <h1 className="page__title">Components</h1>
         <nav className="page__nav">
+          <a href="#welcome">Welcome</a>
           <a href="#explore">Explore</a>
+          <a href="#search">Search results</a>
           <ThemeSwitch />
         </nav>
       </header>
@@ -87,6 +92,61 @@ export function Components() {
         <div className="showcase__cards">
           <div className="showcase__cell"><TabBar selectedIndex={0} /><span className="showcase__caption">Explore selected</span></div>
           <div className="showcase__cell"><TabBar selectedIndex={2} /><span className="showcase__caption">Trips selected</span></div>
+        </div>
+      </section>
+      <section className="showcase">
+        <h2 className="showcase__title">Search Field</h2>
+        <div className="showcase__cards">
+          <div className="showcase__cell"><SearchField /><span className="showcase__caption">Default</span></div>
+        </div>
+      </section>
+
+      <section className="showcase">
+        <h2 className="showcase__title">Destination</h2>
+        <div className="showcase__grid">
+          <div className="showcase__cell"><Destination label="Liwa" imageSrc="/photos/06fa1de4.jpg" /><span className="showcase__caption">With photo</span></div>
+          <div className="showcase__cell"><Destination label="Hatta" /><span className="showcase__caption">Photo loading</span></div>
+        </div>
+      </section>
+
+      <section className="showcase">
+        <h2 className="showcase__title">Section Header</h2>
+        <div className="showcase__cards">
+          <div className="showcase__cell"><SectionHeader /><span className="showcase__caption">With See all</span></div>
+          <div className="showcase__cell"><SectionHeader title="Recently viewed" showAction={false} /><span className="showcase__caption">showAction false</span></div>
+        </div>
+      </section>
+
+      <section className="showcase">
+        <h2 className="showcase__title">Search Bar</h2>
+        <div className="showcase__cards">
+          <div className="showcase__cell"><SearchBar /><span className="showcase__caption">Default</span></div>
+        </div>
+      </section>
+
+      <section className="showcase">
+        <h2 className="showcase__title">Filter Chip</h2>
+        <div className="showcase__grid">
+          <div className="showcase__cell"><FilterChip label="Pool" /><span className="showcase__caption">Selected False</span></div>
+          <div className="showcase__cell"><FilterChip label="Pool" selected /><span className="showcase__caption">Selected True</span></div>
+          <div className="showcase__cell"><FilterChip label="Price" showDropdown /><span className="showcase__caption">Show Dropdown True</span></div>
+          <div className="showcase__cell"><FilterChip label="Price" showDropdown selected /><span className="showcase__caption">Selected · Show Dropdown</span></div>
+        </div>
+      </section>
+
+      <section className="showcase">
+        <h2 className="showcase__title">Stay Row</h2>
+        <div className="showcase__cards">
+          <div className="showcase__cell"><StayRow imageSrc="/photos/e0584b41.jpg" /><span className="showcase__caption">Default</span></div>
+        </div>
+      </section>
+
+      <section className="showcase">
+        <h2 className="showcase__title">Sign In Button</h2>
+        <div className="showcase__cards">
+          <div className="showcase__cell"><SignInButton provider="Apple" /><span className="showcase__caption">Apple</span></div>
+          <div className="showcase__cell"><SignInButton provider="Google" /><span className="showcase__caption">Google</span></div>
+          <div className="showcase__cell"><SignInButton provider="Email" /><span className="showcase__caption">Email</span></div>
         </div>
       </section>
     </main>
