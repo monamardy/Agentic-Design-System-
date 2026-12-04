@@ -23,7 +23,7 @@ Frame `121:5641`, read 2026-12-04. The page fill is `background/canvas/default`.
 
 | # | Part | Component | Spacing after it | React |
 |---|---|---|---|---|
-| 1 | **Search Bar**: Back, a summary ("Dibba, Fujairah", "12 to 15 Dec, 4 guests") and Filters | Search Bar | `spacing/lg` (16) | ✅ `SearchBar` |
+| 1 | **Search Bar**: Back, a summary ("Dibba, Fujairah", "12 to 15 Dec, 4 guests") and Filters | Search Bar (Figma `2048:164`) | `spacing/lg` (16) | ✅ `SearchBar` |
 | 2 | **Filters**: Top rated and Price (with dropdown), Pool (Selected), Sea view, Villa | Filter Chip | `spacing/lg` (16) | ✅ `FilterChip` |
 | 3 | **Count**: "38 stays with a pool" (`text-md` semibold, the page `h1`) and "Prices for 3 nights" (`text-sm`, tertiary) | text | `spacing/lg` (16) | ✅ |
 | 4 | **Results**: five rows. This part scrolls | Stay Row | `spacing/xl` between rows | ✅ `StayRow` |
@@ -48,7 +48,7 @@ Frame `121:5623`, read 2026-12-04.
 - The Explore and Search results scroll areas end with 120 of bottom space so the last item clears the Tab Bar or the Show map button, and Show map sits 50 above the screen edge, as in Figma. Neither has a spacing token.
 - The wordmark is 36 / 44 in Figma, which has no token. Code uses the nearest, `headline-xs`.
 
-**Code-only components.** Search Bar and Sign In Button are drawn in the Figma screens but aren't Figma components yet. They are built in code so the screens use no one-off parts, and each one is marked "Not a Figma component yet" in the registry. Make them components in Figma next.
+**Code-only components.** Sign In Button is drawn in the Figma screens but isn't a Figma component yet. They are built in code so the screens use no one-off parts, and each one is marked "Not a Figma component yet" in the registry. Make them components in Figma next.
 
 ## Rules for every screen
 - Use our components first. A part with no component gets a note naming it, never a drawing.

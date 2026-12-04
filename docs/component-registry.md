@@ -157,7 +157,7 @@ Figma component set `Search Field` (`2046:109`) on the Components page. Made of 
 
 **Not in Figma yet:** `onSearch` and `onFilters`.
 
-**Use it when:** a screen starts a new search, such as Explore. **Not when:** a search is already made (that summary is drawn on Search results and isn't a Figma component yet).
+**Use it when:** a screen starts a new search, such as Explore. **Not when:** a search is already made (use Search Bar).
 
 ---
 
@@ -194,20 +194,24 @@ Made of a title and a Button (md, Link Color).
 
 ## Search Bar → `SearchBar`
 
-Not a Figma component yet: it is drawn in Search results (`121:5642`). Built in code from an Icon and an Icon Button.
+Figma component set `Search Bar` (`2048:164`) on the Components page. Made of two Icon Buttons (Back with `chevron-left`, Filters with `sliders-01`) around a summary of the search.
 
-| Part | React prop |
-|---|---|
-| Back (`chevron-left`) | `onBack` |
-| Summary: where | `query: string` |
-| Summary: when and who | `details: string` |
-| Filters (Icon Button, `sliders-01`) | `onFilters` |
+| Figma property | Type | Values (default) | React prop |
+|---|---|---|---|
+| State | Variant | Default, Hover, Pressed, Focus, Disabled (on the summary) | not a prop: CSS states. Disabled is `disabled` |
+| Show Back | Boolean | True, False (True) | `showBack: boolean` |
+| Show Filters | Boolean | True, False (True) | `showFilters: boolean` |
+| Query | Text | any (Dibba, Fujairah) | `query: string` |
+| Details | Text | any (12 to 15 Dec, 4 guests) | `details: string` |
 
-**Tokens:** padding `spacing/md` and `spacing/xl`; Back 44 px (`component-height/md`) with the icon at `icon-size/lg`; summary 52 px high (no token, between `lg` and `2xl`), `background/primary/default`, `border/primary/default`, `border-radius/full`, padding `spacing/xl`; gap `spacing/sm`.
+**Tokens:**
+- **Bar:** padding `spacing/md` left and `spacing/xl` right, gap `spacing/sm`.
+- **Summary:** `component-height/lg` (48; Figma's drawn frame was 52, which has no token), `background/primary/default`, `border-width/sm` in `border/primary/default`, `border-radius/full`, padding `spacing/xl`. Query `text-md` medium, Details `text-sm` in `text/tertiary/default`.
+- **Hover:** stroke `border/primary/strong/default`. **Pressed:** also fill `background/primary/pressed`. **Focus:** the brand ring on the summary. **Disabled:** text `text/primary/disabled`.
 
-**Not in Figma yet:** the component itself, `onBack`, `onEdit` and `onFilters`.
+**Not in Figma yet:** `onBack`, `onEdit` and `onFilters`.
 
-**Use it when:** a search has been made and the results show below. **Not when:** starting a search (use Search Field).
+**Use it when:** a search has been made and the results show below, as on Search results. **Not when:** starting a search (use Search Field).
 
 ---
 
