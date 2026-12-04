@@ -44,6 +44,8 @@
   --color-ink-950: #061314; /** Ink 950 (#061314). Palette value: reach it through a semantic token, never bind it to a component. */
   --color-base-white: #ffffff; /** Base colour white (#ffffff). Reach it through a semantic token, never bind it to a component. */
   --color-base-black: #000000; /** Base colour black (#000000). Reach it through a semantic token, never bind it to a component. */
+  --color-ink-alpha-0: rgba(19, 42, 44, 0); /** Transparent ink at 0% (#132a2c00), for the scrim over photos. Reach it through a semantic token. */
+  --color-ink-alpha-72: rgba(19, 42, 44, 0.72); /** Transparent ink at 72% (#132a2cb8), for the scrim over photos. Reach it through a semantic token. */
   --color-white-alpha-0: rgba(255, 255, 255, 0); /** Transparent white at 0% (#ffffff00), for overlays and Dark mode tints. Reach it through a semantic token. */
   --color-white-alpha-4: rgba(255, 255, 255, 0.04); /** Transparent white at 4% (#ffffff0a), for overlays and Dark mode tints. Reach it through a semantic token. */
   --color-white-alpha-6: rgba(255, 255, 255, 0.06); /** Transparent white at 6% (#ffffff0f), for overlays and Dark mode tints. Reach it through a semantic token. */
@@ -188,6 +190,8 @@
   --border-primary-default: var(--color-neutral-300); /** Border colour for standard borders and dividers. Default state. */
   --border-primary-strong-default: var(--color-neutral-500); /** Border colour for borders that need more contrast. */
   --border-secondary-default: var(--color-neutral-200); /** Border colour for soft borders, for example around Icon Button. Default state. */
+  --effects-scrim-top-default: var(--color-ink-alpha-0); /** Top of the dark scrim over a photo, fully clear, so text on the photo stays readable. Example: the Welcome hero. Same in Light and Dark. Do not use as a plain fill. */
+  --effects-scrim-bottom-default: var(--color-ink-alpha-72); /** Bottom of the dark scrim over a photo (72% ink), under white text such as the Welcome wordmark. Same in Light and Dark. Do not use as a plain fill. */
   --effects-ring-brand-default: var(--color-brand-500); /** Colour used inside the ring brand effect. Do not use as a plain fill. */
   --effects-surface-highlight-default: var(--color-white-alpha-0); /** Colour used inside the surface highlight effect. Do not use as a plain fill. */
   --icon-brand-default: var(--color-brand-600); /** Brand-coloured icons, for example in the selected Tab Item. Default state. */

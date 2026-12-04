@@ -44,7 +44,7 @@ Frame `121:5623`, read 2026-12-04.
 | 5 | **Explore first** and the terms line (`text-sm`, tertiary, centred) | Button (md, Link Color) | ✅ |
 
 **Values with no token, written down here:**
-- The scrim is an unlinked fill in Figma (from 0 to 72% of a dark teal). It stays dark in both modes because it sits on a photo. It needs a token such as `background/scrim/default`.
+- The scrim uses `effects/scrim-top/default` and `effects/scrim-bottom/default` (0 to 72% ink), the same in Light and Dark because it sits on a photo.
 - The Explore and Search results scroll areas end with 120 of bottom space so the last item clears the Tab Bar or the Show map button, and Show map sits 50 above the screen edge, as in Figma. Neither has a spacing token.
 - The wordmark is 36 / 44 in Figma, which has no token. Code uses the nearest, `headline-xs`.
 

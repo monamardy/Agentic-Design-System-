@@ -129,6 +129,12 @@
     "gloss-neutral-bottom": {
       "default": { "$value": "#f3f5f9", "$type": "color", "$description": "Colour used inside the gloss neutral bottom effect. Do not use as a plain fill." }
     },
+    "scrim-top": {
+      "default": { "$value": "{color.ink-alpha.0}", "$type": "color", "$description": "Top of the dark scrim over a photo, fully clear, so text on the photo stays readable. Example: the Welcome hero. Same in Light and Dark. Do not use as a plain fill." }
+    },
+    "scrim-bottom": {
+      "default": { "$value": "{color.ink-alpha.72}", "$type": "color", "$description": "Bottom of the dark scrim over a photo (72% ink), under white text such as the Welcome wordmark. Same in Light and Dark. Do not use as a plain fill." }
+    },
     "gloss-neutral-top": {
       "default": { "$value": "#ffffff00", "$type": "color", "$description": "Colour used inside the gloss neutral top effect. Do not use as a plain fill." }
     },

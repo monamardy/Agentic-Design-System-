@@ -47,6 +47,7 @@ Icons come from the Figma icon set as `<Icon name="…" />`, drawn with `current
 
 | Figma property | Type | Values (default) | React prop |
 |---|---|---|---|
+| State | Variant | Default, Hover, Pressed, Focus, Disabled | not a prop: CSS states. Disabled is the native `disabled` |
 | Icon | Instance swap | an icon (bell-01) | `icon: IconName` |
 
 **Tokens:**
@@ -60,7 +61,7 @@ Icons come from the Figma icon set as `<Icon name="…" />`, drawn with `current
 - `label` (required): the accessible name for screen readers, such as "Notifications". An icon-only button has no visible text.
 - `pressed`: true or false, for a toggle like Save. The Stay Card uses it. It's named after the HTML `aria-pressed` it sets, and it's the card's `Selected`, one level down. It can be renamed `selected` if Icon Button gets a Selected variant in Figma.
 - Page Indicator has no React component yet. The Stay Card draws its dots inside the card until it gets one.
-- Hover, Pressed and Disabled aren't designed in Figma. The code only adds the Focus ring, because the keyboard needs it.
+- **States** (Figma set `2051:272`): Hover `background/secondary/hover`; Pressed `background/secondary/pressed` with an inset shadow in `effects/inset-neutral/pressed`; Focus the brand ring; Disabled `background/secondary/default`, no bevel, icon `icon/primary/disabled`.
 
 **Use it when:** you need a round icon-only action, such as notifications, filters or save. **Not when:** it's the main action (use Button).
 

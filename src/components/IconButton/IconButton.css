@@ -20,7 +20,24 @@
 }
 .icon-button__icon { width: var(--icon-size-lg); height: var(--icon-size-lg); }
 
-/* Hover, Pressed and Disabled aren't designed in Figma yet. Focus is needed for the keyboard. */
+/* States from the Figma Icon Button set: Hover, Pressed, Focus and Disabled */
+.icon-button:hover,
+.icon-button[data-state='hover'] {
+  background:
+    linear-gradient(var(--effects-gloss-neutral-top-default), var(--effects-gloss-neutral-bottom-default)),
+    var(--background-secondary-hover);
+}
+.icon-button:active,
+.icon-button[data-state='pressed'] {
+  background: var(--background-secondary-pressed);
+  box-shadow: inset 0 var(--border-width-md) var(--spacing-xs) var(--effects-inset-neutral-pressed);
+}
+.icon-button:disabled {
+  cursor: not-allowed;
+  background: var(--background-secondary-default);
+  box-shadow: none;
+  color: var(--icon-primary-disabled);
+}
 .icon-button:focus-visible,
 .icon-button[data-state='focus'] {
   outline: none;

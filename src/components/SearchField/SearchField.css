@@ -51,3 +51,6 @@
 .search-field--disabled .search-field__when { color: var(--text-primary-disabled); }
 .search-field--disabled .search-field__icon { color: var(--icon-primary-disabled); }
 .search-field.search-field--disabled .search-field__filters { background: var(--background-brand-solid-disabled); cursor: not-allowed; }
+/* the nested Icon Button keeps its brand fill on Hover and Pressed */
+.search-field .search-field__filters:hover,
+.search-field .search-field__filters:active { background: var(--background-brand-solid-hover); }

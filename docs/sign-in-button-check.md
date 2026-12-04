@@ -44,10 +44,10 @@ Figma component set `Sign In Button` (`2050:205`), Components page. Built 2026-1
 | Variant grid gap and padding | 24 | `spacing/2xl` |
 
 ## Values without a variable
-- **The marks:** third-party logos, exempt (rule 4). In Disabled the Apple mark stays white, so it is faint on the light fill; logos can't be recoloured.
+- **The marks:** third-party logos, exempt (rule 4). In Disabled the Apple mark stays white, so it is faint on the light fill; logos can't be recoloured. Agreed 2026-12-04.
 - **Focus ring offset and blur (0):** zero, agreed with no token.
 - **Apple stroke:** reuses the Apple fill token, so the 1 px stroke disappears into the fill and the height matches Google and email. A separate `border/apple` token would only repeat the same black.
-- **Apple Hover and Pressed:** no visible change, on purpose. Apple's guidelines keep the button black.
+- **Apple Hover and Pressed:** no visible change, on purpose. Apple's guidelines keep the button black. Agreed 2026-12-04.
 
 ## Checks run
 - **Scan:** a read-only scan of all 15 variants found no unlinked fill, stroke, padding, gap or text value and no remote variable.
