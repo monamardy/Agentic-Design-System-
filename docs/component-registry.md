@@ -113,7 +113,7 @@ Icons come from the Figma icon set as `<Icon name="…" />`, drawn with `current
 
 ---
 
-## Tab Bar → `TabBar` (added in Topic 8)
+## Tab Bar → `TabBar`
 
 Figma's Tab Bar is a glass pill with four Tab Items. Tab Item has `Selected=False/True` and a `Label` text. In code the four items are one component.
 
@@ -221,7 +221,7 @@ Not a Figma component yet: it is drawn in Search results (`121:5642`). Built in 
 - **Selected:** `background/brand/solid/default`, `text/brand/on-solid/default`, the brand bevel.
 - **Dropdown:** `chevron-down` at `icon-size/sm`, gap `spacing/xs`.
 
-**Not in Figma yet:** Hover, Pressed and Disabled. A toggle chip sets `aria-pressed`; a dropdown chip sets `aria-haspopup`.
+**Not in Figma yet:** Hover and Pressed, which code takes from the state tokens (`background/secondary/hover`, `background/primary/pressed`, and `background/brand/solid/hover` and `/pressed` when Selected), and Disabled. A toggle chip sets `aria-pressed`. The dropdown list itself is not built.
 
 **Use it when:** you filter a list, as on Search results. **Not when:** it's an action (use Button) or navigation (use Tab Bar).
 
@@ -242,7 +242,7 @@ Not a Figma component yet: it is drawn in Search results (`121:5642`). Built in 
 
 **Tokens:** photo 120 × 120 (no size token) at `border-radius/lg`; gap `spacing/lg`; name and price `text-md` semibold; description, reviews, "night" and total `text-sm` in `text/tertiary/default`; star at `icon-size/sm` in `icon/warning/default`.
 
-**Not in Figma yet:** `imageSrc`. Figma draws the star at 14 px and the total in Inter; code uses `icon-size/sm` (16) and the text font.
+**Not in Figma yet:** `imageSrc`. Figma's `Title` is `name` in code, to match Stay Card. Figma draws the star at 14 px and the total in Inter; code uses `icon-size/sm` (16) and the text font.
 
 **Use it when:** you show many stays as a compact list. **Not when:** the photo should sell the stay (use Stay Card).
 
@@ -258,6 +258,6 @@ Not a Figma component yet: the Welcome frame uses Button instances with override
 
 **Tokens:** `component-height/lg`, padding `spacing/md` and `spacing/lg`, gap `spacing/sm`, `border-radius/full`, label `text-md` semibold. Apple: `background/system/island/default` with white text (`text/on-media/default`, because `text/primary/inverse` turns dark in Dark mode). Google: `border/primary/strong/default`. Email: `border/primary/default`.
 
-**Not in Figma yet:** the component, the marks inside the buttons, and a token for text on the island fill.
+**Not in Figma yet:** the component, the marks inside the buttons, and a token for text on the island fill. Google and email take Hover and Pressed from the state tokens; Apple keeps its black fill.
 
 **Use it when:** a person signs in or signs up. **Not when:** any other action (use Button).

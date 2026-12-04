@@ -37,7 +37,7 @@ export function StayRow({
           <p className="stay-row__rating">
             <Icon name="star-01" className="stay-row__star" />
             <span className="stay-row__score">{rating}</span>
-            <span className="stay-row__muted" aria-label={`${reviews} reviews`}>({reviews})</span>
+            <span className="stay-row__muted">({reviews})</span>
           </p>
         </div>
         <div className="stay-row__price">

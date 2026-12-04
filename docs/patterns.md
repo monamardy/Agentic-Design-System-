@@ -8,7 +8,7 @@ The page fill is `background/canvas/default`. Content sits inside side padding o
 
 | # | Part | Component | Spacing after it | React |
 |---|---|---|---|---|
-| 1 | **Header**: a greeting ("Good evening, Layla", `text-sm`, `text/secondary`) over a title ("Where to next?", `headline-xs`, bold), with a Notifications button on the right | Icon Button (`bell-01`) | `spacing/lg` (16) | ✅ |
+| 1 | **Header**: a greeting ("Good evening, Layla", `text-sm`, `text/tertiary`) over a title ("Where to next?", `headline-xs`, bold), with a Notifications button on the right | Icon Button (`bell-01`) | `spacing/lg` (16) | ✅ |
 | 2 | **Search field**: where and when ("Anywhere", "Any week, 2 guests"), a search icon and a Filters button | Search Field | `spacing/2xl` (24) | ✅ `SearchField` |
 | 3 | **Destinations**: four places in a row, spread across the width | Nuzul / Destination | `spacing/2xl` (24) | ✅ `Destination` |
 | 4 | **Section Header**: "Stays for you" with "See all" | Section Header (uses Button, Link Color) | `spacing/md` (12) | ✅ `SectionHeader` |
@@ -45,7 +45,10 @@ Frame `121:5623`, read 2026-12-04.
 
 **Values with no token, written down here:**
 - The scrim is an unlinked fill in Figma (from 0 to 72% of a dark teal). It stays dark in both modes because it sits on a photo. It needs a token such as `background/scrim/default`.
+- The Explore and Search results scroll areas end with 120 of bottom space so the last item clears the Tab Bar or the Show map button, and Show map sits 50 above the screen edge, as in Figma. Neither has a spacing token.
 - The wordmark is 36 / 44 in Figma, which has no token. Code uses the nearest, `headline-xs`.
+
+**Code-only components.** Search Field, Search Bar and Sign In Button are drawn in the Figma screens but aren't Figma components yet. They are built in code so the screens use no one-off parts, and each one is marked "Not a Figma component yet" in the registry. Make them components in Figma next.
 
 ## Rules for every screen
 - Use our components first. A part with no component gets a note naming it, never a drawing.

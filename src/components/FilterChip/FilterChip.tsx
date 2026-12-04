@@ -22,7 +22,6 @@ export function FilterChip({
       type={type}
       className={['filter-chip', selected && 'filter-chip--selected', className].filter(Boolean).join(' ')}
       aria-pressed={showDropdown ? undefined : selected}
-      aria-haspopup={showDropdown ? 'listbox' : undefined}
       {...rest}
     >
       <span>{label}</span>
