@@ -61,12 +61,12 @@ Nuzul is a mobile stays app (iPhone, 402pt wide). The Figma file key is `STxEt8T
 
 There are no text styles. There is one effect style, `shadow/popover`.
 
-**Components**: Button, Icon Button, Filter Chip, Tab Bar, Tab Item, Section Header, Page Indicator, Home Indicator, Badge, Map Price Pin, Icon, product pieces (`Nuzul / Destination`, `Nuzul / Stay Row`), 20 icons and third-party sign-in marks. Button has all five interaction states. **Stay Card** (`Selected`, `Show Badge`, `Name`, `Place`, `Price`) is on the **Cards** page.
+**Components**: Button, Icon Button, Filter Chip, Tab Bar, Tab Item, Section Header, Search Field, Page Indicator, Home Indicator, Badge, Map Price Pin, Icon, product pieces (`Nuzul / Destination`, `Nuzul / Stay Row`), 20 icons and third-party sign-in marks. Button has all five interaction states. **Stay Card** (`Selected`, `Show Badge`, `Name`, `Place`, `Price`) is on the **Cards** page.
 
 **Screens**: 01 Welcome, 02 Explore, 03 Search results, 04 Map.
 
 **Known gaps** to keep in mind:
 - The swatch labels on the Foundations page (e.g. `color/surface/background/page`) don't match the real variable names (e.g. `background/primary/default`).
 - There are input tokens but no Input component.
-- Screens use some pieces that aren't components yet, such as the search bar.
+- Screens use some pieces that aren't components yet: the Search results search bar and the Welcome sign-in buttons. Explore's search is now the Search Field component.
 - The Stay Card component is on the **Cards** page, but the Explore screen still uses the old plain frames.

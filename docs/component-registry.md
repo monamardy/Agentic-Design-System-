@@ -138,23 +138,26 @@ Figma's Tab Bar is a glass pill with four Tab Items. Tab Item has `Selected=Fals
 
 ## Search Field → `SearchField`
 
-Not a Figma component yet: it is drawn in the Explore frame (`121:5713`). Built in code from an Icon and an Icon Button.
+Figma component set `Search Field` (`2046:109`) on the Components page. Made of an Icon (`search-md`) and an Icon Button (`sliders-01`, brand fill).
 
-| Part | React prop |
-|---|---|
-| Where ("Anywhere") | `query: string` |
-| When and who ("Any week, 2 guests") | `details: string` |
-| Filters | an Icon Button (`sliders-01`), `onFilters` |
+| Figma property | Type | Values (default) | React prop |
+|---|---|---|---|
+| State | Variant | Default, Hover, Pressed, Focus, Disabled | not a prop: CSS states. Disabled is `disabled` |
+| Show Filters | Boolean | True, False (True) | `showFilters: boolean` |
+| Query | Text | any (Anywhere) | `query: string` |
+| Details | Text | any (Any week, 2 guests) | `details: string` |
 
 **Tokens:**
 - **Field:** `component-height/2xl` (56), `background/primary/default`, `border-width/sm` in `border/primary/default`, `border-radius/full`, padding `spacing/xl` and `spacing/sm`, gap `spacing/md`.
-- **Shadow:** `effects/shadow-popover/default`. Figma's shadow (0 6 20, 8%) is unlinked; the nearest is used.
-- **Text:** where in `text-md` medium, when in `text-sm` `text/tertiary/default`. Search icon at `icon-size/md`.
-- **Filters override:** 44 px (`component-height/md`), `background/brand/solid/default` with the brand gloss, icon in `icon/brand/on-solid/default`.
+- **Shadow:** the effect style `shadow/popover` (code: `effects/shadow-popover/default`).
+- **Text:** Query `text-md` medium in `text/primary/default`, Details `text-sm` regular in `text/tertiary/default`. Search icon at `icon-size/md`.
+- **Filters override:** `component-height/md` (44), `background/brand/solid/default`, icon in `icon/brand/on-solid/default`.
+- **Focus:** the brand ring, `background/primary/default` (2 px gap) then `effects/ring-brand/default` (2 px).
+- **Hover:** stroke `border/primary/strong/default`. **Pressed:** also fill `background/primary/pressed`. **Disabled:** no shadow, text `text/primary/disabled`, icon `icon/primary/disabled`, Filters `background/brand/solid/disabled`.
 
-**Not in Figma yet:** the component itself, `onSearch` and `onFilters`.
+**Not in Figma yet:** `onSearch` and `onFilters`.
 
-**Use it when:** a screen starts a new search, such as Explore. **Not when:** a search is already made (use Search Bar).
+**Use it when:** a screen starts a new search, such as Explore. **Not when:** a search is already made (that summary is drawn on Search results and isn't a Figma component yet).
 
 ---
 

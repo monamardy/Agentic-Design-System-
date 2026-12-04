@@ -42,3 +42,12 @@
     var(--background-brand-solid-default);
   color: var(--icon-brand-on-solid-default);
 }
+
+/* Hover, Pressed and Disabled: Figma Search Field states */
+.search-field:has(.search-field__query:hover:not(:disabled)) { border-color: var(--border-primary-strong-default); }
+.search-field:has(.search-field__query:active:not(:disabled)) { border-color: var(--border-primary-strong-default); background: var(--background-primary-pressed); }
+.search-field--disabled { box-shadow: none; }
+.search-field--disabled .search-field__query { cursor: not-allowed; color: var(--text-primary-disabled); }
+.search-field--disabled .search-field__when { color: var(--text-primary-disabled); }
+.search-field--disabled .search-field__icon { color: var(--icon-primary-disabled); }
+.search-field.search-field--disabled .search-field__filters { background: var(--background-brand-solid-disabled); cursor: not-allowed; }
