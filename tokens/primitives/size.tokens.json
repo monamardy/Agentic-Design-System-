@@ -23,6 +23,7 @@
     "36": { "$value": "36px", "$type": "dimension", "$description": "Size step of 36 px. Reached through Semantic: Size and Typography, not bound to components." },
     "44": { "$value": "44px", "$type": "dimension", "$description": "Size step of 44 px. Reached through Semantic: Size and Typography, not bound to components." },
     "48": { "$value": "48px", "$type": "dimension", "$description": "Size step of 48 px. Reached through Semantic: Size and Typography, not bound to components." },
+    "52": { "$value": "52px", "$type": "dimension", "$description": "Size step of 52 px. Reached through Semantic: Size and Typography, not bound to components." },
     "56": { "$value": "56px", "$type": "dimension", "$description": "Size step of 56 px. Reached through Semantic: Size and Typography, not bound to components." }
   }
 }

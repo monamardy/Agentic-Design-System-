@@ -27,6 +27,7 @@
     "sm": { "$value": "{scale.36}", "$type": "dimension", "$description": "Height of a control, 36 px (size sm)." },
     "md": { "$value": "{scale.44}", "$type": "dimension", "$description": "Height of a control, 44 px (size md)." },
     "lg": { "$value": "{scale.48}", "$type": "dimension", "$description": "Height of a control, 48 px (size lg)." },
+    "xl": { "$value": "{scale.52}", "$type": "dimension", "$description": "Height of a control, 52 px (size xl). Use it for the search summary in Search Bar." },
     "2xl": { "$value": "{scale.56}", "$type": "dimension", "$description": "Height of a control, 56 px (size 2xl)." }
   },
   "icon-size": {

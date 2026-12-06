@@ -59,6 +59,8 @@
   --border-primary-default: var(--color-white-alpha-10); /** Border colour for standard borders and dividers. Default state. */
   --border-primary-strong-default: var(--color-white-alpha-14); /** Border colour for borders that need more contrast. */
   --border-secondary-default: var(--color-white-alpha-6); /** Border colour for soft borders, for example around Icon Button. Default state. */
+  --effects-scrim-top-default: var(--color-ink-alpha-0); /** Top of the dark scrim over a photo, fully clear, so text on the photo stays readable. Example: the Welcome hero. Same in Light and Dark. Do not use as a plain fill. */
+  --effects-scrim-bottom-default: var(--color-ink-alpha-72); /** Bottom of the dark scrim over a photo (72% ink), under white text such as the Welcome wordmark. Same in Light and Dark. Do not use as a plain fill. */
   --effects-ring-brand-default: var(--color-brand-400); /** Colour used inside the ring brand effect. Do not use as a plain fill. */
   --effects-surface-highlight-default: var(--color-white-alpha-4); /** Colour used inside the surface highlight effect. Do not use as a plain fill. */
   --icon-brand-default: var(--color-brand-300); /** Brand-coloured icons, for example in the selected Tab Item. Default state. */
@@ -105,4 +107,6 @@
   --input-color-border-default: var(--border-primary-default); /** Input border colour in the default state. Aliases a semantic token. */
   --input-color-border-focused: var(--background-brand-solid-default); /** Input border colour in the focus state. Aliases a semantic token. */
   --input-color-border-error: var(--border-error-default); /** Input border colour in the error state. Aliases a semantic token. */
+  --sign-in-button-color-background-apple-default: var(--background-system-island-default); /** Fill of the Continue with Apple button, black in Light and Dark as Apple requires. Default state. Aliases a semantic token. */
+  --sign-in-button-color-text-apple-default: var(--text-on-media-default); /** Label of the Continue with Apple button, white in Light and Dark on the black fill. Default state. Aliases a semantic token. */
 }

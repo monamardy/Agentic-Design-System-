@@ -57,6 +57,10 @@
       "white": { "$value": "#ffffff", "$type": "color", "$description": "Base colour white (#ffffff). Reach it through a semantic token, never bind it to a component." },
       "black": { "$value": "#000000", "$type": "color", "$description": "Base colour black (#000000). Reach it through a semantic token, never bind it to a component." }
     },
+    "ink-alpha": {
+      "0": { "$value": "#132a2c00", "$type": "color", "$description": "Transparent ink at 0% (#132a2c00), for the scrim over photos. Reach it through a semantic token." },
+      "72": { "$value": "#132a2cb8", "$type": "color", "$description": "Transparent ink at 72% (#132a2cb8), for the scrim over photos. Reach it through a semantic token." }
+    },
     "white-alpha": {
       "0": { "$value": "#ffffff00", "$type": "color", "$description": "Transparent white at 0% (#ffffff00), for overlays and Dark mode tints. Reach it through a semantic token." },
       "4": { "$value": "#ffffff0a", "$type": "color", "$description": "Transparent white at 4% (#ffffff0a), for overlays and Dark mode tints. Reach it through a semantic token." },

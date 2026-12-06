@@ -12,7 +12,7 @@ It was read from Figma once (file `STxEt8TZ29Xf9VaWpVf28f`, 2026-11-28). Build f
 - Prop names are the Figma names in camelCase.
 - Hover, Pressed and Focus are **not** props. They are CSS states from the state tokens: `:hover`, `:active` and `:focus-visible`.
 
-Icons come from the Figma icon set as `<Icon name="…" />`, drawn with `currentColor`. The 8 icons used so far are `heart`, `bell-01`, `sliders-01`, `star-01`, `compass-01`, `luggage-01`, `user-01` and `search-md`.
+Icons come from the Figma icon set as `<Icon name="…" />`, drawn with `currentColor`. The 10 icons used so far are `heart`, `bell-01`, `sliders-01`, `star-01`, `compass-01`, `luggage-01`, `user-01`, `search-md`, `chevron-left` and `chevron-down`.
 
 ---
 
@@ -47,6 +47,7 @@ Icons come from the Figma icon set as `<Icon name="…" />`, drawn with `current
 
 | Figma property | Type | Values (default) | React prop |
 |---|---|---|---|
+| State | Variant | Default, Hover, Pressed, Focus, Disabled | not a prop: CSS states. Disabled is the native `disabled` |
 | Icon | Instance swap | an icon (bell-01) | `icon: IconName` |
 
 **Tokens:**
@@ -60,7 +61,7 @@ Icons come from the Figma icon set as `<Icon name="…" />`, drawn with `current
 - `label` (required): the accessible name for screen readers, such as "Notifications". An icon-only button has no visible text.
 - `pressed`: true or false, for a toggle like Save. The Stay Card uses it. It's named after the HTML `aria-pressed` it sets, and it's the card's `Selected`, one level down. It can be renamed `selected` if Icon Button gets a Selected variant in Figma.
 - Page Indicator has no React component yet. The Stay Card draws its dots inside the card until it gets one.
-- Hover, Pressed and Disabled aren't designed in Figma. The code only adds the Focus ring, because the keyboard needs it.
+- **States** (Figma set `2051:272`): Hover `background/secondary/hover`; Pressed `background/secondary/pressed` with an inset shadow in `effects/inset-neutral/pressed`; Focus the brand ring; Disabled `background/secondary/default`, no bevel, icon `icon/primary/disabled`.
 
 **Use it when:** you need a round icon-only action, such as notifications, filters or save. **Not when:** it's the main action (use Button).
 
@@ -113,7 +114,7 @@ Icons come from the Figma icon set as `<Icon name="…" />`, drawn with `current
 
 ---
 
-## Tab Bar → `TabBar` (added in Topic 8)
+## Tab Bar → `TabBar`
 
 Figma's Tab Bar is a glass pill with four Tab Items. Tab Item has `Selected=False/True` and a `Label` text. In code the four items are one component.
 
@@ -133,3 +134,143 @@ Figma's Tab Bar is a glass pill with four Tab Items. Tab Item has `Selected=Fals
 **Not in Figma yet:** `onSelect`. The default items are Explore, Saved, Trips and Profile.
 
 **Use it when:** you need the app's bottom navigation, once per screen. **Not when:** you're filtering a list (use Filter Chip).
+
+---
+
+## Search Field → `SearchField`
+
+Figma component set `Search Field` (`2046:109`) on the Components page. Made of an Icon (`search-md`) and an Icon Button (`sliders-01`, brand fill).
+
+| Figma property | Type | Values (default) | React prop |
+|---|---|---|---|
+| State | Variant | Default, Hover, Pressed, Focus, Disabled | not a prop: CSS states. Disabled is `disabled` |
+| Show Filters | Boolean | True, False (True) | `showFilters: boolean` |
+| Query | Text | any (Anywhere) | `query: string` |
+| Details | Text | any (Any week, 2 guests) | `details: string` |
+
+**Tokens:**
+- **Field:** `component-height/2xl` (56), `background/primary/default`, `border-width/sm` in `border/primary/default`, `border-radius/full`, padding `spacing/xl` and `spacing/sm`, gap `spacing/md`.
+- **Shadow:** the effect style `shadow/popover` (code: `effects/shadow-popover/default`).
+- **Text:** Query `text-md` medium in `text/primary/default`, Details `text-sm` regular in `text/tertiary/default`. Search icon at `icon-size/md`.
+- **Filters override:** `component-height/md` (44), `background/brand/solid/default`, icon in `icon/brand/on-solid/default`.
+- **Focus:** the brand ring, `background/primary/default` (2 px gap) then `effects/ring-brand/default` (2 px).
+- **Hover:** stroke `border/primary/strong/default`. **Pressed:** also fill `background/primary/pressed`. **Disabled:** no shadow, text `text/primary/disabled`, icon `icon/primary/disabled`, Filters `background/brand/solid/disabled`.
+
+**Not in Figma yet:** `onSearch` and `onFilters`.
+
+**Use it when:** a screen starts a new search, such as Explore. **Not when:** a search is already made (use Search Bar).
+
+---
+
+## Destination → `Destination`
+
+| Figma property | Type | Values (default) | React prop |
+|---|---|---|---|
+| Label | Text | any (Liwa) | `label: string` |
+
+**Tokens:** photo 80 × 80 (no size token) at `border-radius/xl` on `background/tertiary/default`; gap `spacing/sm`; label `text-sm` medium in `text/primary/default`. Focus puts the brand ring on the photo.
+
+**Not in Figma yet:** `imageSrc` (an image fill in Figma). It is a button, so the place can be opened.
+
+**Use it when:** you browse places in a row, as on Explore. **Not when:** it's a stay (use Stay Card or Stay Row).
+
+---
+
+## Section Header → `SectionHeader`
+
+Made of a title and a Button (md, Link Color).
+
+| Figma property | Type | Values (default) | React prop |
+|---|---|---|---|
+| Title | Text | any (Stays for you) | `title: string` |
+| Button › label | Text | any (See all) | `actionLabel: string` |
+
+**Tokens:** title `text-lg` bold in `text/primary/default`; padding `spacing/md` top, `spacing/xs` bottom.
+
+**Not in Figma yet:** `showAction` (hide the action) and `onAction`. The title is an `h2`.
+
+**Use it when:** a section of a screen needs a title and a "See all". **Not when:** it's the screen title (use the page `h1`).
+
+---
+
+## Search Bar → `SearchBar`
+
+Figma component set `Search Bar` (`2048:164`) on the Components page. Made of two Icon Buttons (Back with `chevron-left`, Filters with `sliders-01`) around a summary of the search.
+
+| Figma property | Type | Values (default) | React prop |
+|---|---|---|---|
+| State | Variant | Default, Hover, Pressed, Focus, Disabled (on the summary) | not a prop: CSS states. Disabled is `disabled` |
+| Show Back | Boolean | True, False (True) | `showBack: boolean` |
+| Show Filters | Boolean | True, False (True) | `showFilters: boolean` |
+| Query | Text | any (Dibba, Fujairah) | `query: string` |
+| Details | Text | any (12 to 15 Dec, 4 guests) | `details: string` |
+
+**Tokens:**
+- **Bar:** padding `spacing/md` left and `spacing/xl` right, gap `spacing/sm`.
+- **Summary:** `component-height/xl` (52), `background/primary/default`, `border-width/sm` in `border/primary/default`, `border-radius/full`, padding `spacing/xl`. Query `text-md` medium, Details `text-sm` in `text/tertiary/default`.
+- **Hover:** stroke `border/primary/strong/default`. **Pressed:** also fill `background/primary/pressed`. **Focus:** the brand ring on the summary. **Disabled:** text `text/primary/disabled`.
+
+**Not in Figma yet:** `onBack`, `onEdit` and `onFilters`.
+
+**Use it when:** a search has been made and the results show below, as on Search results. **Not when:** starting a search (use Search Field).
+
+---
+
+## Filter Chip → `FilterChip`
+
+| Figma property | Type | Values (default) | React prop |
+|---|---|---|---|
+| Selected | Variant (on/off) | False, True (False) | `selected: boolean` |
+| Show Dropdown | Boolean | True, False (False) | `showDropdown: boolean` |
+| Label | Text | any | `label: string` |
+
+**Tokens:**
+- **Default:** `component-height/md` (44), `background/primary/default`, `border/primary/default`, `border-radius/full`, the neutral bevel; label `text-md` medium in `text/primary/default`.
+- **Selected:** `background/brand/solid/default`, `text/brand/on-solid/default`, the brand bevel.
+- **Dropdown:** `chevron-down` at `icon-size/sm`, gap `spacing/xs`.
+
+**Not in Figma yet:** Hover and Pressed, which code takes from the state tokens (`background/secondary/hover`, `background/primary/pressed`, and `background/brand/solid/hover` and `/pressed` when Selected), and Disabled. A toggle chip sets `aria-pressed`. The dropdown list itself is not built.
+
+**Use it when:** you filter a list, as on Search results. **Not when:** it's an action (use Button) or navigation (use Tab Bar).
+
+---
+
+## Stay Row → `StayRow`
+
+`Nuzul / Stay Row` in Figma.
+
+| Figma property | Type | Values (default) | React prop |
+|---|---|---|---|
+| Title | Text | any (Bayt Al Bahr) | `name: string` |
+| Description | Text | any (Villa, 3 bedrooms) | `description: string` |
+| Rating | Text | any (4.92) | `rating: string` |
+| Reviews | Text | any (86) | `reviews: string` |
+| Price | Text | any (AED 1,850) | `price: string` |
+| Total | Text | any (AED 6,090 total) | `total: string` |
+
+**Tokens:** photo 120 × 120 (no size token) at `border-radius/lg`; gap `spacing/lg`; name and price `text-md` semibold; description, reviews, "night" and total `text-sm` in `text/tertiary/default`; star at `icon-size/sm` in `icon/warning/default`.
+
+**Not in Figma yet:** `imageSrc`. Figma's `Title` is `name` in code, to match Stay Card. Figma draws the star at 14 px and the total in Inter; code uses `icon-size/sm` (16) and the text font.
+
+**Use it when:** you show many stays as a compact list. **Not when:** the photo should sell the stay (use Stay Card).
+
+---
+
+## Sign In Button → `SignInButton`
+
+Figma component set `Sign In Button` (`2050:205`) on the Components page. It uses the marks `Mark / Apple logo, white` (`142:876`) and `Mark / Google G, four colour` (`142:880`) as instances, never redrawn.
+
+| Figma property | Type | Values (default) | React prop |
+|---|---|---|---|
+| Provider | Variant | Apple, Google, Email (Apple) | `provider: 'Apple' \| 'Google' \| 'Email'` |
+| State | Variant | Default, Hover, Pressed, Focus, Disabled | not a prop: CSS states. Disabled is the native `disabled` |
+
+**Tokens:**
+- **Shape:** `component-height/lg`, padding `spacing/md` and `spacing/lg`, gap `spacing/sm`, `border-radius/full`, `border-width/sm`. Label `text-md` semibold. Mark at `icon-size/md`.
+- **Apple:** `sign-in-button/color/background/apple/default` (aliases `background/system/island/default`) and `sign-in-button/color/text/apple/default` (aliases `text/on-media/default`). Black and white in Light and Dark; Hover and Pressed keep the same look, as Apple asks.
+- **Google:** `background/primary/default`, border `border/primary/strong/default`. **Email:** border `border/primary/default`. Both: Hover `background/secondary/hover`, Pressed `background/primary/pressed`.
+- **Focus:** the brand ring with a `background/canvas/default` gap. **Disabled:** `background/secondary/default`, `border/primary/default`, `text/primary/disabled`.
+
+**Not in Figma yet:** what each button does. The label is fixed per Provider.
+
+**Use it when:** a person signs in or signs up, as on Welcome. **Not when:** any other action (use Button).
