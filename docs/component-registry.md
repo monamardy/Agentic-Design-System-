@@ -220,16 +220,23 @@ Figma component set `Search Bar` (`2048:164`) on the Components page. Made of tw
 
 | Figma property | Type | Values (default) | React prop |
 |---|---|---|---|
+| State | Variant | Default, Hover, Pressed, Focus, Disabled (Default) | not a prop: CSS states. Disabled is `disabled` |
 | Selected | Variant (on/off) | False, True (False) | `selected: boolean` |
 | Show Dropdown | Boolean | True, False (False) | `showDropdown: boolean` |
-| Label | Text | any | `label: string` |
+| Label | Text layer (not a property) | any | `label: string` |
 
 **Tokens:**
 - **Default:** `component-height/md` (44), `background/primary/default`, `border/primary/default`, `border-radius/full`, the neutral bevel; label `text-md` medium in `text/primary/default`.
 - **Selected:** `background/brand/solid/default`, `text/brand/on-solid/default`, the brand bevel.
 - **Dropdown:** `chevron-down` at `icon-size/sm`, gap `spacing/xs`.
+- **Figma differs** (see `docs/filter-chip-check.md`, Open): border `border/secondary/default`, inline padding `spacing/sm`, label `text-base`, and gloss fills. The values above are the code.
 
-**Not in Figma yet:** Hover and Pressed, which code takes from the state tokens (`background/secondary/hover`, `background/primary/pressed`, and `background/brand/solid/hover` and `/pressed` when Selected), and Disabled. A toggle chip sets `aria-pressed`. The dropdown list itself is not built.
+- **Hover:** `background/secondary/hover`; Selected `background/brand/solid/hover`.
+- **Pressed:** `background/secondary/pressed`; Selected `background/brand/solid/pressed`.
+- **Focus:** the brand ring (`effects/ring-brand/default` at `spacing/xs`, with a `background/primary/default` gap at `spacing/2xs`).
+- **Disabled** (both Selected values): `background/secondary/default`, `border/secondary/default`, label `text/primary/disabled`, icon `icon/primary/disabled`, no bevel.
+
+Check file: `docs/filter-chip-check.md`. A toggle chip sets `aria-pressed`. The dropdown list itself is not built.
 
 **Use it when:** you filter a list, as on Search results. **Not when:** it's an action (use Button) or navigation (use Tab Bar).
 

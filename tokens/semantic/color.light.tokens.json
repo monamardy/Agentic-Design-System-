@@ -197,6 +197,9 @@
     },
     "road-major": {
       "default": { "$value": "{color.base.white}", "$type": "color", "$description": "Map colour for major roads. Default state." }
+    },
+    "water": {
+      "default": { "$value": "{color.brand.100}", "$type": "color", "$description": "Map colour for sea, lakes and creeks, for example the Gulf of Oman on 04 Map. Default state." }
     }
   },
   "text": {

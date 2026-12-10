@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { IconButton, MapPricePin, MapStayCard, SearchBar } from '../components';
 import { DeviceFrame } from './DeviceFrame';
+import { MapDrawing } from './MapDrawing';
 
-// 04 Map (Figma 121:5670), built from docs/patterns.md. The map drawing is an exported asset (public/map/).
+// 04 Map (Figma 121:5670), built from docs/patterns.md. The map drawing uses the map/* tokens (MapDrawing).
 const stays = [
   { name: 'Wadi view cabin', pin: 'wadi', description: 'Cabin, 1 bedroom', rating: '4.90', reviews: '63', price: 'AED 980', total: 'AED 3,320 total', imageSrc: '/photos/425bb6bd.jpg'},
   { name: 'Bayt Al Bahr', pin: 'bayt', description: 'Villa, 3 bedrooms', rating: '4.92', reviews: '86', price: 'AED 1,850', total: 'AED 6,090 total', imageSrc: '/photos/e0584b41.jpg'},
@@ -17,7 +18,7 @@ export function Map() {
   return (
     <DeviceFrame current="#map">
       <div className="map">
-        <img className="map__drawing" src="/map/map-drawn.svg" alt="" />
+        <MapDrawing className="map__drawing" />
         <span className="map__label map__label--dibba">Dibba</span>
         <span className="map__label map__label--wadi-khab">Wadi Al Khab</span>
         <span className="map__label map__label--gulf">Gulf of Oman</span>

@@ -208,6 +208,7 @@
   --map-building-default: var(--color-sand-100); /** Map colour for buildings. Default state. */
   --map-land-default: var(--color-sand-50); /** Map colour for land. Default state. */
   --map-road-major-default: var(--color-base-white); /** Map colour for major roads. Default state. */
+  --map-water-default: var(--color-brand-100); /** Map colour for sea, lakes and creeks, for example the Gulf of Oman on 04 Map. Default state. */
   --text-brand-default: var(--color-brand-600); /** Colour of text for brand-coloured text and links. Default state. */
   --text-brand-hover: var(--color-brand-700); /** Colour of text for brand-coloured text and links. Hover state. */
   --text-brand-pressed: var(--color-brand-800); /** Colour of text for brand-coloured text and links. Pressed state. */

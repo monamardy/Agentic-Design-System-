@@ -61,11 +61,31 @@ Nuzul is a mobile stays app (iPhone, 402pt wide). The Figma file key is `STxEt8T
 
 There are no text styles. There is one effect style, `shadow/popover`.
 
-**Components**: Button, Icon Button, Filter Chip, Tab Bar, Tab Item, Section Header, Search Field, Search Bar, Sign In Button, Page Indicator, Home Indicator, Badge, Map Price Pin, Icon, product pieces (`Nuzul / Destination`, `Nuzul / Stay Row`), 20 icons and third-party sign-in marks. Button has all five interaction states. **Stay Card** (`Selected`, `Show Badge`, `Name`, `Place`, `Price`) is on the **Cards** page. **Map Stay Card** (`State`, five states, wraps a Stay Row, `shadow/popover`) is on the **Components** page and used on 04 Map.
+**Components**: Button, Icon Button, Filter Chip, Tab Bar, Tab Item, Section Header, Search Field, Search Bar, Sign In Button, Page Indicator, Home Indicator, Badge, Map Price Pin, Icon, product pieces (`Nuzul / Destination`, `Nuzul / Stay Row`), 20 icons and third-party sign-in marks. Button, Icon Button and Filter Chip have all five interaction states. **Stay Card** (`Selected`, `Show Badge`, `Name`, `Place`, `Price`) is on the **Cards** page. **Map Stay Card** (`State`, five states, wraps a Stay Row, `shadow/popover`) is on the **Components** page and used on 04 Map.
 
 **Screens**: 01 Welcome, 02 Explore, 03 Search results, 04 Map.
 
 **Known gaps** to keep in mind:
 - The swatch labels on the Foundations page (e.g. `color/surface/background/page`) don't match the real variable names (e.g. `background/primary/default`).
 - There are input tokens but no Input component.
-- The Stay Card component is on the **Cards** page, but the Explore screen still uses the old plain frames.
+- 01 Welcome and 03 Search results still link some layers to variables from the old remote library (same names, not ours). 02 Explore and 04 Map are relinked to local variables.
+- Filter Chip in Figma differs from code in border, inline padding, label size and gloss (`docs/filter-chip-check.md`).
+- Map drawing stroke weights are typed in Figma and code; rule 4 does not yet say whether map illustration geometry is exempt.
+
+## Multi-platform
+
+Goal: one source of truth, many platforms. Figma variables are the source, and `tokens/*.json` (DTCG) is the single source of truth in code. Style Dictionary generates every platform output from the same tokens:
+- CSS for the React web app (`build/css/`), the reference implementation and documentation of the system.
+- A JS theme for React Native.
+- Swift for iOS.
+- Kotlin Compose for Android.
+
+The React Native (Expo) app is the mobile product. It is built from the same tokens, registry and patterns.
+
+**Status:** only the CSS output exists today. The other platforms are planned, not built.
+
+**Rules**
+- A change starts in Figma. Then `npm run tokens` updates every platform.
+- Every platform output is generated from `tokens/`. Never edit files in `build/` by hand.
+- The mobile app uses only the generated theme and our components. No raw values.
+- Component names and props are the same as in Figma and `docs/component-registry.md`, on every platform.

@@ -31,13 +31,27 @@
   color: var(--text-brand-on-solid-default);
 }
 .filter-chip--selected .filter-chip__icon { color: var(--icon-brand-on-solid-default); }
-.filter-chip:focus-visible {
+.filter-chip:focus-visible,
+.filter-chip[data-state='focus'] {
   outline: none;
   box-shadow: 0 0 0 var(--spacing-2xs) var(--background-primary-default), 0 0 0 var(--spacing-xs) var(--effects-ring-brand-default);
 }
 
-/* Hover and Pressed are not designed in Figma yet: they use the state tokens */
-.filter-chip:hover { background: var(--background-secondary-hover); }
-.filter-chip:active { background: var(--background-primary-pressed); }
-.filter-chip--selected:hover { background: var(--background-brand-solid-hover); }
-.filter-chip--selected:active { background: var(--background-brand-solid-pressed); }
+/* States from the Figma Filter Chip set: Hover, Pressed, Focus and Disabled */
+.filter-chip:hover,
+.filter-chip[data-state='hover'] { background: var(--background-secondary-hover); }
+.filter-chip:active,
+.filter-chip[data-state='pressed'] { background: var(--background-secondary-pressed); }
+.filter-chip--selected:hover,
+.filter-chip--selected[data-state='hover'] { background: var(--background-brand-solid-hover); }
+.filter-chip--selected:active,
+.filter-chip--selected[data-state='pressed'] { background: var(--background-brand-solid-pressed); }
+.filter-chip:disabled,
+.filter-chip--selected:disabled {
+  cursor: not-allowed;
+  border-color: var(--border-secondary-default);
+  background: var(--background-secondary-default);
+  box-shadow: none;
+  color: var(--text-primary-disabled);
+}
+.filter-chip:disabled .filter-chip__icon { color: var(--icon-primary-disabled); }
