@@ -6,7 +6,7 @@
 - **01 Welcome and 03 Search results:** relinked from the old remote library to local variables (colour, size, effects and text: family, style, size and line height), and the old explicit modes are cleared. The Search results bottom fade now ends in `background/canvas/default`, so it darkens in Dark.
 - **Map Price Pin `Selected=True`:** a 1 pt inside border in its own fill (`background/brand/solid/default`, `border-width/sm`), so it is 102 × 50 like `Selected=False`, as in code.
 - **02 Explore:** the two drawn cards are `Stay Card` instances, and the screen is relinked to local variables.
-- **Filter Chip:** a `State` property (Default, Hover, Pressed, Focus, Disabled) for both Selected values, from the state tokens. Code gains Disabled and `data-state` hooks for the showcase. Pressed moves to `background/secondary/pressed`, because `background/primary/pressed` is an 8% white overlay in Dark and left the chip see-through.
+- **Filter Chip:** a `State` property (Default, Hover, Pressed, Focus, Disabled) for both Selected values, from the state tokens. Code gains Disabled and `data-state` hooks for the showcase. Pressed moves to `background/secondary/pressed`, because `background/primary/pressed` is an 8% white overlay in Dark and left the chip see-through. Code also takes Figma's border (`border/secondary/default`), padding (`spacing/sm`), label size (`text-base`) and gloss.
 - **Docs:** `docs/filter-chip-check.md` (new), `docs/map-price-pin-check.md`, `docs/stay-card-check.md`, `docs/component-registry.md`, Known gaps in `CLAUDE.md`, `CHANGELOG.md`.
 
 ## Why
@@ -20,8 +20,6 @@ These were the open items from the Map PR: parts of 04 Map stayed light in Dark,
 - One `@reviewer` pass on the changed docs, tokens and CSS.
 
 ## Not done
-- The first Search results row (Bayt Al Bahr) shows no photo in Figma exports; the image fill is present but doesn't render.
-- Filter Chip differs between Figma and code in border, inline padding, label size and gloss (listed in `docs/filter-chip-check.md`).
 - Map drawing stroke weights are typed; rule 4 needs to say whether map geometry is exempt.
 - The other `map/*` descriptions predate this change and give no real example (rule 2).
 

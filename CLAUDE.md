@@ -69,7 +69,6 @@ There are no text styles. There is one effect style, `shadow/popover`.
 - The swatch labels on the Foundations page (e.g. `color/surface/background/page`) don't match the real variable names (e.g. `background/primary/default`).
 - There are input tokens but no Input component.
 - All four screens use local variables. Only the iOS status bar keeps its kit colour (`Labels/Primary`).
-- Filter Chip in Figma differs from code in border, inline padding, label size and gloss (`docs/filter-chip-check.md`).
 - Map drawing stroke weights are typed in Figma and code; rule 4 does not yet say whether map illustration geometry is exempt.
 
 ## Multi-platform

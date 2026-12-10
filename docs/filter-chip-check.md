@@ -35,9 +35,9 @@ Pressed uses `background/secondary/pressed`, not `background/primary/pressed`. I
 - Figma Light and Dark (temporary explicit Dark mode on the set, cleared after): all ten variants readable, the focus ring visible.
 - Browser, Components page, Light and Dark: the five states and their fills match Figma. The differences below remain.
 
-## Open
-Figma and code differ in four places, all from before this change. Left as is; one side should be brought in line:
-- **Border:** Figma `border/secondary/default`, code `border/primary/default`.
-- **Inline padding:** Figma `spacing/sm`, code `spacing/md`.
-- **Label type:** Figma `text-base` (14/20), code `text-md` (16/24).
-- **Gloss:** Figma stacks the gloss fills (`effects/gloss-neutral-*`, `effects/gloss-brand*`) over the base fill; code has the base fill and the bevel only.
+## Aligned with Figma (2026-12-11)
+Figma is the source. Code now matches it in the four places that differed:
+- **Border:** `border/secondary/default` (Selected keeps `border/brand/default`).
+- **Inline padding:** `spacing/sm` on all sides.
+- **Label type:** `text-base` (14/20).
+- **Gloss:** Default and Focus stack `effects/gloss-neutral-top|bottom` over the fill; Selected stacks `effects/gloss-brand` and `effects/gloss-brand-mid`. Hover, Pressed and Disabled use the plain fill, as in Figma.
