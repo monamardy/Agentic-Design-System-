@@ -12,3 +12,5 @@ export { SearchBar, type SearchBarProps } from './SearchBar/SearchBar';
 export { FilterChip, type FilterChipProps } from './FilterChip/FilterChip';
 export { StayRow, type StayRowProps } from './StayRow/StayRow';
 export { SignInButton, type SignInButtonProps } from './SignInButton/SignInButton';
+export { MapPricePin, type MapPricePinProps } from './MapPricePin/MapPricePin';
+export { MapStayCard, type MapStayCardProps } from './MapStayCard/MapStayCard';

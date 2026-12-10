@@ -154,3 +154,29 @@ body { margin: var(--spacing-none); background: var(--background-canvas-default)
     0 0 0 var(--spacing-2xs) var(--background-primary-default),
     0 0 0 var(--spacing-xs) var(--effects-ring-brand-default);
 }
+
+
+/* 04 Map. Positions from Figma (121:5670). */
+.map { position: absolute; inset: 0; overflow: hidden; background: var(--background-canvas-default); }
+.map__drawing { position: absolute; inset: 0; width: 100%; height: 100%; display: block; } /* raw-ok: the exported map is an image, like the photos */
+.map__label {
+  position: absolute;
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-text-sm);
+  line-height: var(--line-height-text-sm);
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+  color: var(--text-tertiary-default);
+}
+.map__label--dibba { left: 196px; top: 258px; } /* raw-ok: label position from Figma */
+.map__label--wadi-khab { left: 30px; top: 318px; } /* raw-ok: label position from Figma */
+.map__label--gulf { left: 298px; top: 404px; color: var(--text-brand-default); transform: rotate(78deg); transform-origin: 0 0; } /* raw-ok: position and rotation from Figma */
+.map__search { position: absolute; top: 66px; left: 0; right: 0; } /* raw-ok: Search Bar position from Figma */
+.map__pin { position: absolute; }
+.map__pin--wadi { left: 36px; top: 196px; } /* raw-ok: pin position from Figma */
+.map__pin--bayt { left: 150px; top: 306px; } /* raw-ok: pin position from Figma */
+.map__pin--cove { left: 22px; top: 410px; } /* raw-ok: pin position from Figma */
+.map__pin--palm { left: 172px; top: 474px; } /* raw-ok: pin position from Figma */
+.map__pin--dune { left: 64px; top: 590px; } /* raw-ok: pin position from Figma */
+.map__recentre { position: absolute; left: 338px; top: 636px; } /* raw-ok: Recentre position from Figma */
+.map__card { position: absolute; left: 16px; top: 700px; } /* raw-ok: card position from Figma */

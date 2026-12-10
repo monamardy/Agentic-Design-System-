@@ -1,0 +1,21 @@
+.map-stay-card {
+  box-sizing: border-box;
+  width: 370px; /* raw-ok: the Map Stay Card's width in Figma, set by the screen */
+  padding: var(--spacing-md);
+  border: var(--border-width-sm) solid var(--border-primary-default);
+  border-radius: var(--border-radius-xl);
+  background: var(--background-primary-default);
+  box-shadow: 0 var(--spacing-xs) var(--spacing-xl) var(--effects-shadow-popover-default);
+}
+.map-stay-card:hover { background: var(--background-secondary-hover); }
+.map-stay-card:active { background: var(--background-secondary-pressed); }
+/* Disabled: the Figma overrides on the nested Stay Row */
+.map-stay-card--disabled { background: var(--background-secondary-default); }
+.map-stay-card--disabled .stay-row,
+.map-stay-card--disabled .stay-row__name,
+.map-stay-card--disabled .stay-row__amount,
+.map-stay-card--disabled .stay-row__description,
+.map-stay-card--disabled .stay-row__muted,
+.map-stay-card--disabled .stay-row__total,
+.map-stay-card--disabled .stay-row__score { color: var(--text-primary-disabled); }
+.map-stay-card--disabled .stay-row__star { color: var(--icon-primary-disabled); }

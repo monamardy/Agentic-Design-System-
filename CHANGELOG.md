@@ -2,6 +2,18 @@
 
 What changed in the Nuzul design system, and when. Newest first.
 
+## 2026-12-11: Map screen
+
+**Added**
+- **The Map screen** (`#map`): the Search Bar, price pins, the Recentre button and the card of the selected stay. "Show map" on Search results opens it.
+- **Map Price Pin** and **Map Stay Card** in Figma and React, each with a story, a section on the Components page, a registry entry and a check file.
+- **Search Field, Search Bar and Sign In Button** are now Figma components, and their screens use instances.
+- **Tokens:** `effects/scrim-top|bottom/default`, `component-height/xl` and the Apple Sign In Button colours.
+
+**Not yet**
+- **Map colours:** the map drawing has typed fills and stays light in Dark, until its fills are linked to `map/*` in Figma.
+- **Figma clean-up:** Recentre in Dark, Explore with Stay Card instances, and Filter Chip states.
+
 ## 2026-12-04: Explore finished, Search results and Welcome
 
 **Added**
