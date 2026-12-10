@@ -63,9 +63,5 @@ All four screens are built in Figma and in React, from components only, in Light
 
 Every screen in Figma is linked to the file's own variables, and the components match between Figma and code.
 
-**Known gaps**
-- There are input tokens, but no Input component yet.
-- The swatch labels on the Figma Foundations page don't match the variable names.
-- Map drawing stroke weights are fixed values. The rules don't yet say whether map illustration geometry is exempt, as icon geometry is.
 
 The design rules and workflow are in `CLAUDE.md`. Changes are listed in `CHANGELOG.md`.
