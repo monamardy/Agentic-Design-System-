@@ -135,3 +135,9 @@ Everything matches Selected=False except the heart:
   - `font-size/text-md`
   - `line-height/text-md`
 - **Primitives:** none.
+
+## Used on 02 Explore (2026-12-11)
+- The two drawn card frames (`121:5725`, `121:5741`) are replaced by `Stay Card` instances (`2068:202`, `2068:237`), `Selected=False`, `Show Badge=True`, at the same positions (20, 390 and 20, 740).
+- Overrides: `Name`, `Place` and `Price` through their properties (Bayt Al Bahr, Sea-view villa in Dibba, AED 1,850; Liwa dune camp, Desert camp in Liwa, AED 1,150), the photo image on the `Photo` layer, and the rating text "4.88" on the second card (Stay Card has no Rating property).
+- The rest of 02 Explore was relinked from the old remote library to the local variables of the same name, so the whole screen follows Dark.
+- Checked in Light and Dark: cards, badge, heart and text switch correctly.

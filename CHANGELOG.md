@@ -2,6 +2,23 @@
 
 What changed in the Nuzul design system, and when. Newest first.
 
+## 2026-12-11: Figma clean-up
+
+**Changed**
+- **04 Map follows Dark:** the map drawing, Recentre, labels and screen fill were linked to an old remote library. They now use the local variables. The drawing uses `map/land`, `map/building`, `map/road-major` and the new `map/water`.
+- **Map drawing in code:** an inline SVG (`MapDrawing`) that uses only `var(--map-*)`. It replaces the exported `map-drawn.svg`.
+- **Map Price Pin `Selected=True`** has a 1 pt border in its own fill, so both variants are 102 × 50, as in code.
+- **02 Explore** uses Stay Card instances in place of the drawn cards, and the screen is relinked to local variables.
+- **01 Welcome and 03 Search results** are relinked to local variables, including text styles and the old explicit modes, so both follow Dark. The Search results bottom fade now ends in `background/canvas/default`.
+- **Filter Chip** has a `State` property in Figma: Default, Hover, Pressed, Focus and Disabled. Code adds Disabled, and Pressed uses `background/secondary/pressed`, which stays solid in Dark. Code now matches Figma's border, padding, label size and gloss.
+
+**Added**
+- **Token:** `map/water/default` (Light `color/brand/100`, Dark `color/brand/800`).
+- **Check file:** `docs/filter-chip-check.md`.
+
+**Not yet**
+- The iOS status bar keeps its kit colour (`Labels/Primary`), like icon geometry.
+
 ## 2026-12-11: Map screen
 
 **Added**

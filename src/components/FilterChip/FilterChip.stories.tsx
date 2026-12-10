@@ -13,3 +13,4 @@ type Story = StoryObj<typeof meta>;
 export const Default: Story = {};
 export const Selected: Story = { args: { selected: true } };
 export const Dropdown: Story = { args: { label: 'Price', showDropdown: true } };
+export const Disabled: Story = { args: { disabled: true } };

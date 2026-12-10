@@ -1,25 +1,26 @@
-# Build the Map screen and its two components
+# Figma clean-up: all screens on local tokens, Explore cards, Filter Chip states
 
 ## What changed
-- **Map Price Pin** (`MapPricePin`): a price on the map, as a button with `aria-pressed`. Selected uses the brand fill and a 1 px border in that fill, so it keeps its size. Hover and Pressed come from the state tokens (code only).
-- **Map Stay Card** (`MapStayCard`): the stay of the selected pin, wrapping Stay Row in a 370 px card. Disabled dims the text and star.
-- **Map screen** (`#map`, Figma `121:5670`): the Search Bar, five pins, the Recentre button, labels and the card. Tapping a pin shows its stay. "Show map" on Search results opens it.
-- **Docs:** both components are in `docs/component-registry.md`, with check files `docs/map-price-pin-check.md` and `docs/map-stay-card-check.md`.
+- **Map colours:** the 04 Map drawing is linked to `map/*` (land, building, road-major and the new `map/water/default`). In code the drawing is an inline SVG (`src/pages/MapDrawing.tsx`) that uses only token names; `public/map/map-drawn.svg` is removed.
+- **Recentre in Dark:** 04 Map was linked to variables from an old remote library, with explicit modes set on two old collections. Recentre, the labels, the screen fill and the Home Indicator are relinked to local variables, the old modes are cleared, and Recentre's overrides are reset to the Icon Button. Code already used `IconButton` with tokens.
+- **01 Welcome and 03 Search results:** relinked from the old remote library to local variables (colour, size, effects and text: family, style, size and line height), and the old explicit modes are cleared. The Search results bottom fade now ends in `background/canvas/default`, so it darkens in Dark.
+- **Map Price Pin `Selected=True`:** a 1 pt inside border in its own fill (`background/brand/solid/default`, `border-width/sm`), so it is 102 × 50 like `Selected=False`, as in code.
+- **02 Explore:** the two drawn cards are `Stay Card` instances, and the screen is relinked to local variables.
+- **Filter Chip:** a `State` property (Default, Hover, Pressed, Focus, Disabled) for both Selected values, from the state tokens. Code gains Disabled and `data-state` hooks for the showcase. Pressed moves to `background/secondary/pressed`, because `background/primary/pressed` is an 8% white overlay in Dark and left the chip see-through. Code also takes Figma's border (`border/secondary/default`), padding (`spacing/sm`), label size (`text-base`) and gloss.
+- **Docs:** `docs/filter-chip-check.md` (new), `docs/map-price-pin-check.md`, `docs/stay-card-check.md`, `docs/component-registry.md`, Known gaps in `CLAUDE.md`, `CHANGELOG.md`.
 
 ## Why
-The Map is the last screen in the Figma set, and it uses only parts that now exist as components.
+These were the open items from the Map PR: parts of 04 Map stayed light in Dark, the pin changed size when selected, Explore did not use the Stay Card component, and Filter Chip states existed only in code.
 
 ## How it was checked
-- `npm run build` and `check:tokens` pass.
-- In the browser, the Map renders with no console errors. Clicking a pin selects it and updates the card, and the card has no leaked attributes.
-- Sizes with no token keep a `raw-ok:` reason on the same line (card width 370, the pin and label positions from Figma).
+- Figma, Light and Dark (on temporary copies, deleted after): 01 Welcome, 02 Explore, 03 Search results, 04 Map, the Filter Chip set and the Map Price Pin set.
+- Scan of all four screens: no remote variable left, apart from the iOS status bar kit colour.
+- Browser, Light and Dark: `#map`, `#explore` and the Filter Chip states on the Components page.
+- `npm run tokens` and `npm run build` (with `check:tokens`) pass.
+- One `@reviewer` pass on the changed docs, tokens and CSS.
 
 ## Not done
-- **Map colours:** the map drawing (`public/map/map-drawn.svg`) has typed fills and stays light in Dark. It waits for the Figma clean-up, which links its fills to `map/*`.
-- **Recentre in Dark:** in Figma, Recentre stays light in Dark.
-- **Figma clean-up:** Explore uses Stay Card instances, and Filter Chip states are not designed.
-- **Disabled pin:** not built. Figma has no Disabled state for the pin.
-- **Card height:** the card is 146 px in code (120 photo, 12 padding each side, 1 px border each side), and 144 px in Figma.
-- **Review:** the `@reviewer` pass ran once; its findings are fixed here except the Map colours above.
+- Map drawing stroke weights are typed; rule 4 needs to say whether map geometry is exempt.
+- The other `map/*` descriptions predate this change and give no real example (rule 2).
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)

@@ -133,6 +133,14 @@ export function Components() {
           <div className="showcase__cell"><FilterChip label="Price" showDropdown /><span className="showcase__caption">Show Dropdown True</span></div>
           <div className="showcase__cell"><FilterChip label="Price" showDropdown selected /><span className="showcase__caption">Selected · Show Dropdown</span></div>
         </div>
+        <div className="showcase__grid">
+          {states.map((s) => (
+            <div className="showcase__cell" key={`chip-${s.label}`}><FilterChip label="Pool" {...s.props} /><span className="showcase__caption">{s.label}</span></div>
+          ))}
+          {states.map((s) => (
+            <div className="showcase__cell" key={`chip-sel-${s.label}`}><FilterChip label="Pool" selected {...s.props} /><span className="showcase__caption">{s.label} · Selected</span></div>
+          ))}
+        </div>
       </section>
 
       <section className="showcase">
