@@ -274,3 +274,42 @@ Figma component set `Sign In Button` (`2050:205`) on the Components page. It use
 **Not in Figma yet:** what each button does. The label is fixed per Provider.
 
 **Use it when:** a person signs in or signs up, as on Welcome. **Not when:** any other action (use Button).
+
+---
+
+## Map Price Pin → `MapPricePin`
+
+Figma component set `Map Price Pin` (`75:3153`) on the Components page. The price is a text layer.
+
+| Figma property | Type | Values (default) | React prop |
+|---|---|---|---|
+| Selected | Variant (on/off) | False, True (False) | `selected: boolean` |
+| Price | Text | any (AED 980) | `price: string` |
+
+**Tokens:** padding `spacing/md` and `spacing/lg`, `border-radius/full`, `border-width/sm` in `border/primary/default`, fill `background/primary/default`, text `text/primary/default`, the `shadow/popover` effect (code: `effects/shadow-popover/default`). Text `text-md` semibold. Selected uses `background/brand/solid/default` and `text/brand/on-solid/default`.
+
+**Not in Figma yet:**
+- Selected has no border in Figma, so it is 2 pt smaller. Code gives Selected the same 1 px border in its fill colour, so the pin keeps its size. Open item in `docs/map-price-pin-check.md`.
+- `onClick` and the stay it shows: the pin is a button with `aria-pressed`, and the Map page decides what it selects.
+
+**Use it when:** a stay's price sits on the map, one pin per stay. **Not when:** the stay needs a card (use Map Stay Card) or the price is in a list (use Stay Row).
+
+---
+
+## Map Stay Card → `MapStayCard`
+
+Figma component set `Map Stay Card` (`2056:333`) on the Components page. It wraps a `Nuzul / Stay Row` (`StayRow`) in a card.
+
+| Figma property | Type | Values (default) | React prop |
+|---|---|---|---|
+| State | Variant | Default, Hover, Pressed, Focus, Disabled (Default) | not a prop: CSS states. Disabled is `disabled: boolean` |
+| Stay Row fields | Text | as on StayRow | the same props as `StayRow` (`name`, `description`, `rating`, `reviews`, `price`, `total`, `imageSrc`) |
+
+**Tokens:** padding and gap `spacing/md`, `border-radius/xl`, `border-width/sm` in `border/primary/default`, fill `background/primary/default`, the `shadow/popover` effect. Hover `background/secondary/hover`, Pressed `background/primary/pressed`, Disabled `background/secondary/default` with text `text/primary/disabled` and star `icon/primary/disabled`.
+
+**Not in Figma yet:**
+- Focus ring: the Figma Focus state has the brand ring; in code it is the browser focus outline, not yet built.
+- The card is 370 px wide, set in the component's CSS as the screen's width.
+
+**Use it when:** a map pin is selected and its stay is shown over the map. **Not when:** a list of stays (use Stay Row) or a browse feed (use Stay Card).
+

@@ -38,7 +38,7 @@ export function SearchResults() {
       </main>
 
       <div className="results__map">
-        <Button size="lg" hierarchy="Primary">Show map</Button>
+        <Button size="lg" hierarchy="Primary" onClick={() => (window.location.hash = '#map')}>Show map</Button>
       </div>
     </DeviceFrame>
   );

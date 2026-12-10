@@ -1,6 +1,6 @@
 import {
   Badge, Button, Destination, FilterChip, IconButton, NuzulStayCard, SearchBar, SearchField,
-  SectionHeader, SignInButton, StayRow, TabBar, iconNames,
+  SectionHeader, SignInButton, StayRow, TabBar, MapPricePin, MapStayCard, iconNames,
 } from '../components';
 import { ThemeSwitch } from './ThemeSwitch';
 
@@ -21,6 +21,7 @@ export function Components() {
           <a href="#welcome">Welcome</a>
           <a href="#explore">Explore</a>
           <a href="#search">Search results</a>
+          <a href="#map">Map</a>
           <ThemeSwitch />
         </nav>
       </header>
@@ -138,6 +139,22 @@ export function Components() {
         <h2 className="showcase__title">Stay Row</h2>
         <div className="showcase__cards">
           <div className="showcase__cell"><StayRow imageSrc="/photos/e0584b41.jpg" /><span className="showcase__caption">Default</span></div>
+        </div>
+      </section>
+
+      <section className="showcase">
+        <h2 className="showcase__title">Map Price Pin</h2>
+        <div className="showcase__cards">
+          <div className="showcase__cell"><MapPricePin price="AED 980" /><span className="showcase__caption">Default</span></div>
+          <div className="showcase__cell"><MapPricePin price="AED 1,850" selected /><span className="showcase__caption">Selected</span></div>
+        </div>
+      </section>
+
+      <section className="showcase">
+        <h2 className="showcase__title">Map Stay Card</h2>
+        <div className="showcase__cards">
+          <div className="showcase__cell"><MapStayCard imageSrc="/photos/e0584b41.jpg" /><span className="showcase__caption">Default</span></div>
+          <div className="showcase__cell"><MapStayCard imageSrc="/photos/e0584b41.jpg" disabled /><span className="showcase__caption">Disabled</span></div>
         </div>
       </section>
 

@@ -6,6 +6,7 @@ const screens = [
   { hash: '#welcome', label: 'Welcome' },
   { hash: '#explore', label: 'Explore' },
   { hash: '#search', label: 'Search results' },
+  { hash: '#map', label: 'Map' },
 ];
 
 export function DeviceFrame({ current, children }: { current: string; children: ReactNode }) {

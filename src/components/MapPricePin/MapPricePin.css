@@ -1,0 +1,27 @@
+.map-price-pin {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  padding: var(--spacing-md) var(--spacing-lg);
+  border: var(--border-width-sm) solid var(--border-primary-default);
+  border-radius: var(--border-radius-full);
+  background: var(--background-primary-default);
+  box-shadow: 0 var(--spacing-xs) var(--spacing-xl) var(--effects-shadow-popover-default);
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-text-md);
+  line-height: var(--line-height-text-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-primary-default);
+  white-space: nowrap;
+  cursor: pointer;
+}
+/* Selected has the same 1 px border, in the fill colour, so the pin keeps its size. */
+.map-price-pin--selected {
+  border-color: var(--background-brand-solid-default);
+  background: var(--background-brand-solid-default);
+  color: var(--text-brand-on-solid-default);
+}
+.map-price-pin:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 var(--spacing-2xs) var(--background-primary-default), 0 0 0 var(--spacing-xs) var(--effects-ring-brand-default);
+}
