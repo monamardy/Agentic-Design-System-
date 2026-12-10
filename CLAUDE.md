@@ -61,7 +61,7 @@ Nuzul is a mobile stays app (iPhone, 402pt wide). The Figma file key is `STxEt8T
 
 There are no text styles. There is one effect style, `shadow/popover`.
 
-**Components**: Button, Icon Button, Filter Chip, Tab Bar, Tab Item, Section Header, Search Field, Search Bar, Sign In Button, Page Indicator, Home Indicator, Badge, Map Price Pin, Icon, product pieces (`Nuzul / Destination`, `Nuzul / Stay Row`), 20 icons and third-party sign-in marks. Button has all five interaction states. **Stay Card** (`Selected`, `Show Badge`, `Name`, `Place`, `Price`) is on the **Cards** page.
+**Components**: Button, Icon Button, Filter Chip, Tab Bar, Tab Item, Section Header, Search Field, Search Bar, Sign In Button, Page Indicator, Home Indicator, Badge, Map Price Pin, Icon, product pieces (`Nuzul / Destination`, `Nuzul / Stay Row`), 20 icons and third-party sign-in marks. Button has all five interaction states. **Stay Card** (`Selected`, `Show Badge`, `Name`, `Place`, `Price`) is on the **Cards** page. **Map Stay Card** (`State`, five states, wraps a Stay Row, `shadow/popover`) is on the **Components** page and used on 04 Map.
 
 **Screens**: 01 Welcome, 02 Explore, 03 Search results, 04 Map.
 
