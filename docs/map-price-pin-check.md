@@ -7,7 +7,7 @@ Figma component set `Map Price Pin` (`75:3153`), variants `Selected=False` (`75:
 |---|---|---|
 | Selected | Variant | False, True (False) |
 
-No State: the pin is tapped to select it, and the selected look is the `Selected` variant (rule 6). The price is edited on the text layer of the instance.
+No State in Figma: the pin is tapped to select it, and the selected look is the `Selected` variant (rule 6). The price is edited on the text layer of the instance. In code the pin is a button, so it has Hover and Pressed from the state tokens (code only, not in Figma), and Focus is the brand ring.
 
 ## Parts
 | Part | Made from |
@@ -43,6 +43,6 @@ None.
 - Light (Screens page) and Dark (temporary frame in Semantic: Color Dark, removed after): pins, Search Bar and Map Stay Card switch correctly, text is readable, nothing is clipped.
 
 ## Open
-- `Selected=True` has no border, so it is 2 pt smaller than `Selected=False` (100 × 48 against 102 × 50). Consider a border in the fill colour, or a transparent one, so the pin keeps its size when selected.
+- `Selected=True` has no border in Figma, so it is 2 pt smaller than `Selected=False` (100 × 48 against 102 × 50). The code gives Selected a 1 px border in its fill colour, so the pin keeps its size. Figma still needs the same border, or the difference stays recorded here.
 - In Dark, Recentre stays light while the Search Bar buttons go dark. Check which Icon Button fill Recentre uses.
 - The map drawing (`Map, drawn`) still has typed fills and stays light in Dark. Linking it to `map/*` is the remaining Figma Map fix.

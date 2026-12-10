@@ -8,7 +8,7 @@
   box-shadow: 0 var(--spacing-xs) var(--spacing-xl) var(--effects-shadow-popover-default);
 }
 .map-stay-card:hover { background: var(--background-secondary-hover); }
-.map-stay-card:active { background: var(--background-primary-pressed); }
+.map-stay-card:active { background: var(--background-secondary-pressed); }
 /* Disabled: the Figma overrides on the nested Stay Row */
 .map-stay-card--disabled { background: var(--background-secondary-default); }
 .map-stay-card--disabled .stay-row,

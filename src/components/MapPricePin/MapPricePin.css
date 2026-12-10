@@ -21,6 +21,11 @@
   background: var(--background-brand-solid-default);
   color: var(--text-brand-on-solid-default);
 }
+/* Interaction states from the state tokens. Figma has no State property, so these are code-only. */
+.map-price-pin:hover { background: var(--background-secondary-hover); }
+.map-price-pin:active { background: var(--background-primary-pressed); }
+.map-price-pin--selected:hover { background: var(--background-brand-solid-hover); }
+.map-price-pin--selected:active { background: var(--background-brand-solid-pressed); }
 .map-price-pin:focus-visible {
   outline: none;
   box-shadow: 0 0 0 var(--spacing-2xs) var(--background-primary-default), 0 0 0 var(--spacing-xs) var(--effects-ring-brand-default);

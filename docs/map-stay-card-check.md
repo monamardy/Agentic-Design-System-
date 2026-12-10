@@ -7,7 +7,7 @@ Figma component set `Map Stay Card` (`2056:333`), Components page. Built 2026-12
 |---|---|---|
 | State | Variant | Default, Hover, Pressed, Focus, Disabled (Default) |
 
-5 variants. No Size and no Selected: the card always shows the stay whose pin is selected, so either would have one option (rule 7). Text is edited through the nested Stay Row, which is exposed on the instance (Title, Description, Rating, Reviews, Price, Unit, Total).
+5 variants. No Size and no Selected: the card always shows the stay whose pin is selected, so either would have one option (rule 7). Text is edited through the nested Stay Row, which is exposed on the instance (Title, Description, Rating, Reviews, Price, Total). In code, Title is `name`. There is no Unit prop: the "night" text is fixed inside Stay Row.
 
 ## Parts
 | Part | Made from |
@@ -20,7 +20,7 @@ None.
 ## Values and variables
 | Where | Value | Variable |
 |---|---|---|
-| Width | 370 (fixed in the component; the screen sets it) | none, layout size |
+| Width | 370, set in the component's CSS (`MapStayCard.css`) | none, layout size |
 | Padding (all sides) | 12 | `spacing/md` |
 | Gap | 12 | `spacing/md` |
 | Corner | 24 | `border-radius/xl` |
@@ -34,7 +34,7 @@ None.
 | Star icon, Disabled (overridden) | | `icon/primary/disabled` |
 | Shadow, Default, Hover, Pressed, Disabled | | effect style `shadow/popover` |
 | Shadow, Focus | `shadow/popover` geometry plus the brand ring | colours `effects/shadow-popover/default` and `effects/ring-brand/default`, the ring copied from Icon Button Focus |
-| Set padding and gap | 16 | `spacing/lg` |
+| Gap inside the nested Stay Row, between photo and details | 16 | `spacing/lg` |
 
 Focus can't use the `shadow/popover` style, because a layer takes either an effect style or its own effects. So Focus repeats the style's drop shadow with its colour variable, then adds the ring.
 

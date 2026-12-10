@@ -42,7 +42,15 @@ export function Map() {
         </div>
 
         <div className="map__card">
-          <MapStayCard {...current} />
+          <MapStayCard
+            name={current.name}
+            description={current.description}
+            rating={current.rating}
+            reviews={current.reviews}
+            price={current.price}
+            total={current.total}
+            imageSrc={current.imageSrc}
+          />
         </div>
       </div>
     </DeviceFrame>
