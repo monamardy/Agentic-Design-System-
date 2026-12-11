@@ -9,7 +9,7 @@
     "tokens": "node sd.config.js",
     "dev": "vite",
     "check:tokens": "node scripts/check-tokens.mjs",
-    "build": "node scripts/check-tokens.mjs && vite build",
+    "build": "node sd.config.js && node scripts/check-tokens.mjs && vite build",
     "preview": "vite preview",
     "storybook": "storybook dev -p 6006 --no-open"
   },

@@ -38,7 +38,7 @@ The app runs at http://localhost:5173 and opens on the Components page. The scre
 |---|---|
 | `npm run tokens` | Builds `build/css/` from `tokens/` with Style Dictionary |
 | `npm run dev` | Starts the app with Vite |
-| `npm run build` | Runs the token check, then a production build |
+| `npm run build` | Generates the token CSS, runs the token check, then a production build with Vite |
 | `npm run check:tokens` | Fails if any component or page uses a hard-coded colour or size instead of a token |
 | `npm run storybook` | Opens Storybook at http://localhost:6006, with every component story and an accessibility check |
 
