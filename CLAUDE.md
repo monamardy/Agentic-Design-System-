@@ -36,7 +36,7 @@ Each rule answers a problem found in `docs/audit.md`. The number is the Library 
 **Tokens and CSS**
 - A change starts in Figma. Then the token files in `tokens/` are updated from Figma, and then the CSS is built.
 - `tokens/` holds DTCG JSON files with the same names and links as Figma: 3 primitives files, 4 semantic files (colour Light, colour Dark, size, typography) and 1 component file.
-- The CSS in `build/css/` (`tokens.css` for Light, `tokens.dark.css` for Dark) is made from the tokens by `npm run tokens`. Never edit it by hand. The React app only imports and uses it (`src/main.tsx`), never copies or changes it.
+- The CSS in `build/css/` (`tokens.css` for Light, `tokens.dark.css` for Dark) is made from the tokens by `npm run tokens`, and `npm run build` regenerates it before the token check and the Vite build. Never edit it by hand. The React app only imports and uses it (`src/main.tsx`), never copies or changes it.
 - `tokens-demo.html` and every page or component in `src/` use only token names (`var(--…)`), never a typed colour or size.
 
 ## Pattern for every new component
