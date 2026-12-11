@@ -63,5 +63,59 @@ All four screens are built in Figma and in React, from components only, in Light
 
 Every screen in Figma is linked to the file's own variables, and the components match between Figma and code.
 
+| Area | State |
+|---|---|
+| Figma variables, DTCG tokens, CSS output, React components and screens | Implemented |
+| Figma Foundations page | Partial: swatch labels still use an older naming scheme and don't match the variable names |
+| Input component | Planned: input tokens exist, the component doesn't yet |
+| React Native, Swift and Kotlin Compose outputs | Planned: Style Dictionary generates CSS only today |
+
+## Project preview
+
+Screenshots from the Figma file, the running React app and Storybook. Nothing here is mocked up.
+
+**Figma: the four screens.** Each is built from component instances and bound to the file's variables.
+
+<img src="docs/assets/figma-screens.jpg" width="900" alt="Figma canvas showing the four Nuzul screens side by side: 01 Welcome with sign-in buttons, 02 Explore with destinations and a stay card, 03 Search results with filter chips and stay rows, and 04 Map with price pins and a map stay card">
+
+**Figma: component library.** Button, Icon Button and Filter Chip with their five states: Default, Hover, Pressed, Focus and Disabled. Filter Chip shows both `Selected=False` and `Selected=True`.
+
+<img src="docs/assets/figma-buttons-section.png" width="460" alt="Figma Buttons section: Button in Link Color and Primary hierarchies, Icon Button and Filter Chip, each in Default, Hover, Pressed, Focus and Disabled states">
+
+**React: Light and Dark from the same tokens.** Explore and Map at `#explore` and `#map`. Only `data-theme` changes between the two.
+
+<img src="docs/assets/react-explore-map-light-dark.jpg" width="900" alt="React app screens Explore and Map, each shown in Light mode and Dark mode next to each other">
+
+**Storybook.** Every component has stories for its main variants and states, with Controls for its properties and an accessibility check. This is Filter Chip, `Selected=True`.
+
+<img src="docs/assets/storybook-filter-chip.jpg" width="900" alt="Storybook with the component list in the sidebar, the Filter Chip Selected story in the canvas, and its selected, showDropdown and label controls below">
+
+**From token to CSS.** The Primary Button fill goes through all three tiers. The component token aliases a semantic token, which aliases a primitive:
+
+```jsonc
+// tokens/component/color.tokens.json
+"button": { "color": { "background": { "primary": { "default": {
+  "$value": "{background.brand.solid.default}", "$type": "color" } } } } }
+
+// tokens/semantic/color.light.tokens.json
+"background": { "brand": { "solid": { "default": {
+  "$value": "{color.brand.500}", "$type": "color" } } } }
+```
+
+```css
+/* build/css/tokens.css (generated) */
+--color-brand-500: #036762;
+--background-brand-solid-default: var(--color-brand-500);
+--button-color-background-primary-default: var(--background-brand-solid-default);
+
+/* src/components/Button/Button.css */
+background: var(--button-color-background-primary-default);
+```
+
+**Agentic workflow.** The rules in `CLAUDE.md` are applied by project agents and skills:
+
+- `.claude/agents/reviewer.md`: a read-only reviewer that checks a component's check file against the rules and cites evidence for each finding.
+- `.claude/skills/build-component/`: builds a Figma component the same way every time: read, plan and wait for approval, build, check, finish.
+- `.claude/skills/build-react-component/`: builds a React component from its entry in `docs/component-registry.md`.
 
 The design rules and workflow are in `CLAUDE.md`. Changes are listed in `CHANGELOG.md`.
